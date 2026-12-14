@@ -1,46 +1,71 @@
 order: 6
 claim: “Elon’s not a genius”
-checked: 2026-12-13
+checked: 2026-12-14
 steps:
-  - title: At 12 he sold a video game he’d written.
-    text: It was a space game called Blastar. A computer magazine paid him about $500 and printed the code.
-    doubt: Lots of kids code.
-    sources: [wikipedia-musk, slashgear]
-  - title: He learned rocket science from borrowed books.
-    text: Jim Cantrell, a spacecraft expert, lent him four of them. Cantrell says he never got them back.
-    doubt: You can’t learn that from a book.
-    sources: [the-hustle]
-  - title: "Then he asked a simple question: what’s a rocket made of?"
-    text: Mostly metal and carbon fiber. He priced the materials and says they came to about 2% of what a rocket sold for. The rest was how people built them.
+  - title: He wanted to build a rocket out of stainless steel. His engineers said it would be heavier.
+    text: They’d spent years planning Starship in carbon fiber. “Run the numbers,” Musk told them. They did. Steel could end up lighter.
+    doubt: How can steel be lighter?
+    sources: [isegoria, teslarati]
+  - title: Rocket fuel is freezing cold. Coming home is burning hot. Steel is good at both.
+    text: The cold makes this steel stronger, so you need less of it. It also handles so much heat that the back of the ship needs no heat shield. Starship now flies to orbit and back.
     bars:
-      - { label: Price of a rocket, value: 100%, width: 100 }
-      - { label: What it’s made of, value: about 2%, width: 2 }
-    doubt: That’s him telling his own story.
-    sources: [wired]
-  - title: Bill Gates can’t stand his politics. He still calls him “super-smart.”
-    text: "Gates said it in January 2025, in the middle of complaining about him:"
-    quote: “If someone is super-smart, and he is, they should think how they can help out.”
-    doubt: Gates never worked with him.
-    sources: [fortune]
-  - title: “He is by far the single smartest person that I have ever worked with ... period.”
-    text: That’s Jim Cantrell, who lent him the rocket books. Cantrell left SpaceX early because he didn’t believe in the plan. “Elon has proven me wrong,” he says now.
-    sources: [yahoo, the-hustle]
+      - { label: Steel at room temperature, value: normal strength, width: 67 }
+      - { label: Steel as cold as rocket fuel, value: 50% stronger, width: 100 }
+    doubt: One good idea.
+    sources: [isegoria, the-space-road]
+  - title: It wasn’t the first time. He’d overruled his top engine designer, who now says Musk was right.
+    text: "Musk wanted to try something nobody had done on a big engine. Tom Mueller, who led the design, advised him against it. In 2017, Mueller said:"
+    quote: “It was the right thing to do. And now we have the lowest-cost, most reliable engines in the world.”
+    doubt: So he knows rockets.
+    sources: [mueller]
+  - title: An astronaut says Musk is the only person he’s ever seen who can do this.
+    text: "Garrett Reisman flew to space twice, then worked at SpaceX. He watched Musk talk computer chips with the chip experts, then welding with the welding experts:"
+    quote: “… and not only keep up, but surpass them in many cases …”
+    doubt: Nobody can learn all that.
+    sources: [wharton, wikipedia-reisman]
+  - title: “He would quiz you until he learned ninety percent of what you know.”
+    text: That’s Kevin Brogan, an early SpaceX engineer. Musk would corner people in the factory and ask about a valve or a metal. Brogan thought he was being tested. Then he realized Musk was learning.
+    doubt: These people all worked for him.
+    sources: [astral-codex-ten]
+  - title: The man who helped push him out of PayPal says it too.
+    text: "Max Levchin co-founded PayPal with him, then helped replace him as CEO. He remembers his team being stuck on a database problem. Musk solved it right away."
+    quote: “… every once in a while, he’ll surprise you by knowing way more than you do about your own speciality.”
+    doubt: Smart, sure. “Genius” is a big word.
+    sources: [business-insider]
+  - title: “I think Elon Musk is a genius and I don’t use that word lightly.”
+    text: That’s Charlie Munger, Warren Buffett’s partner, in 2014. At a lunch in 2009, he’d told Musk and the whole table all the ways Tesla would fail. In 2023, Tesla made the best-selling car in the world.
+    sources: [market-folly, tesla-north, jato]
 sources:
-  wikipedia-musk:
-    name: "Wikipedia: Musk’s early life"
-    url: https://en.wikipedia.org/wiki/Elon_Musk
-  slashgear:
-    name: "SlashGear: Blastar, and how to play it"
-    url: https://www.slashgear.com/1113788/elon-musk-made-this-video-game-when-he-was-12-years-old-heres-how-you-can-play-it
-  the-hustle:
-    name: "The Hustle: Jim Cantrell’s story"
-    url: https://thehustle.co/jim-cantrell-rocket-expert-that-elon-musk-called-when-he-wanted-to-go-to-mars
-  wired:
-    name: "Wired: interview with Musk, 2012"
-    url: https://www.wired.com/2012/10/ff-elon-musk-qa/
-  fortune:
-    name: "Fortune: Gates on Musk"
-    url: https://fortune.com/2025/01/28/bill-gates-elon-musk-politics-europe-starmer-germany/
-  yahoo:
-    name: "Yahoo News: Cantrell on working with Musk"
-    url: https://news.yahoo.com/elon-musk-started-spacex-010002264.html
+  isegoria:
+    name: "Isegoria: the steel decision, from Isaacson’s biography"
+    url: https://www.isegoria.net/2024/07/you-can-smoke-a-cigar-next-to-it-as-you-weld-it/
+  teslarati:
+    name: "Teslarati: the years spent on carbon fiber"
+    url: https://www.teslarati.com/spacex-starship-super-heavy-grid-fins-titanium-to-steel/
+  the-space-road:
+    name: "The Space Road: Starship back from orbit"
+    url: https://thespaceroad.com/articles/how-many-times-has-starship-been-caught/
+  mueller:
+    name: Transcript of Mueller’s 2017 call (made by fans from a recording)
+    url: https://zlsadesign.com/post/tom-mueller-interview-2017-05-02-transcription/
+  wharton:
+    name: "Wharton Magazine: interview with Reisman"
+    url: https://magazine.wharton.upenn.edu/digital/from-nasa-to-spacex-to-the-classroom/
+  wikipedia-reisman:
+    name: "Wikipedia: Garrett Reisman"
+    url: https://en.wikipedia.org/wiki/Garrett_Reisman
+  astral-codex-ten:
+    name: "Astral Codex Ten: Brogan, from Vance’s biography"
+    url: https://www.astralcodexten.com/p/book-review-elon-musk
+  business-insider:
+    name: "Business Insider: Levchin on Musk"
+    url: https://ca.news.yahoo.com/elon-musk-arm-wrestled-business-090115560.html
+  market-folly:
+    name: "Market Folly: notes from Munger’s 2014 meeting"
+    url: https://www.marketfolly.com/2014/09/notes-from-charlie-mungers-daily.html
+  tesla-north:
+    name: "Tesla North: Musk on the lunch"
+    url: https://teslanorth.com/2022/02/17/elon-musk-recalls-billionaire-charlie-munger-telling-him-how-tesla-would-fail
+  jato:
+    name: "JATO: best-selling car of 2023"
+    url: https://www.jato.com/tesla-model-y-to-be-crowned-worlds-best-selling-vehicle-of-2023/
