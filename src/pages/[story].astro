@@ -2,7 +2,7 @@
 import type { GetStaticPaths } from 'astro';
 import Page from '../layouts/Page.astro';
 import Picture from '../components/Picture.astro';
-import { getStories, stepColor } from '../lib/stories';
+import { REPO, getStories, stepColor } from '../lib/stories';
 
 export const getStaticPaths = (async () => {
   const stories = await getStories();
@@ -50,6 +50,7 @@ const shortName = (id: string) => sources[id].name.split(':')[0];
         <h3>All sources</h3>
         <ul>{Object.values(sources).map((s) => <li><a href={s.url}>{s.name}</a></li>)}</ul>
         <a class="plain" href="/">All stories</a>
+        <a class="plain mistake" href={`${REPO}/issues`}>Found a mistake?</a>
       </div>
     </div>
   </main>

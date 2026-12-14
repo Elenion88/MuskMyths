@@ -1,0 +1,59 @@
+order: 5
+label: Myth
+claim: “Elon isn’t an engineer”
+checked: 2026-12-13
+steps:
+  - title: He has no engineering degree. Neither did the Wright brothers.
+    text: Musk studied physics and business. The Wrights never went to college at all.
+    doubt: He’s not the Wright brothers.
+    sources: [sec, scientific-american]
+  - title: In 2012 he won the same gold medal they did.
+    text: It’s the top award of Britain’s Royal Aeronautical Society. The first one went to the Wrights, in 1909.
+    doubt: Famous people get medals.
+    sources: [ieet]
+  - title: America’s top engineers voted him in.
+    text: Only members of the National Academy of Engineering can elect new ones. They chose him in 2022, for reusable rockets and for electric cars and energy.
+    doubt: His staff did that. He signs the checks.
+    sources: [tesla-north, wikipedia-nae]
+  - title: One of his critics watched him learn it.
+    text: "Robert Zubrin is an aerospace engineer who has known Musk since 2001. These days he accuses Musk of “hubris and arrogance.” He also said this:"
+    quote: “… he did not know anything about rockets. Nothing. That was in 2001. By 2007 he knew everything about rockets.”
+    doubt: Knowing isn’t designing.
+    sources: [evannex, mars-daily]
+  - title: A YouTuber asked one question. He changed the rocket.
+    text: "In 2021 Musk was explaining why Starship’s booster could do without its extra steering thrusters. Tim Dodd asked if that was only for the booster. Musk stopped and thought."
+    quote: “Although, arguably, now you mentioned it, it might be wise to do this for the ship too.”
+    note: Within a year, SpaceX had made the change.
+    doubt: He must get plenty wrong, too.
+    sources: [ladbible]
+  - title: “Yes, excessive automation at Tesla was a mistake. To be precise, my mistake. Humans are underrated.”
+    text: That was April 2018. He’d packed Tesla’s factory with robots, and it couldn’t build cars fast enough. So he ripped some of them out.
+    sources: [fortune]
+sources:
+  sec:
+    name: "SpaceX’s stock filing: his degrees"
+    url: https://www.sec.gov/Archives/edgar/data/1181412/000162828026039276/spaceexplorationtechnologi.htm
+  scientific-american:
+    name: "Scientific American: the Wright brothers"
+    url: https://www.scientificamerican.com/blog/observations/why-did-the-wright-brothers-succeed-when-others-failed/
+  ieet:
+    name: "IEET: the gold medal"
+    url: https://archive.ieet.org/articles/musk20121206.html
+  tesla-north:
+    name: "Tesla North: the academy’s announcement"
+    url: https://teslanorth.com/2022/02/09/elon-musk-elected-into-the-national-academy-of-engineering
+  wikipedia-nae:
+    name: "Wikipedia: National Academy of Engineering"
+    url: https://en.wikipedia.org/wiki/National_Academy_of_Engineering
+  evannex:
+    name: "EVANNEX: Zubrin on Musk"
+    url: https://evannex.com/blogs/news/short-warning-good-luck-betting-against-elon-musk-the-man-is-relentless
+  mars-daily:
+    name: "Mars Daily: Zubrin’s criticism, 2025"
+    url: https://marsdaily.com/renowned-mars-expert-says-trump-musk-axis-risks-dooming-mission-999/
+  ladbible:
+    name: "LADbible: the interview, with video"
+    url: https://www.ladbible.com/news/elon-musk-fixes-rocket-after-youtuber-asks-the-right-question-20220516
+  fortune:
+    name: "Fortune: “my mistake”"
+    url: https://fortune.com/2018/04/13/tesla-elon-musk-robot-human-model-3/

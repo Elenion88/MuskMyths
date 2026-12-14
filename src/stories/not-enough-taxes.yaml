@@ -1,0 +1,67 @@
+order: 15
+label: Half true
+claim: “Elon doesn’t pay enough taxes”
+checked: 2026-12-13
+steps:
+  - title: In 2018 he paid no federal income tax.
+    text: None at all. ProPublica got hold of the IRS records.
+    doubt: There it is. He’s dodging.
+    sources: [propublica]
+  - title: It’s legal, and it works like your house.
+    text: If your house doubles in value, you don’t pay tax on the gain until you sell. Musk’s wealth is shares, and the same rule covers them. He doesn’t take a salary.
+    doubt: You can’t live off a house you haven’t sold.
+    sources: [irs, propublica, fortune]
+  - title: You can if you borrow against it. He does.
+    text: A loan isn’t income, so there’s no tax on it. ProPublica compared his federal income tax with how much richer he got.
+    bars:
+      - { label: "How much richer, 2014–2018", value: $13.9 billion, width: 100 }
+      - { label: What he paid, value: $455 million, width: 3.27 }
+    doubt: So make him sell some.
+    sources: [propublica]
+  - title: He let Twitter decide. Over 3.5 million people voted.
+    text: "In November 2021 he offered to sell 10% of his Tesla stock, and 57.9% said yes. He probably had to sell some anyway: he had stock options about to expire, with a big tax bill attached. The poll:"
+    quote: “Much is made lately of unrealized gains being a means of tax avoidance, so I propose selling 10% of my Tesla stock. Do you support this?”
+    doubt: And then he didn’t do it.
+    sources: [cbc, fortune-poll]
+  - title: He sold billions. He said the tax bill was over $11 billion.
+    text: That’s his number, and the IRS doesn’t confirm them. CNBC called it possibly the biggest in US history. It’s nearly what it cost to run the whole IRS that year.
+    bars:
+      - { label: The IRS’s 2021 budget, value: $11.9 billion, width: 100 }
+      - { label: What Musk said he’d pay, value: $11 billion, width: 92 }
+    doubt: One good year. What about Tesla?
+    sources: [cnbc, irs-budget]
+  - title: Tesla reported zero federal income tax for 2025.
+    text: It reported $5.7 billion in US profit. The group that added it up says nothing suggests the tax breaks were illegal. Congress wrote them.
+    doubt: So he’ll never really pay.
+    sources: [itep]
+  - title: “I will probably end up paying over $500B in taxes, inclusive of death.”
+    text: That’s Musk, in 2026. It’s his own guess, and death is doing a lot of the work.
+    sources: [yahoo]
+sources:
+  propublica:
+    name: "ProPublica: the leaked IRS records"
+    url: https://www.propublica.org/article/the-secret-irs-files-trove-of-never-before-seen-records-reveal-how-the-wealthiest-avoid-income-tax
+  irs:
+    name: "IRS: how capital gains work"
+    url: https://www.irs.gov/taxtopics/tc409
+  fortune:
+    name: "Fortune: his pay and his taxes"
+    url: https://fortune.com/2021/12/20/elon-musk-tax-critics-biggest-tax-bill-ever-elizabeth-warren/
+  cbc:
+    name: "CBC: the Twitter poll"
+    url: https://www.cbc.ca/news/business/elon-musk-sell-tesla-stock-twitter-1.6240616
+  fortune-poll:
+    name: "Fortune: why he’d likely sell anyway"
+    url: https://www.fortune.com/2021/11/08/elon-musk-sell-tesla-stock-tweet-twitter-poll
+  cnbc:
+    name: "CNBC: the $11 billion bill"
+    url: https://www.cnbc.com/2021/12/20/elon-musk-says-he-will-pay-over-11-billion-in-taxes-this-year.html
+  irs-budget:
+    name: "Congressional Research Service: the IRS budget"
+    url: https://www.everycrsreport.com/reports/IF11607.html
+  itep:
+    name: "ITEP: Tesla’s 2025 taxes"
+    url: https://itep.org/tesla-reported-zero-federal-income-tax-in-2025/
+  yahoo:
+    name: "Yahoo Finance: the $500 billion guess"
+    url: https://finance.yahoo.com/news/elon-musk-says-ll-pay-111300522.html

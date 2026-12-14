@@ -1,6 +1,6 @@
 ---
 import Page from '../layouts/Page.astro';
-import { SITE, TAGLINE, getStories, panel } from '../lib/stories';
+import { REPO, SITE, TAGLINE, getStories, panel } from '../lib/stories';
 const stories = await getStories();
 const checked = new Date(Math.min(...stories.map((s) => +s.data.checked)));
 const date = checked.toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' });
@@ -21,6 +21,6 @@ const date = checked.toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 
         </li>
       ))}
     </ul>
-    <p class="in foot">Every step links to its source. Facts checked {date}.</p>
+    <p class="in foot">Every step links to its source. Facts checked {date}. <a href={`${REPO}/issues`}>Found a mistake?</a></p>
   </main>
 </Page>

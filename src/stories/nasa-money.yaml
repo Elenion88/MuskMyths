@@ -1,0 +1,61 @@
+order: 7
+label: Myth
+claim: “NASA could do it if it had SpaceX’s money”
+checked: 2026-12-13
+steps:
+  - title: NASA has more.
+    text: This is NASA’s budget for 2025, next to every dollar SpaceX took in that year.
+    bars:
+      - { label: NASA, value: $24.8 billion, width: 100 }
+      - { label: SpaceX, value: $18.7 billion, width: 75 }
+    note: SpaceX’s number includes Starlink, X and its AI business.
+    doubt: NASA’s doing harder things with it.
+    sources: [nasa-budget, sec]
+  - title: One flight of NASA’s moon rocket costs $4.1 billion.
+    text: That’s what NASA’s own watchdog projected in 2021. SpaceX’s whole rocket business took in about that much in 2025, and it launched 165 times.
+    doubt: It’s a much bigger rocket.
+    sources: [nasa-oig, sec]
+  - title: It also gets thrown away every time.
+    text: Everything that flies except the crew’s capsule is used once.
+    doubt: Nobody at NASA thought of landing one?
+    sources: [nasa-oig]
+  - title: NASA had one that could land. In the 1990s.
+    text: The DC-X was a small test rocket that took off and landed standing up. After a 1996 fire, NASA chose not to rebuild it. It spent $922 million on a space plane instead. That one never flew.
+    doubt: At least NASA got back to the moon.
+    sources: [dc-x, x-33]
+  - title: It did. SpaceX hasn’t.
+    text: In April 2026 NASA’s rocket sent four astronauts around the moon and home again. No one had gone that far since 1972.
+    doubt: So NASA doesn’t need SpaceX.
+    sources: [artemis-ii]
+  - title: It hired SpaceX to do the landing.
+    text: In 2021 NASA chose Starship to take its astronauts down to the surface, for $2.89 billion. That’s less than one flight of its own rocket. It hasn’t happened yet.
+    doubt: With a landing trick NASA had first.
+    sources: [nasa-lander, nasa-oig]
+  - title: “Just continuing the great work of the DC-X project!”
+    text: Musk wrote that in 2013, to two of the people who had run it. SpaceX was practicing landings with a test rocket of its own.
+    sources: [space-review]
+sources:
+  nasa-budget:
+    name: "NASA: its budget"
+    url: https://www.nasa.gov/wp-content/uploads/2025/05/fy-2026-budget-technical-supplement-002.pdf
+  sec:
+    name: "SpaceX’s stock filing: 2025 results"
+    url: https://www.sec.gov/Archives/edgar/data/1181412/000162828026039276/spaceexplorationtechnologi.htm
+  nasa-oig:
+    name: "NASA’s inspector general: what the moon rocket costs"
+    url: https://oig.nasa.gov/docs/IG-22-003.pdf
+  dc-x:
+    name: "Wikipedia: the DC-X"
+    url: https://en.wikipedia.org/wiki/McDonnell_Douglas_DC-X
+  x-33:
+    name: "Wikipedia: the X-33 space plane"
+    url: https://en.wikipedia.org/wiki/Lockheed_Martin_X-33
+  artemis-ii:
+    name: "Wikipedia: Artemis II"
+    url: https://en.wikipedia.org/wiki/Artemis_II
+  nasa-lander:
+    name: "NASA: SpaceX picked for the moon landing"
+    url: https://www.nasa.gov/news-release/as-artemis-moves-forward-nasa-picks-spacex-to-land-next-americans-on-moon/
+  space-review:
+    name: "The Space Review: from DC-X to SpaceX"
+    url: https://www.thespacereview.com/article/3556/1

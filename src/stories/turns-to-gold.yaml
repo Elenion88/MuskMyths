@@ -1,0 +1,59 @@
+order: 12
+label: Myth
+claim: “Everything Elon touches turns to gold”
+checked: 2026-12-13
+steps:
+  - title: His solar roof was supposed to go on 1,000 homes a week.
+    text: Three years later, researchers counted about 3,000 in the whole US. That’s three weeks’ worth. Tesla said the count was wrong.
+    doubt: Everyone has one dud.
+    sources: [nbc-connecticut, drive-tesla]
+  - title: He showed off a new Roadster in 2017. It was due in 2020.
+    text: Now it’s due in 2028.
+    doubt: Late isn’t failed.
+    sources: [motor1, techcrunch-roadster]
+  - title: He paid $44 billion for Twitter. In 2025 he valued it at $33 billion.
+    text: He’d renamed it X by then. The buyer was another company of his.
+    bars:
+      - { label: What he paid in 2022, value: $44 billion, width: 100 }
+      - { label: His own price in 2025, value: $33 billion, width: 75 }
+    doubt: At least Tesla’s winning.
+    sources: [fortune]
+  - title: Tesla isn’t the biggest electric car maker any more.
+    text: China’s BYD passed it in 2025. Tesla’s sales fell for the second year in a row.
+    bars:
+      - { label: BYD, value: 2.26 million, width: 100 }
+      - { label: Tesla, value: 1.64 million, width: 72.6 }
+    doubt: Then how did he get so rich?
+    sources: [nbc-news]
+  - title: The ones that work are enormous.
+    text: When SpaceX went public in June 2026, it was valued at $1.77 trillion. One of those pays for a lot of solar roofs.
+    doubt: I’d rather just not fail.
+    sources: [wikipedia-ipo]
+  - title: “We don’t want that much failure.”
+    text: "That’s Charlie Munger, Warren Buffett’s partner, on why they’d never do it Musk’s way. He also said: “He likes taking on the impossible job and doing it. We’re different.”"
+    sources: [yahoo]
+sources:
+  nbc-connecticut:
+    name: "CNBC, at NBC Connecticut: the solar roof count"
+    url: https://www.nbcconnecticut.com/news/business/money-report/tesla-has-only-installed-3000-solar-roof-systems-in-the-u-s-far-below-forecast-study-finds/3004407/
+  drive-tesla:
+    name: "Drive Tesla: Tesla disputes the count"
+    url: https://driveteslacanada.ca/news/tesla-corrects-study-claiming-it-installed-only-3000-solar-roofs-in-the-us/
+  motor1:
+    name: "Motor1: the Roadster’s delays"
+    url: https://motor1.com/news/809958/tesla-roadster-demo-pushed-october
+  techcrunch-roadster:
+    name: "TechCrunch: the Roadster, October 2026"
+    url: https://techcrunch.com/2026/10/15/tesla-reveals-spacex-powered-roadster-that-flies-and-falls-with-style/
+  fortune:
+    name: "Fortune: X sold for $33 billion"
+    url: https://fortune.com/2025/03/28/musk-xai-startup-bought-x-twitter-33-billion-valuation/
+  nbc-news:
+    name: "NBC News: BYD passes Tesla"
+    url: https://www.nbcnews.com/business/autos/tesla-loses-title-worlds-biggest-ev-maker-sales-fall-rcna251932
+  wikipedia-ipo:
+    name: "Wikipedia: SpaceX goes public"
+    url: https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX
+  yahoo:
+    name: "Yahoo Finance: Munger on Musk"
+    url: https://finance.yahoo.com/news/charlie-munger-shared-perspective-elon-165243330.html

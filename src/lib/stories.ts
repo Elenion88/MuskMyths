@@ -2,6 +2,7 @@ import { getCollection } from 'astro:content';
 
 export const SITE = 'MuskMyths';
 export const TAGLINE = 'Where they come to die.';
+export const REPO = 'https://github.com/Elenion88/muskmyths';
 
 export const getStories = async () =>
   (await getCollection('stories')).sort((a, b) => a.data.order - b.data.order);
