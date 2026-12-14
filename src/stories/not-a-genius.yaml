@@ -1,5 +1,4 @@
 order: 9
-label: Opinion
 claim: “Elon’s no genius”
 checked: 2026-12-13
 steps:
@@ -19,14 +18,10 @@ steps:
     doubt: That’s him telling his own story.
     sources: [wired]
   - title: Bill Gates can’t stand his politics. He still calls him “super-smart.”
-    text: "Gates said it in January 2025, in an interview attacking Musk for “populist stirring”:"
+    text: "Gates said it in January 2025, in the middle of complaining about him:"
     quote: “If someone is super-smart, and he is, they should think how they can help out.”
-    doubt: Smart people still get big things wrong.
+    doubt: So he was just born smart.
     sources: [fortune]
-  - title: He does. In March 2020 he predicted almost no new Covid cases by the end of April.
-    text: By then the US had passed a million cases, and more than 58,000 people had died.
-    doubt: See? Not a genius.
-    sources: [the-week]
   - title: “I think most people can learn a lot more than they think they can.”
     text: "Someone on Reddit asked him how he learns so much so fast. That was his answer. The next line: “They sell themselves short without trying.”"
     sources: [farnam-street]
@@ -46,9 +41,6 @@ sources:
   fortune:
     name: "Fortune: Gates on Musk"
     url: https://fortune.com/2025/01/28/bill-gates-elon-musk-politics-europe-starmer-germany/
-  the-week:
-    name: "The Week: the Covid prediction"
-    url: https://theweek.com/speedreads/911675/elon-musk-who-predicted-close-zero-new-coronavirus-cases-by-end-april-demands-free-america
   farnam-street:
     name: "Farnam Street: his Reddit answer"
     url: https://fs.blog/elon-musk-knowledge

@@ -9,7 +9,7 @@ export const getStaticPaths = (async () => [
   { params: { name: 'home' }, props: { top: '', headline: SITE, color: panel(1) } },
   ...(await getStories()).map((s, i) => ({
     params: { name: s.id },
-    props: { top: s.data.label, headline: s.data.claim, color: panel(i) },
+    props: { top: 'Things people say about Elon', headline: s.data.claim, color: panel(i) },
   })),
 ]) satisfies GetStaticPaths;
 

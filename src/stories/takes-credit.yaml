@@ -1,5 +1,4 @@
 order: 18
-label: Myth
 claim: “He takes credit for his engineers’ ideas”
 checked: 2026-12-13
 steps:
@@ -28,7 +27,7 @@ steps:
     sources:
       - nbc-news
   - title: Then they caught the other half.
-    text: On November 14, 2026, the tower caught the Starship itself, back from almost a day in orbit. The booster on that flight didn’t make it back to the tower. The ship did.
+    text: On November 14, 2026, the tower caught the Starship itself, back from almost a day in orbit.
     doubt: Why not just use landing legs?
     sources:
       - the-space-road

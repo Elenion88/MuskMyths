@@ -1,34 +1,20 @@
 order: 10
-label: Myth
 claim: “Reusing rockets doesn’t save money”
 checked: 2026-12-13
 steps:
-  - title: The boss of SpaceX’s biggest US rival said so.
-    text: "Tory Bruno ran United Launch Alliance. In 2020 he talked about landing rockets and flying them again:"
+  - title: It cut SpaceX’s costs by $240 million in one year.
+    text: That’s in its 2026 stock filing. Reusing boosters is “lowering the cost of each launch,” it says. SpaceX launched 165 times that year.
+    doubt: The experts said it couldn’t work.
+    sources: [sec]
+  - title: They did. One ran SpaceX’s biggest US rival.
+    text: "Tory Bruno was the boss of United Launch Alliance. In 2020 he said this about landing rockets and flying them again:"
     quote: “It’s pretty darn hard to make that actually save money.”
-    doubt: He’d know.
+    doubt: It only works if you launch all the time.
     sources: [teslarati]
-  - title: Europe’s rocket maker agreed.
-    text: "Its boss in 2018: say Europe had ten launches a year and a rocket it could use ten times."
-    quote: “Then we would build exactly one rocket per year. That doesn’t make sense.”
-    doubt: NASA must have checked.
-    sources: [emsnow]
-  - title: A NASA paper said it hadn’t saved anything so far.
-    text: That was 2018. It said reuse had probably made the Space Shuttle more expensive to launch.
-    doubt: Case closed, then.
-    sources: [nasa-ames]
-  - title: Then SpaceX opened its books.
-    text: Its 2026 stock filing says reusing boosters cut costs by $240 million in 2025, “lowering the cost of each launch.” It launched 165 times that year.
-    doubt: So launches got cheaper for customers?
-    sources: [sec]
-  - title: No. The price stayed about the same.
-    text: That’s in the filing too. For now, the savings mostly go to SpaceX.
-    doubt: One company with its own satellites. It’d never work for anyone else.
-    sources: [sec]
-  - title: German researchers say it pays off after three launches a year.
-    text: Germany’s space agency ran the numbers in 2024, including the cost of developing the rocket.
+  - title: Three launches a year is enough.
+    text: Germany’s space agency ran the numbers in 2024. It even counted the cost of developing the rocket.
     doubt: What does Tory Bruno say now?
-    sources: [dlr, emsnow]
+    sources: [dlr]
   - title: He works for a company that reuses rockets.
     text: In December 2025 he joined Jeff Bezos’s Blue Origin. Four months later it launched a used booster.
     sources: [spaceflight-now, ctv-news]
@@ -36,12 +22,6 @@ sources:
   teslarati:
     name: "Teslarati: Bruno on reuse, 2020"
     url: https://www.teslarati.com/spacex-critic-ula-ceo-reusable-rockets-economic-nonsense/
-  emsnow:
-    name: "EMSNow: Europe’s view of reuse"
-    url: https://www.emsnow.com/new-european-space-study-low-launch-rates-dont-kill-reusability/
-  nasa-ames:
-    name: "NASA Ames: the 2018 cost paper"
-    url: https://ntrs.nasa.gov/api/citations/20200001093/downloads/20200001093.pdf
   sec:
     name: "SpaceX’s stock filing: launch costs"
     url: https://www.sec.gov/Archives/edgar/data/1181412/000162828026039276/spaceexplorationtechnologi.htm

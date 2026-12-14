@@ -13,13 +13,13 @@ export const getStaticPaths = (async () => {
 }) satisfies GetStaticPaths;
 
 const { story, next } = Astro.props;
-const { claim, label, steps, sources } = story.data;
+const { claim, steps, sources } = story.data;
 const leads = ['', 'Not only that…', 'But wait…', 'It keeps going.', 'There’s more.', 'And then…', 'Still not done.'];
 const shortName = (id: string) => sources[id].name.split(':')[0];
 ---
 <Page title={claim} description={steps[0].title} image={`/og/${story.id}.png`}>
   <main class="story">
-    <div class="in bar"><a href="/">← All stories</a><span>{label}</span></div>
+    <div class="in bar"><a href="/">← All stories</a></div>
     <h1 class="in claim">{claim}</h1>
     {steps.map((step, i) => {
       const last = i === steps.length - 1;

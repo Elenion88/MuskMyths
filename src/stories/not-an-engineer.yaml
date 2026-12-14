@@ -1,10 +1,9 @@
 order: 5
-label: Myth
 claim: “Elon isn’t an engineer”
 checked: 2026-12-13
 steps:
-  - title: He has no engineering degree. Neither did the Wright brothers.
-    text: Musk studied physics and business. The Wrights never went to college at all.
+  - title: The Wright brothers didn’t have an engineering degree either.
+    text: They never went to college at all. Musk studied physics and business.
     doubt: He’s not the Wright brothers.
     sources: [sec, scientific-american]
   - title: In 2012 he won the same gold medal they did.
@@ -16,7 +15,7 @@ steps:
     doubt: His staff did that. He signs the checks.
     sources: [tesla-north, wikipedia-nae]
   - title: One of his critics watched him learn it.
-    text: "Robert Zubrin is an aerospace engineer who has known Musk since 2001. These days he accuses Musk of “hubris and arrogance.” He also said this:"
+    text: "Robert Zubrin is an aerospace engineer who has known Musk since 2001. He’s no fan of Musk these days. He still said this:"
     quote: “… he did not know anything about rockets. Nothing. That was in 2001. By 2007 he knew everything about rockets.”
     doubt: Knowing isn’t designing.
     sources: [evannex, mars-daily]
@@ -24,11 +23,11 @@ steps:
     text: "In 2021 Musk was explaining why Starship’s booster could do without its extra steering thrusters. Tim Dodd asked if that was only for the booster. Musk stopped and thought."
     quote: “Although, arguably, now you mentioned it, it might be wise to do this for the ship too.”
     note: Within a year, SpaceX had made the change.
-    doubt: He must get plenty wrong, too.
+    doubt: One good catch.
     sources: [ladbible]
-  - title: “Yes, excessive automation at Tesla was a mistake. To be precise, my mistake. Humans are underrated.”
-    text: That was April 2018. He’d packed Tesla’s factory with robots, and it couldn’t build cars fast enough. So he ripped some of them out.
-    sources: [fortune]
+  - title: “Elon’s more of a hands-on engineer.”
+    text: That’s Bill Gates, in 2020. He’d been asked if Musk was the next Steve Jobs.
+    sources: [cnbc]
 sources:
   sec:
     name: "SpaceX’s stock filing: his degrees"
@@ -54,6 +53,6 @@ sources:
   ladbible:
     name: "LADbible: the interview, with video"
     url: https://www.ladbible.com/news/elon-musk-fixes-rocket-after-youtuber-asks-the-right-question-20220516
-  fortune:
-    name: "Fortune: “my mistake”"
-    url: https://fortune.com/2018/04/13/tesla-elon-musk-robot-human-model-3/
+  cnbc:
+    name: "CNBC: Gates on Musk and Jobs"
+    url: https://www.cnbc.com/2020/09/18/bill-gates-difference-between-elon-musk-and-steve-jobs-as-leaders.html

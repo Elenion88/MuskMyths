@@ -1,5 +1,4 @@
 order: 20
-label: Myth
 claim: “Electric cars were coming anyway”
 checked: 2026-12-13
 steps:
@@ -27,12 +26,12 @@ steps:
     sources:
       - wikipedia-2
   - title: One in four new cars is now electric.
-    text: "That’s worldwide, in 2025: more than 20 million cars. Most of them weren’t Teslas. More than half were sold in China, whose government pushed hard for them."
+    text: "That’s worldwide, in 2025: more than 20 million cars."
     bars:
       - label: Share of new cars, 2025
         value: 1 in 4
         width: 25
-    doubt: So Tesla’s losing its own race.
+    doubt: Most of those aren’t Teslas.
     sources:
       - international-energy-agency
   - title: He never thought Tesla could win it alone. So in 2014 he opened its patents.

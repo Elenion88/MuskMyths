@@ -1,5 +1,4 @@
 order: 7
-label: Myth
 claim: “NASA could do it if it had SpaceX’s money”
 checked: 2026-12-13
 steps:
@@ -21,14 +20,10 @@ steps:
     sources: [nasa-oig]
   - title: NASA had one that could land. In the 1990s.
     text: The DC-X was a small test rocket that took off and landed standing up. After a 1996 fire, NASA chose not to rebuild it. It spent $922 million on a space plane instead. That one never flew.
-    doubt: At least NASA got back to the moon.
+    doubt: NASA’s still the one going back to the moon.
     sources: [dc-x, x-33]
-  - title: It did. SpaceX hasn’t.
-    text: In April 2026 NASA’s rocket sent four astronauts around the moon and home again. No one had gone that far since 1972.
-    doubt: So NASA doesn’t need SpaceX.
-    sources: [artemis-ii]
-  - title: It hired SpaceX to do the landing.
-    text: In 2021 NASA chose Starship to take its astronauts down to the surface, for $2.89 billion. That’s less than one flight of its own rocket. It hasn’t happened yet.
+  - title: It hired SpaceX to land there.
+    text: In 2021 NASA chose Starship to take its astronauts down to the surface, for $2.89 billion. That’s less than one flight of NASA’s own rocket.
     doubt: With a landing trick NASA had first.
     sources: [nasa-lander, nasa-oig]
   - title: “Just continuing the great work of the DC-X project!”
@@ -50,9 +45,6 @@ sources:
   x-33:
     name: "Wikipedia: the X-33 space plane"
     url: https://en.wikipedia.org/wiki/Lockheed_Martin_X-33
-  artemis-ii:
-    name: "Wikipedia: Artemis II"
-    url: https://en.wikipedia.org/wiki/Artemis_II
   nasa-lander:
     name: "NASA: SpaceX picked for the moon landing"
     url: https://www.nasa.gov/news-release/as-artemis-moves-forward-nasa-picks-spacex-to-land-next-americans-on-moon/

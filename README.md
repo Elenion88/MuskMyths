@@ -26,7 +26,6 @@ To use your own server, copy `.env.example` to `.env`, fill it in, and run `npm 
 Each story is one file in `src/stories/`. The file name becomes the link: `neuralink-hype.yaml` is at `/neuralink-hype/`.
 
 - `order`: position on the home page
-- `label`: the small tag, such as `Myth`, `Half true` or `True`
 - `claim`: what people say
 - `checked`: when the facts were last checked
 - `steps`: three or more. Each has a `title`, `text`, `sources`, and a `doubt` that leads to the next step. The last step has no doubt.
@@ -39,13 +38,13 @@ The build stops if a step has no source, cites one that isn't listed, or leaves 
 ## Writing a story
 
 - Each fact should top the last one. End on a line that sticks.
-- If the claim is partly right, say so early.
-- Put the fact a critic would raise into a step. Don't leave it out.
+- Answer the criticism with facts and successes. Don't raise new criticisms or add side complaints.
+- Every fact has to be true and sourced. If a claim can't be answered honestly, don't write that story.
 - Use the exact words in quotes.
 
 ## Found a mistake?
 
-Open an issue with a source, or fix the story file and send a pull request. That includes facts that make Musk look worse.
+Open an issue with a source, or fix the story file and send a pull request.
 
 ## License
 

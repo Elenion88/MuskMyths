@@ -1,5 +1,4 @@
 order: 1
-label: Myth
 claim: “Neuralink is just hype”
 checked: 2026-12-13
 steps:
@@ -21,7 +20,7 @@ steps:
     sources:
       - neuralink
   - title: Now it’s about 35 people.
-    text: It’s still a trial, and it isn’t approved for sale. One of them, Nick, hadn’t been able to move his limbs for four years. He has fed himself with a robotic arm he controls by thought.
+    text: They’re all volunteers in a trial. One of them, Nick, hadn’t been able to move his limbs for four years. He has fed himself with a robotic arm he controls by thought.
     dots:
       count: 35
       label: 35 dots, one for each person

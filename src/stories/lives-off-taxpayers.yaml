@@ -1,5 +1,4 @@
 order: 21
-label: Myth
 claim: “SpaceX lives off taxpayers”
 checked: 2026-12-13
 steps:
@@ -29,7 +28,7 @@ steps:
     sources:
       - air-space-forces
   - title: NASA’s own rocket would have cost up to $1.5 billion more.
-    text: "That’s NASA’s figure for launching one probe to Jupiter’s moon Europa. NASA hired SpaceX for $178 million instead. The trade: the trip takes about three years longer."
+    text: "That’s NASA’s figure for launching one probe to Jupiter’s moon Europa. NASA hired SpaceX for $178 million instead."
     doubt: Taxpayers paid to develop that rocket, though.
     sources:
       - spaceflight-now

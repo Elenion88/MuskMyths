@@ -1,5 +1,4 @@
 order: 14
-label: Half true
 claim: “Elon only cares about money, not people”
 checked: 2026-12-13
 steps:
@@ -12,24 +11,20 @@ steps:
     quote: “I gave Tesla last of my remaining cash from PayPal. Didn’t even own a house or anything sellable.”
     doubt: And it made him the richest man alive.
     sources: [cleantechnica]
-  - title: A welder he hired at $28 an hour ended up with about $880,000.
-    text: Juan Hernandez joined SpaceX in 2015 and got stock with the job. That’s what it was worth when the company went public in June 2026. More than 4,400 workers and ex-workers were expected to become millionaires. The price has swung a lot since.
+  - title: A welder hired at $28 an hour got about $880,000 in stock.
+    text: Juan Hernandez joined SpaceX in 2015. That’s what his shares were worth at the price the company went public for in June 2026. More than 4,400 workers and ex-workers were expected to become millionaires.
     doubt: What about people who don’t work for him?
-    sources: [fortune-ipo, wikipedia-ipo]
+    sources: [fortune-ipo]
   - title: He paid for clean water in every Flint school.
-    text: In 2018 his foundation gave $480,000 for filters in all 12 schools. In 2021 he pledged $50 million to a children’s cancer hospital.
-    doubt: Nice. Now do the people who get hurt at his companies.
-    sources: [edweek, fox-business]
-  - title: They do get hurt. At one SpaceX site, six times as often as the industry average.
-    text: That was 2022. Reuters counted at least 600 injuries at SpaceX since 2014. And in 2022 his charity gave away far less than the law requires.
-    doubt: And the foreign aid cuts?
-    sources: [reuters, fortune-foundation]
-  - title: That’s the hardest one to answer.
-    text: In 2025 he pushed to shut down USAID, America’s foreign aid agency, and joked about feeding it “into the wood chipper.” An early study of Zambia, not yet reviewed by other scientists, found deaths among HIV patients it had been helping rose 26%.
-    doubt: So what does he care about?
-    sources: [fortune-usaid, yahoo, opb]
+    text: In 2018 his foundation gave $480,000 for filters in all 12 schools, so kids could use the drinking fountains again.
+    doubt: That’s pocket change for him.
+    sources: [edweek]
+  - title: He put up $100 million to clean the air.
+    text: It was a contest to pull carbon dioxide out of the sky. In 2025 the $50 million top prize went to Mati Carbon, which does it with crushed rock. He’d also pledged $50 million to a children’s cancer hospital.
+    doubt: So what is he actually after?
+    sources: [xprize, fox-business]
   - title: “If we can go to Mars and beyond, that will be far more important in historical context than anything we do today.”
-    text: He was 31. SpaceX had never launched a thing. You can argue he puts that ahead of people. It’s a lot harder to argue he’s in it for the money.
+    text: He was 31, and SpaceX had never launched a thing. He’s been saying it ever since.
     sources: [wharton]
 sources:
   wikipedia-oasis:
@@ -41,30 +36,15 @@ sources:
   fortune-ipo:
     name: "Fortune: SpaceX’s new millionaires"
     url: https://fortune.com/2026/06/11/spacex-ipo-wealth-jumps-executives-to-skilled-trade-welders-becoming-millionaires-elon-musk-trillionaire-status/
-  wikipedia-ipo:
-    name: "Wikipedia: SpaceX goes public"
-    url: https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX
   edweek:
     name: "Education Week: the Flint schools"
     url: https://www.edweek.org/leadership/billionaire-elon-musk-donates-480k-to-help-flint-schools-deal-with-water-crisis/2018/10
   fox-business:
     name: "Fox Business: the St. Jude pledge"
     url: https://foxbusiness.com/lifestyle/elon-musk-donates-50m-inspiration4-st-judes-fundraiser
-  reuters:
-    name: "Reuters, in Insurance Journal: SpaceX injuries"
-    url: https://www.insurancejournal.com/news/national/2023/11/13/747927.htm
-  fortune-foundation:
-    name: "Fortune: his foundation’s shortfall"
-    url: https://fortune.com/2024/03/11/elon-musk-tesla-billionaire-charity-donation-non-profit-foundation/
-  fortune-usaid:
-    name: "Fortune: shutting down USAID"
-    url: https://fortune.com/2025/02/03/elon-musk-president-trump-shuttering-usaid-beyond-repair/
-  yahoo:
-    name: "The Hill, at Yahoo: the “wood chipper” post"
-    url: https://www.yahoo.com/news/terrified-musk-puts-usaid-wood-171642883.html
-  opb:
-    name: "NPR, at OPB: the Zambia study"
-    url: https://www.opb.org/article/2026/12/08/hiv-deaths-rose-by-26percent-in-zambia-after-usaid-cuts/
   wharton:
     name: "Wharton Magazine: Musk in early 2003"
     url: https://magazine.wharton.upenn.edu/issues/winter-2003/planning-the-next-giant-step
+  xprize:
+    name: "XPRIZE: the carbon removal winners"
+    url: https://go.xprize.org/news/xprize-makes-history-awards-100m-prize-for-groundbreaking-carbon-removal-solutions

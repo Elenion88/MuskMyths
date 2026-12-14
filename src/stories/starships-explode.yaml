@@ -1,39 +1,35 @@
 order: 3
-label: Half true
 claim: “Starships keep blowing up. They’re bad at rockets.”
 checked: 2026-12-13
 steps:
-  - title: Six of the first nine Starships were lost.
-    text: They were test flights, but they weren’t harmless. When one blew up over the Caribbean in January 2025, at least 11 planes had to hurry out of the way.
+  - title: “With a test like this, success comes from what we learn.”
+    text: SpaceX said that the day its first Starship blew up, in April 2023. These are test flights with no crew. You fly it, find out what breaks, fix it and fly again.
+    doubt: So what did they learn?
+    sources: [cnbc, starship-launches]
+  - title: How to bring it back. The last six Starships all made it.
+    text: From August 2025 to November 2026, every one came down under control. The last two each put 26 satellites in orbit first.
     rockets: 6
-    doubt: Rockets that work don’t do that.
-    sources: [starship-launches, propublica]
-  - title: SpaceX’s other rocket has worked 708 times out of 711.
-    text: That’s the Falcon 9. It carries NASA’s astronauts to the space station.
+    doubt: Blowing up rockets is a strange way to build one.
+    sources: [starship-launches, flight-13]
+  - title: They built the last one that way too. They even made a blooper reel.
+    text: "SpaceX crashed booster after booster while teaching the Falcon 9 to land. Then it set the crashes to music and posted them. One caption:"
+    quote: “Well, technically it did land … Just not in one piece.”
+    doubt: And how did that rocket turn out?
+    sources: [scientific-american]
+  - title: It has worked 708 times out of 711.
+    text: The Falcon 9 now carries NASA’s astronauts to the space station. Guinness gives it the record for the most launches in a row without a failure.
     bars:
       - { label: Worked, value: "708", width: 100 }
       - { label: Didn’t fully work, value: "3", width: 0.4 }
-    doubt: So they got that one right the first time.
-    sources: [falcon-9]
-  - title: They wrecked so many of those that they made a blooper reel.
-    text: "SpaceX crashed booster after booster while learning to land it. In 2017 it set the crashes to music and posted them. One caption:"
-    quote: “Well, technically it did land … Just not in one piece.”
-    doubt: Serious space programs don’t work like that.
-    sources: [scientific-american]
-  - title: The rocket meant to launch America’s first satellite failed eight times out of 11.
-    text: It was called Vanguard. When it blew up on the launch pad in 1957, the press called it Kaputnik. Less than twelve years later the same country was walking on the moon.
-    bars:
-      - { label: Failed, value: "8", width: 100 }
-      - { label: Reached orbit, value: "3", width: 37.5 }
-    doubt: Fine. So when does Starship stop blowing up?
+    doubt: America didn’t get to the moon by blowing things up.
+    sources: [falcon-9, guinness]
+  - title: It did, actually. The rocket meant to launch its first satellite failed eight times out of 11.
+    text: It was called Vanguard. When it blew up on the launch pad in 1957, the press called it Kaputnik. Less than twelve years later, the same country was walking on the moon.
+    doubt: So blowing up is part of the job.
     sources: [vanguard]
-  - title: The last six Starships all made it back.
-    text: From August 2025 to November 2026, every one came down under control. The last two each put 26 working satellites in orbit first. The boosters underneath them are still hit and miss.
-    doubt: Why not just get it right before you launch?
-    sources: [starship-launches, flight-13]
   - title: “We messed up a lot before it finally worked, but there’s some epic explosion footage.”
-    text: That’s how Musk announced the blooper reel. All those crashes were the Falcon 9, the one that’s now worked 708 times.
-    sources: [scientific-american, falcon-9]
+    text: That’s how Musk announced the blooper reel.
+    sources: [scientific-american]
 sources:
   starship-launches:
     name: "Wikipedia: every Starship launch"
@@ -41,9 +37,6 @@ sources:
   flight-13:
     name: "Wikipedia: Starship’s 13th flight"
     url: https://en.wikipedia.org/wiki/Starship_flight_test_13
-  propublica:
-    name: "ProPublica: planes and Starship debris"
-    url: https://www.propublica.org/article/spacex-faa-launch-airlines-safety-explosions-florida-caribbean
   falcon-9:
     name: "Wikipedia: Falcon 9’s record"
     url: https://en.wikipedia.org/wiki/Falcon_9
@@ -53,3 +46,9 @@ sources:
   vanguard:
     name: "Wikipedia: the Vanguard rocket"
     url: https://en.wikipedia.org/wiki/Vanguard_(rocket)
+  cnbc:
+    name: "CNBC: Starship’s first flight"
+    url: https://www.cnbc.com/2023/04/20/spacex-starship-orbital-launch-attempt-live-updates.html
+  guinness:
+    name: "Guinness World Records: the longest streak"
+    url: https://www.guinnessworldrecords.com/world-records/most-successful-commercial-rocket-launcher

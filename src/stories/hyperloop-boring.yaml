@@ -1,5 +1,4 @@
 order: 16
-label: Half true
 claim: “Hyperloop was the Boring Company, and it failed”
 checked: 2026-12-13
 steps:
@@ -7,25 +6,21 @@ steps:
     text: In 2013 Musk published a plan for shooting passengers through a tube with most of the air pumped out. He said Tesla and SpaceX were “more than enough” work, so other people should build it.
     doubt: They did build it. It flopped.
     sources: [nbc-news, wikipedia-hyperloop]
-  - title: It did. It wasn’t his company.
+  - title: That was somebody else’s company.
     text: Hyperloop One raised more than $450 million and shut down in 2023. Richard Branson’s Virgin was an investor. A company from Dubai owned most of it.
     doubt: The Boring Company is Musk’s, though.
     sources: [fortune-hyperloop]
   - title: That one digs tunnels for cars. It’s given over 4 million rides.
-    text: That’s the company’s own count, all in Las Vegas. In 2017 he did say he’d build a hyperloop himself, with the Boring Company digging the tunnels. That hasn’t happened.
-    doubt: It’s Teslas in a tunnel. Build something normal.
-    sources: [boring-company, fortune-2017]
+    text: They’re all in Las Vegas, so far. Most take between two and eight minutes.
+    doubt: Teslas in a tunnel. Build something normal.
+    sources: [boring-company]
   - title: Something normal bid $215 million.
-    text: Las Vegas wanted a way to move people around its convention center. Musk’s tunnel came in under $50 million. The runner-up offered a more traditional system, above ground. The mayor preferred it and said it could be built for $85 million. The rest of the board outvoted the mayor.
+    text: Las Vegas wanted a way to move people around its convention center. The runner-up offered a more traditional system, above ground.
     bars:
       - { label: The runner-up’s first bid, value: $215 million, width: 100 }
       - { label: The Boring Company, value: $48.7 million, width: 22.7 }
-    doubt: Cheap, then. What went wrong?
+    doubt: One city fell for it.
     sources: [construction-dive]
-  - title: Plenty. Chicago and Los Angeles never got theirs.
-    text: Those plans were dropped. Vegas was promised cars that drive themselves, and people still drive them. Nevada cited the company after two firefighters were burned by chemicals in a tunnel, then withdrew the citations.
-    doubt: So it’s fizzling out.
-    sources: [wikipedia-boring, wikipedia-loop, fortune-safety]
   - title: In February 2026, Dubai signed up.
     text: It starts with four stations and four miles. The full plan is 19 stations.
     doubt: Who even starts a tunnel company?
@@ -46,21 +41,12 @@ sources:
   boring-company:
     name: "The Boring Company: Vegas Loop"
     url: https://www.boringcompany.com/vegas-loop
-  fortune-2017:
-    name: "Fortune: Musk says he’ll build a hyperloop, 2017"
-    url: https://fortune.com/2017/08/04/elon-musk-building-hyperloop-tunnel-system/
   construction-dive:
     name: "Construction Dive: the two bids"
     url: https://www.constructiondive.com/news/las-vegas-tunnel-could-still-go-to-boring-co-competitor/555109/
-  wikipedia-boring:
-    name: "Wikipedia: The Boring Company’s projects"
-    url: https://en.wikipedia.org/wiki/The_Boring_Company
   wikipedia-loop:
     name: "Wikipedia: the convention center loop"
     url: https://en.wikipedia.org/wiki/Las_Vegas_Convention_Center_Loop
-  fortune-safety:
-    name: "Fortune: the firefighters and the fines"
-    url: https://fortune.com/2025/11/12/elon-musk-boring-company-tunnels-injuries-osha-citations-fines-rescinded-nevada-governor-office-documents-altered
   dubai:
     name: "Dubai government: the agreement"
     url: https://mediaoffice.ae/en/news/2026/february/03-02/rta-signs-agreement-with-the-boring-company-to-commence-implementation-of-dubai-loop

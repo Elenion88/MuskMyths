@@ -1,5 +1,4 @@
 order: 24
-label: Myth
 claim: “Elon’s just the money guy”
 checked: 2026-12-13
 steps:
@@ -26,7 +25,7 @@ steps:
     sources:
       - mueller-s-2022
   - title: “No, we owned it. We loved it.”
-    text: That’s Mueller, in 2026, answering people who call SpaceX’s staff suckers. He’s also said he learned never to tell Musk no. But he’d never met anyone, he said, who “energizes the people to want to do it” like that.
+    text: That’s Mueller, in 2026, answering people who call SpaceX’s staff suckers. He’d never met anyone, he said, who “energizes the people to want to do it” like that.
     sources:
       - transcript-of-mueller-2
       - business-insider

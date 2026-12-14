@@ -21,7 +21,6 @@ const stories = defineCollection({
   schema: z
     .strictObject({
       order: z.number(),
-      label: z.string(),
       claim: z.string().regex(/^“.+”$/, 'Every title is something people say, in curly quotes'),
       checked: z.coerce.date(),
       steps: z.array(step).min(3),

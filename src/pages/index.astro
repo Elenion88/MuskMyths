@@ -16,7 +16,7 @@ const date = checked.toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 
       {stories.map((s, i) => (
         <li>
           <a class:list={['pick', panel(i).name]} href={`/${s.id}/`}>
-            <div class="in"><small>{s.data.label}</small><span>{s.data.claim}</span></div>
+            <div class="in"><span>{s.data.claim}</span></div>
           </a>
         </li>
       ))}
