@@ -1,0 +1,42 @@
+order: 14
+claim: “Gwynne Shotwell is the one who really runs SpaceX”
+checked: 2026-12-13
+steps:
+  - title: "He created the job and talked her into it."
+    text: "In 2002 she stopped by SpaceX and told Musk he needed someone to sell his rockets. He offered her the job. She became employee number seven. Now she’s president and runs it day to day."
+    doubt: "So she does the work and he takes the bow."
+    sources: [wikipedia, fortune]
+  - title: "Ask her who does what."
+    text: "He’s the chief executive and the top technical officer. This is how she splits it:"
+    quote: “He focuses on the future…on strategy and deep dives on the technical [side]. I focus on things that are helpful to customers today to earn money.”
+    doubt: "She’s the adult who tells him no."
+    sources: [fortune]
+  - title: "She tells people not to say no."
+    text: "Her advice, from 2018:"
+    quote: “When Elon says something, you have to pause and not immediately blurt out, ‘Well, that’s impossible.’”
+    doubt: "He must be awful to work for."
+    sources: [cnbc]
+  - title: "“I love working for Elon. I have always loved working for Elon.”"
+    text: "That’s Shotwell in 2026, almost 24 years in. “He gives me the freedom and flexibility to do my job,” she said."
+    doubt: "She has to say that."
+    sources: [time]
+  - title: "She could quit tomorrow. She has about $2 billion."
+    text: "That’s what her shares were worth when SpaceX went public in June 2026."
+    doubt: "So why does she stay?"
+    sources: [fortune]
+  - title: "“I don’t think I’m dumb enough to do something for 16 years that I don’t like doing.”"
+    text: "She said that in 2018. She’s still there."
+    sources: [cnbc]
+sources:
+  wikipedia:
+    name: "Wikipedia: how she joined"
+    url: https://en.wikipedia.org/wiki/Gwynne_Shotwell
+  fortune:
+    name: "Fortune: a profile of Shotwell, 2026"
+    url: https://fortune.com/2026/11/24/gwynne-shotwell-spacex-president-elon-musk-orbital-ai-data-centers-starlink-capex-ipo/
+  cnbc:
+    name: "CNBC: working for Musk, 2018"
+    url: https://www.cnbc.com/2018/05/16/spacex-president-gwynne-shotwell-what-its-like-to-work-for-elon-musk.html
+  time:
+    name: "TIME: the full interview, 2026"
+    url: https://time.com/article/2026/03/26/spacex-gwynne-shotwell-full-interview/

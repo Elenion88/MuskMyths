@@ -1,0 +1,44 @@
+order: 3
+claim: “Elon’s a Nazi”
+checked: 2026-12-13
+steps:
+  - title: "He put an Israeli hostage’s tag around his neck and promised to wear it every day."
+    text: "In November 2023 Musk went to Israel and met the father of Omer Shem-Tov, who had been kidnapped by Hamas. The father gave him a metal tag that said “Our hearts are hostage in Gaza.” Musk wrote:"
+    quote: “I will wear it every day until your loved ones are released.”
+    doubt: "One trip. That proves nothing."
+    sources: [jpost]
+  - title: "Two months later he went to Auschwitz."
+    text: "He walked through the camp with a Holocaust survivor and laid a wreath at its Wall of Death. Afterwards he said:"
+    quote: “It was incredibly moving, and deeply sad and tragic that humans could do this to humans.”
+    doubt: "Then explain the salute."
+    sources: [nbc, fortune]
+  - title: "“An awkward gesture in a moment of enthusiasm, not a Nazi salute.”"
+    text: "That’s the Anti-Defamation League, a Jewish group whose job is calling out antisemitism. It said so the same day."
+    doubt: "So what was he doing?"
+    sources: [wikipedia]
+  - title: "He told the crowd, “My heart goes out to you.”"
+    text: "He had put his hand on his chest and thrown it out toward them. He says it was “meant in the most positive spirit possible.” Israel’s prime minister said he was being “falsely smeared” and called him “a great friend of Israel.”"
+    doubt: "What does Musk say about Nazis?"
+    sources: [wikipedia, huffpost]
+  - title: "“What is actually bad about Nazis — it wasn’t their fashion or their mannerisms, it was the war and genocide.”"
+    text: "He told Joe Rogan that in February 2025. He also said: “Just to be clear, I’m not a Nazi.”"
+    sources: [tribune, huffpost]
+sources:
+  jpost:
+    name: "The Jerusalem Post: the hostage tag"
+    url: https://www.jpost.com/arab-israeli-conflict/gaza-news/article-775508
+  nbc:
+    name: "NBC News: the Auschwitz visit"
+    url: https://www.nbcnews.com/news/us-news/elon-musk-says-jewish-association-auschwitz-visit-sees-almost-no-antis-rcna135271
+  fortune:
+    name: "Fortune: what he said afterwards"
+    url: https://fortune.com/2024/01/22/elon-musk-holocaust-auschwitz-pretty-naive-antisemitism-israel-poland/
+  wikipedia:
+    name: "Wikipedia: the gesture and who said what"
+    url: https://en.wikipedia.org/wiki/Elon_Musk_salute_controversy
+  huffpost:
+    name: "HuffPost: Musk on Joe Rogan"
+    url: https://www.yahoo.com/news/elon-musk-defends-nazi-gesture-190319078.html
+  tribune:
+    name: "The Express Tribune: the quote in full"
+    url: https://tribune.com.pk/story/2531660/elon-musk-tells-joe-rogan-im-not-a-nazi-calls-online-hate-pretty-stressful

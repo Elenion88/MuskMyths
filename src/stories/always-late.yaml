@@ -1,0 +1,65 @@
+order: 12
+claim: “He’s always late. He misses every deadline.”
+checked: 2026-12-13
+steps:
+  - title: "Same job, same deadline. He beat Boeing by four years."
+    text: "NASA wanted both companies flying astronauts by the end of 2017. SpaceX did it in May 2020. Boeing did it in June 2024."
+    bars:
+      - { label: "SpaceX", value: "2.4 years late", width: 38 }
+      - { label: "Boeing", value: "6.4 years late", width: 100 }
+    doubt: "Late is still late."
+    sources: [commercial-crew, crew-dragon, boeing]
+  - title: "Nobody does this stuff on time."
+    text: "How late each of these first launched, next to its early target:"
+    bars:
+      - { label: "James Webb telescope", value: "about 14 years", width: 100 }
+      - { label: "NASA’s moon rocket", value: "about 6 years", width: 43 }
+      - { label: "SpaceX’s Falcon Heavy", value: "over 4 years", width: 30 }
+    doubt: "Then why promise it?"
+    sources: [webb, artemis, falcon-heavy]
+  - title: "When Falcon Heavy did show up, it could lift twice as much as its closest rival."
+    text: "On its first flight, in February 2018, two of its boosters flew home and landed side by side."
+    doubt: "Rockets are hard. Cars aren’t."
+    sources: [space-com]
+  - title: "The Model 3 hit its big target six months late. Then it outsold every electric car ever made."
+    text: "Tesla was supposed to be building 5,000 a week by the end of 2017. It got there on July 1, 2018. By early 2020 the Model 3 was the best-selling electric car of all time."
+    doubt: "Is he ever early?"
+    sources: [model-3]
+  - title: "His first AI data center took 122 days."
+    text: "Nvidia, which supplied the chips, says a system that size can take “many months to years.”"
+    doubt: "Does he know he’s always late?"
+    sources: [nvidia]
+  - title: "“At SpaceX we specialize in converting things from impossible to late.”"
+    text: "That’s Musk’s own line. He reposted it himself in 2024."
+    sources: [musk]
+sources:
+  commercial-crew:
+    name: "Wikipedia: NASA’s 2017 target"
+    url: https://en.wikipedia.org/wiki/Commercial_Crew_Program
+  crew-dragon:
+    name: "Wikipedia: SpaceX’s first crew flight"
+    url: https://en.wikipedia.org/wiki/Crew_Dragon_Demo-2
+  boeing:
+    name: "Wikipedia: Boeing’s crew flight"
+    url: https://en.wikipedia.org/wiki/Boeing_Crew_Flight_Test
+  webb:
+    name: "Wikipedia: James Webb Space Telescope"
+    url: https://en.wikipedia.org/wiki/James_Webb_Space_Telescope
+  artemis:
+    name: "Wikipedia: the moon rocket’s first launch"
+    url: https://en.wikipedia.org/wiki/Artemis_I
+  falcon-heavy:
+    name: "Wikipedia: Falcon Heavy"
+    url: https://en.wikipedia.org/wiki/Falcon_Heavy
+  space-com:
+    name: "Space.com: Falcon Heavy’s first flight"
+    url: https://www.space.com/39607-spacex-falcon-heavy-first-test-flight-launch.html
+  model-3:
+    name: "Wikipedia: Tesla Model 3"
+    url: https://en.wikipedia.org/wiki/Tesla_Model_3
+  nvidia:
+    name: "Nvidia: 122 days"
+    url: https://nvidianews.nvidia.com/news/spectrum-x-ethernet-networking-xai-colossus
+  musk:
+    name: "Musk on X"
+    url: https://x.com/elonmusk/status/1834894199231246737

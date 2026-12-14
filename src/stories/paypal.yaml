@@ -1,0 +1,41 @@
+order: 9
+claim: “He didn’t even start PayPal”
+checked: 2026-12-13
+steps:
+  - title: "PayPal is two startups put together. He started one of them."
+    text: "Musk co-founded an online bank called X.com in 1999. In March 2000 it merged with a rival, Confinity, which had built a payment tool called PayPal. The combined company took that name a year later."
+    doubt: "So the other guys had the good part."
+    sources: [x-com]
+  - title: "He owned more of it than anyone else."
+    text: "eBay bought PayPal in 2002 for $1.5 billion. Musk was the biggest shareholder, with 11.7%. His share came to about $176 million."
+    doubt: "Right place, right time."
+    sources: [wikipedia]
+  - title: "It was the second company he’d sold in four years."
+    text: "The first was Zip2, which put city guides and maps online. It sold for $307 million in 1999. Musk got $22 million and put about $12 million of it straight into X.com."
+    doubt: "Then he was set for life."
+    sources: [wikipedia, x-com]
+  - title: "He put all of it into rockets, cars and solar panels."
+    text: "After tax, he had about $180 million from PayPal. This is where he says it went:"
+    quote: “I literally had to borrow money for rent.”
+    bars:
+      - { label: "SpaceX", value: "$100 million", width: 100 }
+      - { label: "Tesla", value: "$70 million", width: 70 }
+      - { label: "SolarCity", value: "$10 million", width: 10 }
+    doubt: "That’s just gambling."
+    sources: [sarah-lacy]
+  - title: "“Elon knows something about risk the rest of us don’t.”"
+    text: "That’s Peter Thiel, in 2024. He co-founded the other half of PayPal. If only one of SpaceX and Tesla had worked, he said, you could call it luck. Both did."
+    sources: [thiel]
+sources:
+  x-com:
+    name: "Wikipedia: X.com, the bank"
+    url: https://en.wikipedia.org/wiki/X.com_(bank)
+  wikipedia:
+    name: "Wikipedia: Zip2 and the PayPal sale"
+    url: https://en.wikipedia.org/wiki/Elon_Musk
+  sarah-lacy:
+    name: "Musk interviewed by Sarah Lacy (transcript)"
+    url: https://www.launchrock.com/library/expert-advice/elon-musk
+  thiel:
+    name: "Business Insider: Peter Thiel on Musk"
+    url: https://www.aol.com/never-bet-against-elon-peter-120737937.html

@@ -1,0 +1,56 @@
+order: 20
+claim: “Electric cars are just as dirty”
+checked: 2026-12-13
+steps:
+  - title: "Over its whole life, an electric car causes 73% less greenhouse gas."
+    text: "That counts building it, charging it and making the battery. It’s for cars sold in Europe in 2025, per kilometer driven."
+    bars:
+      - { label: "Gas car", value: "235 grams", width: 100 }
+      - { label: "Electric car", value: "63 grams", width: 27 }
+    doubt: "Making that battery is filthy."
+    sources: [icct]
+  - title: "It makes up for the battery in about 10,500 miles."
+    text: "Building an electric car does cause more pollution than building a gas one, about 40% more. It’s usually paid back within a year or two of driving. After that it’s all savings."
+    doubt: "Not if your electricity comes from coal."
+    sources: [icct-press]
+  - title: "It still wins in West Virginia."
+    text: "Its power grid is heavy on coal. MIT’s climate site reports what happened when researchers ran the numbers there: the electric car still came out cleaner than the gas car."
+    doubt: "What about all that mining?"
+    sources: [mit]
+  - title: "A gas car burns about 4,500 gallons of gas. You can’t recycle any of it."
+    text: "That’s over its lifetime. An electric car uses up about 66 pounds of battery metal, once the rest is recycled to Europe’s targets. By weight, the gas car goes through at least 300 times as much."
+    doubt: "Nobody really recycles those batteries."
+    sources: [transport-environment]
+  - title: "A Tesla co-founder built a company that does."
+    text: "JB Straubel ran Tesla’s technology until 2019. His company, Redwood Materials, says it gets back more than 95% of the lithium, cobalt, nickel and copper."
+    doubt: "Was any of this ever really about the planet?"
+    sources: [straubel, redwood]
+  - title: "It was in the plan he published in 2006."
+    text: "Tesla’s first car was still two years away. Musk wrote that the whole point of the company was:"
+    quote: “… to help expedite the move from a mine-and-burn hydrocarbon economy towards a solar electric economy.”
+    sources: [master-plan, roadster]
+sources:
+  icct:
+    name: "ICCT: life-cycle study, 2025"
+    url: https://theicct.org/publication/electric-cars-life-cycle-analysis-emissions-europe-jul25/
+  icct-press:
+    name: "ICCT: the short version"
+    url: https://theicct.org/pr-electric-cars-getting-cleaner-faster/
+  mit:
+    name: "MIT Climate Portal: electric and gas cars compared"
+    url: https://climate.mit.edu/ask-mit/are-electric-vehicles-definitely-better-climate-gas-powered-cars
+  transport-environment:
+    name: "Transport & Environment: batteries and oil"
+    url: https://www.transportenvironment.org/articles/batteries-vs-oil-comparison-raw-material-needs
+  straubel:
+    name: "Wikipedia: JB Straubel"
+    url: https://en.wikipedia.org/wiki/J._B._Straubel
+  redwood:
+    name: "Redwood Materials: how recycling works"
+    url: https://www.redwoodmaterials.com/resources/how-battery-recycling-works
+  roadster:
+    name: "Wikipedia: Tesla’s first car"
+    url: https://en.wikipedia.org/wiki/Tesla_Roadster_(first_generation)
+  master-plan:
+    name: "Musk’s 2006 plan (copy)"
+    url: https://www.alexanderjarvis.com/the-secret-tesla-motors-master-plan/

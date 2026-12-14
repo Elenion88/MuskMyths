@@ -1,0 +1,55 @@
+order: 17
+claim: “Teslas catch fire”
+checked: 2026-12-13
+steps:
+  - title: "The average vehicle on American roads catches fire about eight times as often."
+    text: "That’s per mile driven. Tesla counted every fire from 2012 to 2023, even ones that started in a burning house. The average comes from US fire and transport data."
+    bars:
+      - { label: "Tesla", value: "1 fire per 135 million miles", width: 100 }
+      - { label: "Average US vehicle", value: "1 fire per 17 million miles", width: 12.6 }
+    doubt: "Tesla did the counting."
+    sources: [tesla]
+  - title: "Sweden’s government counted too. Gas cars burned 20 times as often."
+    text: "Share of each kind of car that caught fire in 2022. Sweden has a lot of electric cars."
+    bars:
+      - { label: "Gas and diesel", value: "0.08%", width: 100 }
+      - { label: "Electric", value: "0.004%", width: 5 }
+    doubt: "Then why is it always a Tesla on the news?"
+    sources: [ieee]
+  - title: "A car catches fire in America about every five minutes."
+    text: "That’s about 117,000 a year, on average, from 2013 to 2017. There aren’t enough news shows."
+    doubt: "I still wouldn’t want to crash in one."
+    sources: [icct]
+  - title: "Europe’s crash testers named two Teslas the safest in their class."
+    text: "The Model 3 and the Model Y each won their category among all the cars tested in 2025."
+    doubt: "Early ones did burn, though."
+    sources: [euro-ncap]
+  - title: "So Tesla put a titanium shield under them. For free."
+    text: "In 2013 two drivers ran over debris at highway speed and it pierced the battery. By March 2014 every new Model S had the shield, and owners could get one added. The government closed its investigation and found no “defect trend.”"
+    doubt: "I’d never get back in one."
+    sources: [abc, automotive-fleet]
+  - title: "“I am still a big fan of your car and look forward to getting back into one.”"
+    text: "Rob Carlson wrote that to Tesla in 2013, days after his Model S burned."
+    sources: [geekwire]
+sources:
+  tesla:
+    name: "Tesla: vehicle fire data"
+    url: https://www.tesla.com/VehicleFireSafetyReport
+  ieee:
+    name: "IEEE Spectrum: Sweden’s numbers"
+    url: https://spectrum.ieee.org/lithium-ion-battery-fires
+  icct:
+    name: "ICCT: car fires in the US"
+    url: https://theicct.org/clearing-the-air-evs-could-bring-lower-fire-risk-oct24
+  euro-ncap:
+    name: "Euro NCAP: safest cars of 2025"
+    url: https://www.euroncap.com/en/press-media/euro-ncap-names-best-in-class-cars-tested-in-2025/
+  abc:
+    name: "ABC News: the titanium shield"
+    url: https://www.goodmorningamerica.com/news/story/elon-musk-tesla-solved-federal-fire-probe-23097173
+  automotive-fleet:
+    name: "Automotive Fleet: the investigation closes"
+    url: https://www.automotive-fleet.com/117251/nhtsa-closes-investigation-of-tesla-model-s-fires
+  geekwire:
+    name: "GeekWire: the owner’s email"
+    url: https://www.geekwire.com/2013/full-memo-teslas-elon-musk-responds-great-detail-fiery-model-accident-seattle-area-roadway/
