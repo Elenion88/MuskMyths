@@ -7,7 +7,10 @@ export const REPO = 'https://github.com/Elenion88/muskmyths';
 /** Donation page, such as https://ko-fi.com/name. The link stays hidden while this is empty. */
 export const DONATE: string = '';
 /** Where the email form posts, and what the service calls its email field. Hidden while undefined. */
-export const NEWSLETTER: { action: string; field: string } | undefined = undefined;
+export const NEWSLETTER: { action: string; field: string } | undefined = {
+  action: 'https://app.kit.com/forms/10332079/subscriptions',
+  field: 'email_address',
+};
 
 export const getStories = async () =>
   (await getCollection('stories')).sort((a, b) => a.data.order - b.data.order);

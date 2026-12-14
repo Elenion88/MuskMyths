@@ -8,7 +8,31 @@ import { DONATE, NEWSLETTER } from '../lib/stories';
       <input id="email" type="email" name={NEWSLETTER.field} required autocomplete="email" placeholder="you@example.com" />
       <button>Sign up</button>
     </div>
-    <small>Only when there’s a new one. Unsubscribe any time.</small>
+    <small role="status">Only when there’s a new one. Unsubscribe any time.</small>
   </form>
 )}
 {DONATE && <p class="donate"><a href={DONATE}>Chip in to keep this going</a></p>}
+
+<script>
+  // Answer on this page. Without JavaScript the form still works and lands on the service's own page.
+  const form = document.querySelector<HTMLFormElement>('.signup');
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const button = form.querySelector('button')!;
+    const note = form.querySelector('small')!;
+    button.disabled = true;
+    try {
+      const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+      const reply = await res.json();
+      if (reply.status === 'success') {
+        form.querySelector('div')!.hidden = true;
+        note.textContent = 'Almost done. Check your email and tap Confirm. If it’s not there, look in spam.';
+      } else if (reply.status === 'failed') {
+        note.textContent = 'That didn’t work. Check the address and try again.';
+        button.disabled = false;
+      } else form.submit(); // usually a check for robots, which needs the service's own page
+    } catch {
+      form.submit();
+    }
+  });
+</script>
