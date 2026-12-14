@@ -1,0 +1,35 @@
+---
+import type { CollectionEntry } from 'astro:content';
+interface Props { step: CollectionEntry<'stories'>['data']['steps'][number] }
+const { step } = Astro.props;
+---
+{step.quote && <blockquote>{step.quote}</blockquote>}
+<div class="pic">
+  {step.bars?.map((b) => (
+    <div class="row">
+      <p><span>{b.label}</span><span>{b.value}</span></p>
+      <div><i style={`width:${b.width}%`} /></div>
+    </div>
+  ))}
+  {step.dots && (
+    <div class:list={['dots', { few: step.dots.count < 100 }]} role="img" aria-label={step.dots.label}>
+      {Array.from({ length: step.dots.count }, () => <i />)}
+    </div>
+  )}
+  {step.rockets && (
+    <div class="rockets" role="img" aria-label={`${step.rockets} rockets`}>
+      {Array.from({ length: step.rockets }, () => (
+        <svg viewBox="0 0 26 70"><path d="M13 0c5 5 6 11 6 17v37H7V17C7 11 8 5 13 0zM6 44v16l-6 6V54zM20 44v16l6 6V54zM9 57h8l-2 11h-4z" /></svg>
+      ))}
+    </div>
+  )}
+  {step.picture === 'tower-catch' && (
+    <svg viewBox="0 0 320 230" style="width:100%;max-width:340px;display:block" role="img" aria-label="A launch tower catching a rocket booster with two arms">
+      <g fill="none" stroke="var(--f)" stroke-width="4"><path d="M40 225V15h44v210M40 15l44 42-44 42 44 42-44 42 44 42" /></g>
+      <path fill="var(--f)" d="M84 66h150v10H84zM172 50h44v132h-44zM164 182h60l-7 12h-46zM160 54h12v22h-12zM216 54h12v22h-12z" />
+      <path fill="var(--f)" opacity=".55" d="M180 198h28l-14 30z" />
+    </svg>
+  )}
+  {step.list && <ol class="five">{step.list.map((item) => <li>{item}</li>)}</ol>}
+  {step.note && <p class="note">{step.note}</p>}
+</div>

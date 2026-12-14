@@ -1,0 +1,83 @@
+order: 12
+label: Myth
+claim: “SpaceX lives off taxpayers”
+checked: 2026-12-13
+steps:
+  - title: The government is about a fifth of its revenue.
+    text: In 2025 the US government was about 21% of SpaceX’s revenue, down from 24% the year before. Its biggest business is Starlink internet.
+    bars:
+      - label: Everyone else
+        value: 79%
+        width: 79
+      - label: US government
+        value: 21%
+        width: 21
+    doubt: A fifth is still billions in handouts.
+    sources:
+      - 24-7-wall
+  - title: It’s pay for work, and it charges less than its rival.
+    text: In October 2025 the Space Force ordered five launches from SpaceX and two from United Launch Alliance.
+    bars:
+      - label: United Launch Alliance, per launch
+        value: $214 million
+        width: 100
+      - label: SpaceX, per launch
+        value: $143 million
+        width: 67
+    note: Average of each order. The missions differ.
+    doubt: The government would manage fine without it.
+    sources:
+      - air-space-forces
+  - title: NASA’s own rocket would have cost up to $1.5 billion more.
+    text: "That’s NASA’s figure for launching one probe to Jupiter’s moon Europa. NASA hired SpaceX for $178 million instead. The trade: the trip takes about three years longer."
+    doubt: Taxpayers paid to develop that rocket, though.
+    sources:
+      - spaceflight-now
+      - space-com
+  - title: NASA worked out what SpaceX’s rocket would have cost NASA.
+    text: Its first estimate was $4 billion to develop the Falcon 9 the usual way. After visiting SpaceX, it cut that to $1.4 billion. SpaceX says it spent about $300 million.
+    bars:
+      - label: NASA’s first estimate
+        value: $4.0 billion
+        width: 100
+      - label: NASA’s revised estimate
+        value: $1.4 billion
+        width: 35
+      - label: What SpaceX says it spent
+        value: $0.3 billion
+        width: 7.5
+    doubt: So it never needed NASA?
+    sources:
+      - nasa
+      - wikipedia
+  - title: It did. In 2008, NASA’s call saved the company.
+    text: SpaceX was almost out of money when NASA offered it a contract worth $1.6 billion to fly cargo. By 2020 it was flying NASA’s astronauts.
+    doubt: And what did Musk say to NASA?
+    sources:
+      - space-com-2
+  - title: “I love you guys.”
+    text: That’s what Musk blurted out when NASA called. He says he couldn’t even hold the phone. NASA had bet on a company that had reached orbit once. It ended up with the rocket that flies its astronauts.
+    sources:
+      - space-com-2
+sources:
+  24-7-wall:
+    name: "24/7 Wall St: government share of revenue"
+    url: https://247wallst.com/investing/2026/05/21/one-fifth-of-spacex-revenue-comes-from-uncle-sam-the-defense-contractors-that-should-worry/
+  air-space-forces:
+    name: "Air & Space Forces Magazine: the 2025 launch orders"
+    url: https://www.airandspaceforces.com/space-force-awards-ula-spacex-1-billion-for-seven-launches
+  spaceflight-now:
+    name: "Spaceflight Now: NASA’s Europa decision"
+    url: https://spaceflightnow.com/?p=50067
+  space-com:
+    name: "Space.com: the $178 million contract"
+    url: https://www.space.com/nasa-picks-spacex-falcon-heavy-for-europa-clipper-launch
+  nasa:
+    name: "NASA: what the Falcon 9 would have cost (PDF)"
+    url: https://www.nasa.gov/wp-content/uploads/2015/01/586023main_8-3-11_NAFCOM.pdf
+  wikipedia:
+    name: "Wikipedia: SpaceX’s own figure"
+    url: https://en.wikipedia.org/wiki/Falcon_9
+  space-com-2:
+    name: "Space.com: Musk on NASA’s call"
+    url: https://www.space.com/25355-elon-musk-60-minutes-interview.html

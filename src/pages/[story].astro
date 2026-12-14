@@ -1,0 +1,88 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Page from '../layouts/Page.astro';
+import Picture from '../components/Picture.astro';
+import { getStories, stepColor } from '../lib/stories';
+
+export const getStaticPaths = (async () => {
+  const stories = await getStories();
+  return stories.map((story, i) => ({
+    params: { story: story.id },
+    props: { story, next: stories[(i + 1) % stories.length] },
+  }));
+}) satisfies GetStaticPaths;
+
+const { story, next } = Astro.props;
+const { claim, label, steps, sources } = story.data;
+const leads = ['', 'Not only that…', 'But wait…', 'It keeps going.', 'There’s more.', 'And then…', 'Still not done.'];
+const shortName = (id: string) => sources[id].name.split(':')[0];
+---
+<Page title={claim} description={steps[0].title} image={`/og/${story.id}.png`}>
+  <main class="story">
+    <div class="in bar"><a href="/">← All stories</a><span>{label}</span></div>
+    <h1 class="in claim">{claim}</h1>
+    {steps.map((step, i) => {
+      const last = i === steps.length - 1;
+      return (
+        <section class:list={['step', `i${i}`, stepColor(i, steps.length), { on: i === 0 }]}>
+          <div class="in">
+            {i > 0 && !last && <p class="lead">{leads[i] ?? 'Still not done.'}</p>}
+            <h2 tabindex="-1">{step.title}</h2>
+            <p class="text">{step.text}</p>
+            <Picture step={step} />
+            <p class="from">
+              Source: {step.sources.map((id, n) => <>{n > 0 && ', '}<a href={sources[id].url} title={sources[id].name}>{shortName(id)}</a></>)}
+            </p>
+            {step.doubt && (
+              <button class="doubt" type="button">
+                “{step.doubt}”
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M12 3v17M4 13l8 8 8-8" /></svg>
+              </button>
+            )}
+          </div>
+        </section>
+      );
+    })}
+    <div class="after">
+      <div class="in">
+        <button class="share" type="button" hidden>Send this to someone</button>
+        <a class="next" href={`/${next.id}/`}><small>Next</small><span>{next.data.claim}</span></a>
+        <h3>All sources</h3>
+        <ul>{Object.values(sources).map((s) => <li><a href={s.url}>{s.name}</a></li>)}</ul>
+        <a class="plain" href="/">All stories</a>
+      </div>
+    </div>
+  </main>
+</Page>
+
+<script>
+  const story = document.querySelector<HTMLElement>('.story')!;
+  const steps = [...story.querySelectorAll<HTMLElement>('.step')];
+
+  steps.forEach((step, i) => {
+    step.querySelector<HTMLButtonElement>('.doubt')?.addEventListener('click', (e) => {
+      (e.currentTarget as HTMLButtonElement).disabled = true;
+      const next = steps[i + 1];
+      next.classList.add('on', 'new');
+      if (i + 1 === steps.length - 1) story.classList.add('done');
+      next.querySelector('h2')!.focus({ preventScroll: true });
+      next.scrollIntoView({ block: 'start' });
+    });
+  });
+
+  const share = story.querySelector<HTMLButtonElement>('.share')!;
+  share.hidden = false;
+  share.addEventListener('click', async () => {
+    const url = location.origin + location.pathname;
+    try {
+      if (navigator.share) await navigator.share({ title: document.title, url });
+      else {
+        await navigator.clipboard.writeText(url);
+        share.textContent = 'Link copied';
+      }
+    } catch (err) {
+      // Closing the share sheet isn't a failure. Anything else: show the link to copy by hand.
+      if ((err as Error).name !== 'AbortError') share.textContent = url;
+    }
+  });
+</script>

@@ -1,0 +1,58 @@
+order: 7
+label: Myth
+claim: “SpaceX primarily seems to be selling a dream”
+checked: 2026-12-13
+steps:
+  - title: Two years later, it landed the rocket.
+    text: "A sales executive at Europe’s launch company said that in 2013, when asked about SpaceX’s plan for $15 million launches. That price never came. The landing did: in December 2015 a booster flew toward space and came back down upright."
+    doubt: One landing could be luck.
+    sources:
+      - xataka
+      - space-com
+  - title: It has now landed more than 650.
+    text: Each dot is one landing. A single booster has flown 37 times.
+    dots:
+      count: 650
+      label: 650 dots, one for each landing
+    doubt: Its rivals wouldn’t be impressed.
+    sources:
+      - upi
+  - title: Europe paid SpaceX to launch its GPS.
+    text: The system is called Galileo. Europe’s own new rocket was late, so in 2024 SpaceX launched four of the satellites.
+    doubt: Europe was stuck. Others had a choice.
+    sources:
+      - european-commission
+  - title: Amazon signed three other rocket companies first.
+    text: Amazon is building a rival to Starlink. In 2022 it booked up to 83 launches, none with SpaceX. One of the three was owned by its founder, Jeff Bezos. Then it booked 13 with SpaceX. Each rocket here is one launch.
+    rockets: 13
+    doubt: So anyone could have done it.
+    sources:
+      - cnbc
+      - amazon
+  - title: “They’re not supermen, so whatever they can do we can do.”
+    text: The same executive said that too, in 2013. He had a point. Other people can do it. Bezos’s company landed a big booster too, in November 2025. It took ten years longer. Europe is still building its version.
+    sources:
+      - xataka
+      - wikipedia
+sources:
+  xataka:
+    name: "Xataka: the 2013 quote in full, and Europe’s plans"
+    url: https://www.xatakaon.com/space/12-years-after-mocking-spacexs-reusable-rocket-dream-europes-arianegroup-is-developing-a-mini-falcon-9
+  space-com:
+    name: "Space.com: the first landing"
+    url: https://www.space.com/31420-spacex-rocket-landing-success.html
+  upi:
+    name: "UPI: 654 landings, 37 flights"
+    url: https://www.upi.com/Top_News/US/2026/08/25/Falcon-9-booster-sets-reuse-record/7011787681645/
+  european-commission:
+    name: "European Commission: Galileo launch"
+    url: https://defence-industry-space.ec.europa.eu/successful-launch-two-new-galileo-satellites-2024-09-18_en
+  cnbc:
+    name: "CNBC: Amazon’s 2022 rocket deals"
+    url: https://www.cnbc.com/2022/04/05/amazon-signs-rocket-deal-with-blue-origin-arianespace-ula-for-project-kuiper-internet-satellites.html
+  amazon:
+    name: "Amazon: its launch plans"
+    url: https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates
+  wikipedia:
+    name: "Wikipedia: Blue Origin’s rocket"
+    url: https://en.wikipedia.org/wiki/New_Glenn

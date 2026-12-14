@@ -1,0 +1,51 @@
+order: 9
+label: Myth
+claim: “He takes credit for his engineers’ ideas”
+checked: 2026-12-13
+steps:
+  - title: This one came from Musk.
+    text: "In late 2020, SpaceX was planning landing legs for its giant Starship booster. Walter Isaacson’s biography quotes Musk asking:"
+    quote: “Why don’t we try to use the tower to catch it?”
+    doubt: Anyone can blurt out a crazy idea.
+    sources:
+      - space-com
+  - title: Most of the engineers argued against it.
+    text: "A miss could wreck the launch pad. Tom Mueller, who built SpaceX’s engines, remembers it this way:"
+    quote: “We all just rolled our eyes like, this is crazy. There’s just no way.”
+    doubt: Sounds like he steamrolled them.
+    sources:
+      - space-com
+      - 24-7-wall
+  - title: He gave the job to the engineer who believed in it.
+    text: "They argued for over two hours. Stephen Harlow kept defending the idea. Musk told him: “Harlow, you’re on board with this plan. So why don’t you be in charge of it?”"
+    doubt: And then it blew up.
+    sources:
+      - space-com
+  - title: It worked on the first try.
+    text: On October 13, 2024, two arms on the launch tower caught a 232-foot booster out of the air. It took a large team to pull that off.
+    picture: tower-catch
+    doubt: OK. That’s half the rocket.
+    sources:
+      - nbc-news
+  - title: Then they caught the other half.
+    text: On November 14, 2026, the tower caught the Starship itself, back from almost a day in orbit. The booster on that flight didn’t make it back to the tower. The ship did.
+    doubt: Why not just use landing legs?
+    sources:
+      - the-space-road
+  - title: “Legs would certainly work, but the best part is no part.”
+    text: Someone asked Musk exactly that, years before the first catch. That was his answer.
+    sources:
+      - space-com
+sources:
+  space-com:
+    name: "Space.com: excerpt from Isaacson’s biography"
+    url: https://space.com/elon-musk-walter-isaacson-book-excerpt-starship-surge
+  24-7-wall:
+    name: "24/7 Wall St: Mueller’s 2026 interview"
+    url: https://247wallst.com/investing/2026/09/22/former-spacex-engineer-we-all-rolled-our-eyes-when-elon-musk-proposed-catching-a-rocket-with-chopsticks/
+  nbc-news:
+    name: "NBC News: the first catch"
+    url: https://www.nbcnews.com/news/us-news/spacex-starship-rocket-launch-rcna175191
+  the-space-road:
+    name: "The Space Road: every catch so far"
+    url: https://thespaceroad.com/articles/how-many-times-has-starship-been-caught/

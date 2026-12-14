@@ -1,0 +1,59 @@
+order: 1
+label: Myth
+claim: “Neuralink is just hype”
+checked: 2026-12-13
+steps:
+  - title: A paralyzed man played chess by thinking.
+    text: Noland Arbaugh was hurt in a swimming accident in college. In January 2024 he became the first person to get Neuralink’s implant. He moves a cursor with his mind.
+    doubt: University labs did that years ago.
+    sources:
+      - texas-a-m
+  - title: They did. He uses his at home, about ten hours a day.
+    text: Labs showed it was possible twenty years ago, mostly with a cable running out of the patient’s head. Neuralink’s implant is wireless and sits under the skin.
+    doubt: To play video games.
+    sources:
+      - fortune
+      - wikipedia
+  - title: To go back to college.
+    text: Ten years after the accident, he’s studying neuroscience.
+    quote: “This is literally the best semester of college (grades-wise) I’ve ever had.”
+    doubt: That’s one guy.
+    sources:
+      - neuralink
+  - title: Now it’s about 35 people.
+    text: It’s still a trial, and it isn’t approved for sale. One of them, Nick, hadn’t been able to move his limbs for four years. He has fed himself with a robotic arm he controls by thought.
+    dots:
+      count: 35
+      label: 35 dots, one for each person
+    doubt: Impressive. Still just moving things around.
+    sources:
+      - neuralink
+      - neura-pod
+  - title: One man told his wife “I love you,” in his own voice.
+    text: ALS has been taking Kenneth Shock’s speech. The implant read the words he was trying to say. A computer then spoke them in a copy of his old voice.
+    doubt: What does the first guy say now?
+    sources:
+      - tech-times
+  - title: “[It] has given me back parts of my life that I thought were lost forever.”
+    text: "Noland Arbaugh, two years in. He went on: “I’m finally starting to feel like myself again.”"
+    sources:
+      - neuralink
+sources:
+  neuralink:
+    name: "Neuralink: two years of trials, with Noland’s and Nick’s stories"
+    url: https://neuralink.com/updates/two-years-of-telepathy/
+  fortune:
+    name: "Fortune: Noland, 18 months in"
+    url: https://fortune.com/2025/08/23/neuralink-participant-1-noland-arbaugh-18-months-post-surgery-life-changed-elon-musk/
+  wikipedia:
+    name: "Wikipedia: BrainGate, the earlier university work"
+    url: https://en.wikipedia.org/wiki/BrainGate
+  neura-pod:
+    name: "Neura Pod: how many people have one (independent count)"
+    url: https://www.neurapod.com/how-many-people-have-neuralink
+  tech-times:
+    name: "Tech Times: Kenneth Shock"
+    url: https://www.techtimes.co.uk/neuralink-als-patient-says-i-love-you-reconstructed-voice-1808725
+  texas-a-m:
+    name: "Texas A&M: Noland’s accident and the chess game"
+    url: https://stories.tamu.edu/news/2024/06/03/aggie-is-neuralinks-first-brain-implant-participant

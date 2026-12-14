@@ -1,0 +1,58 @@
+order: 2
+label: Myth
+claim: “He just got lucky”
+checked: 2026-12-13
+steps:
+  - title: He expected SpaceX to fail. He put in $100 million anyway.
+    text: "He said so on 60 Minutes:"
+    quote: “I would have to be insane if I thought the odds are in my favor.”
+    doubt: Easy to say when you’re rich.
+    sources:
+      - cbs-news
+  - title: The Russians laughed at him.
+    text: He first tried to buy a used rocket in Moscow. As one account has it, they told him, “Oh, little boy, you don’t have the money?” On the flight home he said, “I think we can build a rocket ourselves.”
+    doubt: Big talk. Could he?
+    sources:
+      - inverse
+  - title: No. The first one failed. So did the second. And the third.
+    text: Three launches between 2006 and 2008. None reached orbit.
+    rockets: 3
+    doubt: That’s when a sane person quits.
+    sources:
+      - nbc-news
+      - wikipedia
+  - title: Eight weeks later, they reached orbit.
+    text: It was put together in a hurry, partly from spare parts. They had no money for a fifth try. It became the first privately developed liquid-fuel rocket ever to reach orbit.
+    doubt: So the fourth one got lucky.
+    sources:
+      - cbs-news
+      - wikipedia
+  - title: Then he did get lucky. Twice in three days.
+    text: Just before Christmas, NASA gave SpaceX a $1.6 billion contract. On Christmas Eve, Tesla’s investors saved Tesla, hours before it ran out of money. You have to still be standing to get that kind of luck.
+    doubt: Funny how luck finds some people.
+    sources:
+      - cbs-news-2
+      - business-today
+  - title: “For my part, I will never give up and I mean never.”
+    text: That’s what he told his staff the weekend the third rocket failed. It was eight weeks before anything went right.
+    sources:
+      - nbc-news
+sources:
+  cbs-news:
+    name: "CBS News: Musk on 60 Minutes, 2012 (transcript)"
+    url: https://www.cbsnews.com/news/spacex-entrepreneurs-race-to-space
+  inverse:
+    name: "Inverse: the Moscow trip"
+    url: https://www.inverse.com/article/34976-spacex-ceo-elon-musk-tried-to-buy-icbm-rockets-from-russia
+  nbc-news:
+    name: "NBC News: the third failure"
+    url: https://www.nbcnews.com/id/wbna25990806
+  wikipedia:
+    name: "Wikipedia: the fourth launch"
+    url: https://en.wikipedia.org/wiki/RatSat
+  cbs-news-2:
+    name: "CBS News: Christmas 2008, on 60 Minutes, 2014 (transcript)"
+    url: https://www.cbsnews.com/news/tesla-and-spacex-elon-musks-industrial-empire
+  business-today:
+    name: "Business Today: Tesla’s Christmas Eve, from Isaacson’s biography"
+    url: https://www.businesstoday.in/technology/news/story/elon-musks-christmas-eve-miracle-how-he-saved-tesla-from-bankruptcy-398108-2023-09-12

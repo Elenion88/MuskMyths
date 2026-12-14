@@ -1,0 +1,25 @@
+{
+  "name": "muskmyths",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "deploy": "deploy/deploy.sh"
+  },
+  "dependencies": {
+    "@fontsource-variable/schibsted-grotesk": "^5.3.1",
+    "@fontsource/schibsted-grotesk": "^5.3.1",
+    "@resvg/resvg-js": "^2.6.2",
+    "astro": "^7.5.1",
+    "satori": "^0.65.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^26.6.12",
+    "typescript": "^6.0.3"
+  }
+}

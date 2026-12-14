@@ -1,0 +1,24 @@
+# Copy to /etc/systemd/system/muskmyths.service and change the user, paths and addresses.
+[Unit]
+Description=MuskMyths (static site)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=you
+WorkingDirectory=/home/you/muskmyths
+ExecStart=/usr/bin/node server.mjs
+Restart=always
+RestartSec=3
+Environment=PORT=4032
+Environment=HOST=127.0.0.1
+Environment=PUBLIC_DIR=/home/you/muskmyths/public
+Environment=SITE_HOST=example.com
+Environment=OLD_HOSTS=www.example.com
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+
+[Install]
+WantedBy=multi-user.target

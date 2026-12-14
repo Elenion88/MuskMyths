@@ -1,0 +1,61 @@
+order: 11
+label: Myth
+claim: “Electric cars were coming anyway”
+checked: 2026-12-13
+steps:
+  - title: GM already had one. It crushed most of them.
+    text: GM leased an electric car called the EV1 in the 1990s. Drivers loved it. GM decided there was no money in it, took the cars back, and ended the program in 2003.
+    doubt: The batteries just weren’t ready.
+    sources:
+      - wikipedia
+  - title: That’s what GM’s experts said too.
+    text: "Bob Lutz, then GM’s vice chairman, in 2009:"
+    quote: “All the geniuses here at General Motors kept saying lithium-ion technology is 10 years away, and Toyota agreed with us—and boom, along comes Tesla.”
+    doubt: GM would have worked it out.
+    sources:
+      - bob-lutz-s
+  - title: Lutz says Tesla is why GM tried again.
+    text: "He asked his staff one question:"
+    quote: “How come some tiny little California startup, run by guys who know nothing about the car business, can do this, and we can’t?”
+    doubt: One embarrassed executive isn’t a whole industry.
+    sources:
+      - bob-lutz-s
+      - goauto
+  - title: Its rivals switched to its plug.
+    text: Ford went first, in 2023. GM, Toyota, Volkswagen, Honda, BMW and nearly every other carmaker selling in North America followed.
+    doubt: Teslas are still a tiny share of all cars.
+    sources:
+      - wikipedia-2
+  - title: One in four new cars is now electric.
+    text: "That’s worldwide, in 2025: more than 20 million cars. Most of them weren’t Teslas. More than half were sold in China, whose government pushed hard for them."
+    bars:
+      - label: Share of new cars, 2025
+        value: 1 in 4
+        width: 25
+    doubt: So Tesla’s losing its own race.
+    sources:
+      - international-energy-agency
+  - title: He never thought Tesla could win it alone. So in 2014 he opened its patents.
+    text: "Anyone could use them “in good faith.” Here’s why, in his words:"
+    quote: “Our true competition is not the small trickle of non-Tesla electric cars being produced, but rather the enormous flood of gasoline cars pouring out of the world’s factories every day.”
+    sources:
+      - musk-s-2014
+sources:
+  wikipedia:
+    name: "Wikipedia: GM’s EV1"
+    url: https://en.wikipedia.org/wiki/General_Motors_EV1
+  bob-lutz-s:
+    name: Bob Lutz’s full quote, from The New Yorker, 2009
+    url: https://alvinalexander.com/text/tesla-crowbar-helped-break-log-jam
+  goauto:
+    name: "GoAuto: Lutz thanks Tesla"
+    url: https://goauto.com.au/future-models/holden/volt/gm-doffs-cap-to-tesla/2009-12-07/8457.html
+  musk-s-2014:
+    name: Musk’s 2014 patent letter in full
+    url: https://www.scoop.co.nz/stories/BU1406/S00463/all-our-patent-are-belong-to-you.htm
+  wikipedia-2:
+    name: "Wikipedia: who switched to Tesla’s plug"
+    url: https://en.wikipedia.org/wiki/North_American_Charging_Standard
+  international-energy-agency:
+    name: "International Energy Agency: 2025 sales"
+    url: https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars

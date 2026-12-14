@@ -1,0 +1,26 @@
+---
+import Page from '../layouts/Page.astro';
+import { SITE, TAGLINE, getStories, panel } from '../lib/stories';
+const stories = await getStories();
+const checked = new Date(Math.min(...stories.map((s) => +s.data.checked)));
+const date = checked.toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' });
+---
+<Page title={`${SITE}: ${TAGLINE.toLowerCase().replace('.', '')}`} description="Things people say about Elon Musk. Pick one and see what happens when you check. Every fact has another one behind it." image="/og/home.png">
+  <main class="home">
+    <header class="in">
+      <h1>{SITE}</h1>
+      <p><strong>{TAGLINE}</strong></p>
+      <p>Pick one. Every fact has another one behind it.</p>
+    </header>
+    <ul class="picks">
+      {stories.map((s, i) => (
+        <li>
+          <a class:list={['pick', panel(i).name]} href={`/${s.id}/`}>
+            <div class="in"><small>{s.data.label}</small><span>{s.data.claim}</span></div>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="in foot">Every step links to its source. Facts checked {date}.</p>
+  </main>
+</Page>

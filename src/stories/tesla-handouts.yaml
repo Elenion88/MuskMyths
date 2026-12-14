@@ -1,0 +1,71 @@
+order: 13
+label: Myth
+claim: “Tesla is just government handouts”
+checked: 2026-12-13
+steps:
+  - title: The famous one was a loan. Tesla paid it back nine years early.
+    text: Tesla borrowed about $465 million from the Energy Department in 2010 and repaid it, with interest, in May 2013.
+    doubt: Real car companies didn’t need one.
+    sources:
+      - tesla
+  - title: Ford borrowed almost 13 times as much.
+    text: It came from the same program. Ford finished paying in June 2022, nine years after Tesla.
+    bars:
+      - label: Ford
+        value: $5.9 billion
+        width: 100
+      - label: Tesla
+        value: $465 million
+        width: 7.9
+    doubt: Any electric car startup could have done it with that money.
+    sources:
+      - ford-s-2022
+  - title: One tried. It went bankrupt.
+    text: Fisker was another electric car startup in the same program. It drew $192 million and collapsed in 2013. Taxpayers lost $139 million.
+    doubt: What about all those pollution credits?
+    sources:
+      - center-for-public
+      - cars-com
+  - title: Other carmakers paid for those.
+    text: In 2020 Tesla made $1.58 billion selling credits, more than its whole profit that year. The rules made carmakers who sold too few clean cars buy them from someone who sold plenty.
+    doubt: And the tax credits for buyers?
+    sources:
+      - fortune
+  - title: Tesla sold so many cars that its buyers lost the tax credit.
+    text: Americans could get up to $7,500 off an electric car, until its maker had sold 200,000. Tesla was the first to hit the limit. In 2020 its buyers got nothing, while most rivals’ buyers still got the money.
+    doubt: So sales dried up?
+    sources:
+      - irs
+  - title: It made the best-selling car on Earth.
+    text: In 2023 the Model Y outsold every other car in the world, gas or electric. No electric car had ever done that.
+    bars:
+      - label: Tesla Model Y
+        value: 1.22 million
+        width: 100
+      - label: Toyota RAV4
+        value: 1.07 million
+        width: 88
+    sources:
+      - jato
+sources:
+  tesla:
+    name: "Tesla: loan repaid"
+    url: https://ir.tesla.com/press-release/tesla-repays-department-energy-loan-nine-years-early
+  ford-s-2022:
+    name: "Ford’s 2022 annual report: the loan and its repayment"
+    url: https://www.sec.gov/Archives/edgar/data/37996/000003799623000012/f-20221231.htm
+  irs:
+    name: "IRS: Tesla passes 200,000"
+    url: https://www.irs.gov/newsroom/first-plug-in-electric-vehicle-manufacturer-crosses-200000-sold-thresholdtax-credit-for-eligible-consumers-begins-phase-down-on-jan-1
+  center-for-public:
+    name: "Center for Public Integrity: Fisker"
+    url: https://publicintegrity.org/environment/energy-department-bet-on-fisker-automotive-ends-in-bankruptcy/
+  cars-com:
+    name: "Cars.com: Fisker’s cost to taxpayers"
+    url: https://www.cars.com/articles/2013/11/fisker-files-bankruptcy-taxpayers-lose-139-million
+  fortune:
+    name: "Fortune: Tesla’s credits"
+    url: https://fortune.com/2021/01/28/tesla-q4-earnings-profits-tsla-co2-regulatory-credits/
+  jato:
+    name: "JATO: best-selling car of 2023"
+    url: https://www.jato.com/tesla-model-y-to-be-crowned-worlds-best-selling-vehicle-of-2023/

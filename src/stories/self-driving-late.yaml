@@ -1,0 +1,51 @@
+order: 6
+label: "True"
+claim: “Tesla’s self-driving is years late”
+checked: 2026-12-13
+steps:
+  - title: It is.
+    text: In 2016 Musk said a Tesla would drive itself from Los Angeles to New York by the end of 2017, “without the need for a single touch.” It didn’t happen.
+    doubt: He’s said “next year” every year since.
+    sources:
+      - business-insider
+  - title: He knows.
+    text: In 2023 he called himself “the boy who cried FSD.” FSD is Full Self-Driving, Tesla’s name for it.
+    doubt: Because it can’t be done.
+    sources:
+      - wikipedia
+      - business-insider-2
+  - title: In January 2026, a Tesla drove from Los Angeles to New York by itself.
+    text: It went 3,081 miles. Someone sat in the driver’s seat the whole way and never had to take over. Tesla didn’t run the drive. An independent team did, after testing version after version against Musk’s 2016 promise.
+    doubt: Call me when the seat’s empty.
+    sources:
+      - the-drive
+  - title: In eight cities, you can now ride in one with no driver.
+    text: They’re all in Texas and Florida. Some of the cars don’t have a steering wheel at all.
+    doubt: Waymo did that years ago.
+    sources:
+      - wikipedia-2
+  - title: Late isn’t the same as never.
+    text: Waymo did get there first, and it’s still well ahead, with about 4,000 driverless taxis. But what Musk promised in 2016 was one drive across the country without a touch. Nine years later it happened, in a car anyone can buy.
+    sources:
+      - wikipedia-3
+      - business-insider
+      - the-drive
+sources:
+  business-insider:
+    name: "Business Insider: the 2016 promise"
+    url: https://businessinsider.in/elon-musk-fully-autonomous-tesla-will-drive-across-the-country-by-the-end-of-2017/amp_articleshow/54952124.cms
+  wikipedia:
+    name: "Wikipedia: every prediction he’s made about it"
+    url: https://en.wikipedia.org/wiki/List_of_predictions_for_autonomous_Tesla_vehicles_by_Elon_Musk
+  business-insider-2:
+    name: "Business Insider: “the boy who cried FSD”"
+    url: https://www.aol.com/toddlers-trains-fairy-tales-mdash-145621361.html
+  the-drive:
+    name: "The Drive: Los Angeles to New York"
+    url: https://www.thedrive.com/news/a-tesla-actually-drove-itself-from-los-angeles-to-new-york-exclusive
+  wikipedia-2:
+    name: "Wikipedia: Tesla Robotaxi"
+    url: https://en.wikipedia.org/wiki/Tesla_Robotaxi
+  wikipedia-3:
+    name: "Wikipedia: Waymo"
+    url: https://en.wikipedia.org/wiki/Waymo

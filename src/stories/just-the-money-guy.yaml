@@ -1,0 +1,45 @@
+order: 15
+label: Myth
+claim: “Elon’s just the money guy”
+checked: 2026-12-13
+steps:
+  - title: His engine expert said don’t. Musk did it anyway.
+    text: Tom Mueller’s team designed SpaceX’s engines. Musk wanted to simplify how fuel gets into the engine, in a way nobody had done on a big one. “I advised him against it,” Mueller said.
+    doubt: Overruling the expert usually ends badly.
+    sources:
+      - transcript-of-mueller
+  - title: They blew up a lot of hardware.
+    text: That’s Mueller’s description. He says they tried around a hundred combinations.
+    doubt: So the expert was right.
+    sources:
+      - transcript-of-mueller
+  - title: The expert says Musk was right.
+    text: "Mueller, in 2017:"
+    quote: “It was the right thing to do. And now we have the lowest-cost, most reliable engines in the world. And it was basically because of that decision.”
+    doubt: Of course he did. He worked for Musk.
+    sources:
+      - transcript-of-mueller
+  - title: He quit, and he still defends Musk.
+    text: "Mueller left in 2020 to run his own space company. In 2022 he saw someone online running down Musk’s role:"
+    quote: “I worked for Elon directly for 18½ years, and I can assure you, you are wrong.”
+    doubt: Musk just works people to death.
+    sources:
+      - mueller-s-2022
+  - title: “No, we owned it. We loved it.”
+    text: That’s Mueller, in 2026, answering people who call SpaceX’s staff suckers. He’s also said he learned never to tell Musk no. But he’d never met anyone, he said, who “energizes the people to want to do it” like that.
+    sources:
+      - transcript-of-mueller-2
+      - business-insider
+sources:
+  transcript-of-mueller:
+    name: Transcript of Mueller’s 2017 call (made by fans from a recording)
+    url: https://zlsadesign.com/post/tom-mueller-interview-2017-05-02-transcription/
+  mueller-s-2022:
+    name: Mueller’s 2022 post
+    url: https://x.com/lrocket/status/1512919230689148929
+  business-insider:
+    name: "Business Insider: Mueller on working for Musk"
+    url: https://finance.yahoo.com/news/tom-mueller-worked-elon-musk-093646795.html
+  transcript-of-mueller-2:
+    name: Transcript of Mueller’s 2026 interview
+    url: https://singjupost.com/tom-mueller-interview-how-spacex-started-transcript/

@@ -1,0 +1,69 @@
+order: 3
+label: Myth
+claim: “Boeing could do what SpaceX does”
+checked: 2026-12-13
+steps:
+  - title: Same job. SpaceX bid $1.6 billion less.
+    text: In 2014 NASA hired both to fly crews to the space station. NASA said the requirements were the same, and each company named its own price. SpaceX was already flying the station’s cargo. Boeing had been building spacecraft for decades.
+    bars:
+      - label: Boeing
+        value: $4.2 billion
+        width: 100
+      - label: SpaceX
+        value: $2.6 billion
+        width: 62
+    note: Maximum contract values at award.
+    doubt: Cheaper probably meant slower.
+    sources:
+      - ieee-spectrum
+      - spaceflight-now
+  - title: SpaceX flew astronauts four years sooner.
+    text: Its first crew launched in May 2020. Boeing’s launched in June 2024.
+    bars:
+      - label: SpaceX, from contract to first crew
+        value: 5.7 years
+        width: 58
+      - label: Boeing
+        value: 9.7 years
+        width: 100
+    doubt: Four years. Does that matter?
+    sources:
+      - wikipedia
+      - wikipedia-2
+  - title: It ended nine years of buying rides from Russia.
+    text: After the Space Shuttle retired in 2011, NASA had no way to launch people. It paid Russia up to $80 million a seat. SpaceX’s flight was also the first time any private company had put people in orbit.
+    doubt: Fine, but Boeing got there too.
+    sources:
+      - wikipedia
+  - title: Boeing’s crew had to come home with SpaceX.
+    text: Their capsule had thruster trouble, so NASA sent it back empty. An eight-day trip became 286 days. Then a SpaceX capsule brought them down.
+    bars:
+      - label: Planned trip
+        value: 8 days
+        width: 2.8
+      - label: Actual trip
+        value: 286 days
+        width: 100
+    doubt: Nobody could have seen that coming.
+    sources:
+      - wikipedia-2
+  - title: “Every now and again, the little scrappy company wins.”
+    text: "Musk said that in 2012, two years before NASA picked. He had just compared SpaceX to “a little kid fighting a bunch of sumo wrestlers.” Then he added: “And I think this’ll be one of those times.”"
+    sources:
+      - cbs-news
+sources:
+  ieee-spectrum:
+    name: "IEEE Spectrum: the 2014 contracts"
+    url: https://spectrum.ieee.org/nasa-gives-allamerican-space-taxi-contracts-to-boeing-spacex
+  spaceflight-now:
+    name: "Spaceflight Now: same requirements"
+    url: https://spaceflightnow.com/news/n1409/16cctcap/
+  wikipedia:
+    name: "Wikipedia: SpaceX’s first crew flight"
+    url: https://en.wikipedia.org/wiki/Crew_Dragon_Demo-2
+  wikipedia-2:
+    name: "Wikipedia: Boeing’s crew flight"
+    url: https://en.wikipedia.org/wiki/Boeing_Crew_Flight_Test
+  cbs-news:
+    name: "CBS News: Musk on 60 Minutes, 2012 (transcript)"
+    url: https://www.cbsnews.com/news/spacex-entrepreneurs-race-to-space

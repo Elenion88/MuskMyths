@@ -1,0 +1,62 @@
+order: 14
+label: Myth
+claim: “He just bought Tesla”
+checked: 2026-12-13
+steps:
+  - title: There was barely anything to buy.
+    text: Martin Eberhard and Marc Tarpenning started Tesla in 2003, and the idea was theirs. When Musk invested in early 2004, it was a few people and a business plan. It had no car.
+    doubt: So he was an early investor. Big deal.
+    sources:
+      - wikipedia
+      - green-car-reports
+  - title: He put in over a third of all the money.
+    text: By January 2009 Tesla had raised $187 million. $70 million of it was his own.
+    bars:
+      - label: Musk
+        value: $70 million
+        width: 37
+      - label: Everyone else
+        value: $117 million
+        width: 63
+    doubt: So he was the bank.
+    sources:
+      - wikipedia
+  - title: He was running it when it nearly died.
+    text: He became CEO in October 2008. On Christmas Eve, hours before the money ran out, he closed the deal that kept it alive. Isaacson’s biography says he broke down in tears.
+    doubt: Surviving isn’t the same as building something.
+    sources:
+      - wikipedia
+      - business-today
+  - title: 147 cars became 1.2 million.
+    text: Tesla had delivered 147 cars by January 2009. In 2023, with Musk still in charge, one model alone sold about 1.2 million. It was the best-selling car in the world.
+    bars:
+      - label: All Teslas, through January 2009
+        value: "147"
+        width: 0.1
+      - label: Model Y, 2023 alone
+        value: 1.2 million
+        width: 100
+    doubt: He must have known it would work.
+    sources:
+      - wikipedia
+      - jato
+  - title: “I thought we would most likely fail.”
+    text: Then why try? “If something’s important enough you should try,” he said, even if “the probable outcome is failure.”
+    sources:
+      - cbs-news
+sources:
+  wikipedia:
+    name: "Wikipedia: history of Tesla"
+    url: https://en.wikipedia.org/wiki/History_of_Tesla,_Inc.
+  green-car-reports:
+    name: "Green Car Reports: the founders’ account"
+    url: https://www.greencarreports.com/news/1131215_tesla-existed-before-elon-musk-founders-on-how-they-pitched-the-idea
+  business-today:
+    name: "Business Today: Christmas Eve 2008, from Isaacson’s biography"
+    url: https://www.businesstoday.in/technology/news/story/elon-musks-christmas-eve-miracle-how-he-saved-tesla-from-bankruptcy-398108-2023-09-12
+  jato:
+    name: "JATO: best-selling car of 2023"
+    url: https://www.jato.com/tesla-model-y-to-be-crowned-worlds-best-selling-vehicle-of-2023/
+  cbs-news:
+    name: "CBS News: Musk on 60 Minutes, 2014 (transcript)"
+    url: https://www.cbsnews.com/news/tesla-and-spacex-elon-musks-industrial-empire

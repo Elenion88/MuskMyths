@@ -1,0 +1,80 @@
+order: 8
+label: Myth
+claim: “Born rich. Never worked a day in his life.”
+checked: 2026-12-13
+steps:
+  - title: At 17 he left home and worked on a farm in Saskatchewan.
+    text: His family in South Africa was well off. He went to Canada anyway, and shovelled out grain bins on his cousin’s farm.
+    doubt: A summer on a farm. Cute.
+    sources:
+      - daily-hive
+  - title: Then he asked for the best-paid job at the unemployment office.
+    text: It was cleaning the boiler room of a lumber mill, for $18 an hour. He wore a hazmat suit, crawled through a tunnel he could barely fit in, and shovelled out steaming residue.
+    quote: “If you stay in there for more than 30 minutes, you get too hot and die.”
+    doubt: I bet he didn’t last.
+    sources:
+      - daily-hive
+  - title: About 30 people started. By the end of the week, three were left.
+    text: He was one of them.
+    bars:
+      - label: Started the job
+        value: "30"
+        width: 100
+      - label: Still there on day three
+        value: "5"
+        width: 17
+      - label: Still there after a week
+        value: "3"
+        width: 10
+    note: As Musk told it to his biographer Ashlee Vance. Some retellings give slightly different numbers.
+    doubt: Doesn’t matter. His dad owned an emerald mine.
+    sources:
+      - benzinga
+  - title: Dad’s help came to about $28,000. They slept on the office floor.
+    text: "That’s one biographer’s figure. Musk says it was closer to $20,000. Snopes looked for emerald money behind his fortune and found no evidence of it. His brother Kimbal remembers their first company like this:"
+    quote: “We would sleep on the floor in the evening and go shower at the YMCA the next morning.”
+    doubt: Everyone hustles at 24. Wait till he’s a billionaire.
+    sources:
+      - snopes
+      - wikipedia
+      - cbs-news
+      - business-insider
+  - title: In 2018 he slept on Tesla’s factory floor.
+    text: Tesla was struggling to build enough Model 3s. He once wore the same clothes for five days. He could have used the hotel across the road.
+    doubt: OK, but surely not now.
+    sources:
+      - business-insider-2
+  - title: He’s the richest person alive. He says he lives in a trailer.
+    text: In September 2026 he said he’d moved into an Airstream to oversee a data center his AI company is building.
+    doubt: Why would anyone do that?
+    sources:
+      - fortune
+  - title: “Whenever they felt pain, I wanted mine to be worse.”
+    text: "That was his reason for the factory floor: “I wanted my circumstances to be worse than anyone else at the company.”"
+    sources:
+      - business-insider-2
+sources:
+  daily-hive:
+    name: "Daily Hive: the farm and the boiler room, from Ashlee Vance’s biography"
+    url: https://dailyhive.com/vancouver/elon-musk-tesla-vancouver-lumberjack
+  benzinga:
+    name: "Benzinga: how many people quit"
+    url: https://www.benzinga.com/startups/24/10/41416221/elon-musk-spent-his-teen-years-working-odd-jobs-in-canada-for-18-an-hour-hed-clean-the-boiler-room-w
+  snopes:
+    name: "Snopes: the emerald mine"
+    url: https://www.snopes.com/news/2022/11/17/elon-musk-emerald-mine/
+  cbs-news:
+    name: "CBS News: Kimbal Musk on 60 Minutes, 2014 (transcript)"
+    url: https://www.cbsnews.com/news/tesla-and-spacex-elon-musks-industrial-empire
+  business-insider:
+    name: "Business Insider: sleeping at the office"
+    url: https://ca.news.yahoo.com/elon-musks-office-sleeping-habits-100800223.html
+  business-insider-2:
+    name: "Business Insider: the factory floor"
+    url: https://ca.finance.yahoo.com/news/elon-musk-said-slept-floor-175856628.html
+  fortune:
+    name: "Fortune: the trailer"
+    url: https://fortune.com/2026/09/15/elon-musk-airstream-trailer-memphis-xai-colossus-data-center-sleeping-factory-floor-twitter-tesla-production-hell/
+  wikipedia:
+    name: "Wikipedia: what his father put in"
+    url: https://en.wikipedia.org/wiki/Zip2
