@@ -1,8 +1,8 @@
-order: 7
-claim: “NASA could do it if it had SpaceX’s money”
+order: 17
+claim: “NASA could do that too, with enough money”
 checked: 2026-12-13
 steps:
-  - title: NASA has more.
+  - title: NASA has more money than SpaceX.
     text: This is NASA’s budget for 2025, next to every dollar SpaceX took in that year.
     bars:
       - { label: NASA, value: $24.8 billion, width: 100 }

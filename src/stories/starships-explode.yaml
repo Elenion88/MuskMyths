@@ -1,5 +1,5 @@
-order: 3
-claim: “Starships keep blowing up. They’re bad at rockets.”
+order: 13
+claim: “His rockets keep blowing up”
 checked: 2026-12-13
 steps:
   - title: “With a test like this, success comes from what we learn.”

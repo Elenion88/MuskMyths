@@ -25,8 +25,8 @@ To use your own server, copy `.env.example` to `.env`, fill it in, and run `npm 
 
 Each story is one file in `src/stories/`. The file name becomes the link: `neuralink-hype.yaml` is at `/neuralink-hype/`.
 
-- `order`: position on the home page
-- `claim`: what people say
+- `order`: position on the home page, most common first. It’s an estimate from how often each one comes up in Reddit and Hacker News comments.
+- `claim`: what people say, in words they’d actually use
 - `checked`: when the facts were last checked
 - `steps`: three or more. Each has a `title`, `text`, `sources`, and a `doubt` that leads to the next step. The last step has no doubt.
 - `sources`: every page the steps cite

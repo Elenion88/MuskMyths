@@ -1,7 +1,13 @@
-order: 13
-claim: “Born rich. Never worked a day in his life.”
+order: 1
+claim: “He got rich off his dad’s emerald mine”
 checked: 2026-12-13
 steps:
+  - title: His dad’s help with his first company came to about $28,000.
+    text: That’s one biographer’s figure. Musk says it was closer to $20,000. Snopes went looking for mine money behind his fortune and found no evidence of it.
+    doubt: Still a rich kid who never worked a day.
+    sources:
+      - snopes
+      - wikipedia
   - title: At 17 he left home and worked on a farm in Saskatchewan.
     text: His family in South Africa was well off. He went to Canada anyway, and shovelled out grain bins on his cousin’s farm.
     doubt: A summer on a farm. Cute.
@@ -26,16 +32,14 @@ steps:
         value: "3"
         width: 10
     note: As Musk told it to his biographer Ashlee Vance. Some retellings give slightly different numbers.
-    doubt: Doesn’t matter. His dad owned an emerald mine.
+    doubt: Everyone has one bad job. Then he was the boss.
     sources:
       - benzinga
-  - title: Dad’s help came to about $28,000. They slept on the office floor.
-    text: "That’s one biographer’s figure. Musk says it was closer to $20,000. Snopes looked for emerald money behind his fortune and found no evidence of it. His brother Kimbal remembers their first company like this:"
+  - title: At that first company, he slept on the office floor.
+    text: "His brother Kimbal started it with him. He remembers it like this:"
     quote: “We would sleep on the floor in the evening and go shower at the YMCA the next morning.”
     doubt: Everyone hustles at 24. Wait till he’s a billionaire.
     sources:
-      - snopes
-      - wikipedia
       - cbs-news
       - business-insider
   - title: In 2018 he slept on Tesla’s factory floor.

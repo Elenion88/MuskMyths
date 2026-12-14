@@ -1,8 +1,8 @@
-order: 18
-claim: “He takes credit for his engineers’ ideas”
+order: 10
+claim: “He just takes credit for other people’s work”
 checked: 2026-12-13
 steps:
-  - title: This one came from Musk.
+  - title: Catching a rocket out of the air was his idea.
     text: "In late 2020, SpaceX was planning landing legs for its giant Starship booster. Walter Isaacson’s biography quotes Musk asking:"
     quote: “Why don’t we try to use the tower to catch it?”
     doubt: Anyone can blurt out a crazy idea.

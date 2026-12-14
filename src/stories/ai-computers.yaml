@@ -1,8 +1,8 @@
-order: 6
-claim: “His AI company doesn’t have the computers it says it does”
+order: 23
+claim: “His AI data center isn’t even finished”
 checked: 2026-12-13
 steps:
-  - title: It has the biggest AI data center known on Earth.
+  - title: It’s already the biggest one known on Earth.
     text: "It’s called Colossus 2, and it’s in Memphis. Epoch AI, an independent research group, tracks 101 of these. The top three, by how much power the computers use:"
     bars:
       - { label: Colossus 2, value: "1,246 megawatts", width: 100 }

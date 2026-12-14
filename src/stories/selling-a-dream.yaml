@@ -1,9 +1,9 @@
-order: 17
-claim: “SpaceX primarily seems to be selling a dream”
+order: 8
+claim: “He’s a con man. He never delivers.”
 checked: 2026-12-13
 steps:
-  - title: Two years later, it landed the rocket.
-    text: "A sales executive at Europe’s launch company said that in 2013, when asked about SpaceX. In December 2015 a booster flew toward space and came back down upright."
+  - title: In 2013 a rival said SpaceX was “selling a dream.” Two years later, it landed the rocket.
+    text: "The rival was a sales executive at Europe’s launch company. In December 2015 a SpaceX booster flew toward space and came back down upright."
     doubt: One landing could be luck.
     sources:
       - xataka

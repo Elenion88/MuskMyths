@@ -1,5 +1,5 @@
-order: 10
-claim: “Reusing rockets doesn’t save money”
+order: 22
+claim: “Reusing rockets doesn’t actually save money”
 checked: 2026-12-13
 steps:
   - title: It cut SpaceX’s costs by $240 million in one year.

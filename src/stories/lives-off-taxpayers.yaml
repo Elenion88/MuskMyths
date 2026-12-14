@@ -1,8 +1,8 @@
-order: 21
-claim: “SpaceX lives off taxpayers”
+order: 4
+claim: “SpaceX is funded by taxpayers”
 checked: 2026-12-13
 steps:
-  - title: The government is about a fifth of its revenue.
+  - title: About 79% of its money comes from everyone else.
     text: In 2025 the US government was about 21% of SpaceX’s revenue, down from 24% the year before. Its biggest business is Starlink internet.
     bars:
       - label: Everyone else
