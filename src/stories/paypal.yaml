@@ -2,12 +2,12 @@ order: 9
 claim: “He didn’t even start PayPal”
 checked: 2026-12-13
 steps:
-  - title: "PayPal is two startups put together. He started one of them."
+  - title: "PayPal started as two companies. He founded one of them."
     text: "Musk co-founded an online bank called X.com in 1999. In March 2000 it merged with a rival, Confinity, which had built a payment tool called PayPal. The combined company took that name a year later."
     doubt: "So the other guys had the good part."
     sources: [x-com]
   - title: "He owned more of it than anyone else."
-    text: "eBay bought PayPal in 2002 for $1.5 billion. Musk was the biggest shareholder, with 11.7%. His share came to about $176 million."
+    text: "eBay bought PayPal in 2002 for $1.5 billion. Musk was the biggest shareholder, with 11.7%."
     doubt: "Right place, right time."
     sources: [wikipedia]
   - title: "It was the second company he’d sold in four years."

@@ -14,7 +14,7 @@ steps:
     text: They’re all in Las Vegas, so far. Most take between two and eight minutes.
     doubt: Teslas in a tunnel. Build something normal.
     sources: [boring-company]
-  - title: Something normal bid $215 million.
+  - title: Something normal would have cost $215 million. He bid $48.7 million.
     text: Las Vegas wanted a way to move people around its convention center. The runner-up offered a more traditional system, above ground.
     bars:
       - { label: The runner-up’s first bid, value: $215 million, width: 100 }

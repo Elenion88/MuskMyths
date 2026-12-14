@@ -23,7 +23,7 @@ steps:
       - { label: Didn’t fully work, value: "3", width: 0.4 }
     doubt: America didn’t get to the moon by blowing things up.
     sources: [falcon-9, guinness]
-  - title: It did, actually. The rocket meant to launch its first satellite failed eight times out of 11.
+  - title: The rocket built to launch America’s first satellite failed eight times out of 11.
     text: It was called Vanguard. When it blew up on the launch pad in 1957, the press called it Kaputnik. Less than twelve years later, the same country was walking on the moon.
     doubt: So blowing up is part of the job.
     sources: [vanguard]

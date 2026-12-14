@@ -5,8 +5,8 @@ steps:
   - title: "Over its whole life, an electric car causes 73% less greenhouse gas."
     text: "That counts building it, charging it and making the battery. It’s for cars sold in Europe in 2025, per kilometer driven."
     bars:
-      - { label: "Gas car", value: "235 grams", width: 100 }
-      - { label: "Electric car", value: "63 grams", width: 27 }
+      - { label: "Gas car", value: "235 grams per km", width: 100 }
+      - { label: "Electric car", value: "63 grams per km", width: 27 }
     doubt: "Making that battery is filthy."
     sources: [icct]
   - title: "It makes up for the battery in about 10,500 miles."

@@ -1,53 +1,59 @@
 order: 4
 claim: “Billionaires like Elon don’t pay taxes”
-checked: 2026-12-13
+checked: 2026-12-14
 steps:
-  - title: He said his tax bill for 2021 was over $11 billion.
-    text: CNBC had worked it out separately and got $12 billion. It said that could be the biggest tax bill in US history.
-    doubt: He can afford it.
-    sources: [cnbc]
-  - title: That would nearly pay for the whole IRS.
-    text: One person’s taxes, next to a year’s budget for the agency that collects everyone’s.
+  - title: In 2021 he had a tax bill of about $11 billion.
+    text: CNN checked his number against his stock filings and said “he’s probably right.” CNBC said it could be the biggest tax bill in US history.
+    doubt: He’s the richest man alive. That’s nothing to him.
+    sources: [cnn, cnbc]
+  - title: That’s more than every taxpayer in Mississippi paid. Or Idaho. Or 12 other states.
+    text: One person, next to the federal tax bill of everyone in each state that year.
     bars:
-      - { label: The IRS’s 2021 budget, value: $11.9 billion, width: 100 }
-      - { label: What Musk said he’d pay, value: $11 billion, width: 92 }
-    doubt: Regular people still pay more than he does.
-    sources: [cnbc, irs-budget]
-  - title: It would take about 770,000 regular people.
-    text: The average American tax return that year paid $14,279 in income tax. That many returns is a big city’s worth.
+      - { label: Musk, value: about $11 billion, width: 100 }
+      - { label: Everyone in Idaho, value: $10.6 billion, width: 96 }
+      - { label: Everyone in Mississippi, value: $9.1 billion, width: 83 }
+      - { label: Everyone in Hawaii, value: $7.9 billion, width: 72 }
+      - { label: Everyone in Vermont, value: $3.7 billion, width: 34 }
+    doubt: Regular people still pay a bigger share.
+    sources: [cnn, irs-states]
+  - title: His Tesla pay was taxed at 40.8%. The average American paid 14.9%.
+    text: Tesla paid him in stock options, the right to buy shares at an old price. Cashing those in is taxed like a paycheck, and he was in the top bracket. That’s where most of the bill came from.
+    bars:
+      - { label: Musk’s Tesla pay, value: 40.8%, width: 100 }
+      - { label: Average American, value: 14.9%, width: 36.5 }
     doubt: Some years he’s paid nothing, though.
-    sources: [tax-foundation, cnbc]
-  - title: So do you, on your house.
-    text: If your house doubles in value, you don’t pay tax on the gain until you sell. Musk doesn’t take a salary. His wealth is shares, and the same rule covers them. When he sells, he pays.
-    doubt: So sell some.
-    sources: [irs, fortune]
-  - title: He let Twitter decide. Over 3.5 million people voted.
+    sources: [cnn, tax-foundation]
+  - title: No paycheck, no tax. That’s the rule for everyone.
+    text: He doesn’t take a salary or a bonus, so in a year like 2018 there was no paycheck to tax. What he has is shares, and nobody owes tax on shares until they sell. It’s the same with your house. If it doubles in value, you owe nothing until you sell it.
+    doubt: So he just never sells.
+    sources: [cnn, irs]
+  - title: He asked Twitter if he should. Over 3.5 million people voted.
     text: "It was November 2021. 57.9% said yes, and he sold billions of dollars’ worth. The poll:"
     quote: “Much is made lately of unrealized gains being a means of tax avoidance, so I propose selling 10% of my Tesla stock. Do you support this?”
-    doubt: Fine. That was one year.
+    doubt: A senator still called him a freeloader.
     sources: [cbc, cnbc]
-  - title: “I will probably end up paying over $500B in taxes, inclusive of death.”
-    text: That’s Musk, in 2026, guessing at his lifetime total.
-    sources: [yahoo]
+  - title: “And if you opened your eyes for 2 seconds, you would realize I will pay more taxes than any American in history this year.”
+    text: That was his reply to Senator Elizabeth Warren, who’d said he should “stop freeloading off everyone else.”
+    sources: [reason]
 sources:
-  irs:
-    name: "IRS: how capital gains work"
-    url: https://www.irs.gov/taxtopics/tc409
-  fortune:
-    name: "Fortune: his pay and his taxes"
-    url: https://fortune.com/2021/12/20/elon-musk-tax-critics-biggest-tax-bill-ever-elizabeth-warren/
-  cbc:
-    name: "CBC: the Twitter poll"
-    url: https://www.cbc.ca/news/business/elon-musk-sell-tesla-stock-twitter-1.6240616
+  cnn:
+    name: "CNN: why his bill was $11 billion"
+    url: https://www.cnn.com/2021/12/20/investing/elon-musk-11-billion-dollars-taxes
   cnbc:
     name: "CNBC: the $11 billion bill"
     url: https://www.cnbc.com/2021/12/20/elon-musk-says-he-will-pay-over-11-billion-in-taxes-this-year.html
-  irs-budget:
-    name: "Congressional Research Service: the IRS budget"
-    url: https://www.everycrsreport.com/reports/IF11607.html
-  yahoo:
-    name: "Yahoo Finance: the $500 billion guess"
-    url: https://finance.yahoo.com/news/elon-musk-says-ll-pay-111300522.html
+  irs-states:
+    name: "IRS: total tax by state (2021 file)"
+    url: https://www.irs.gov/statistics/soi-tax-stats-historic-table-2
   tax-foundation:
-    name: "Tax Foundation: the average tax bill, 2021"
+    name: "Tax Foundation: the average tax rate, 2021"
     url: https://taxfoundation.org/data/all/federal/latest-federal-income-tax-data-2024/
+  irs:
+    name: "IRS: how capital gains work"
+    url: https://www.irs.gov/taxtopics/tc409
+  cbc:
+    name: "CBC: the Twitter poll"
+    url: https://www.cbc.ca/news/business/elon-musk-sell-tesla-stock-twitter-1.6240616
+  reason:
+    name: "Reason: the Twitter argument with Warren"
+    url: https://reason.com/2021/12/15/elizabeth-warren-told-elon-musk-to-actually-pay-taxes-and-stop-freeloading-off-everyone-else/

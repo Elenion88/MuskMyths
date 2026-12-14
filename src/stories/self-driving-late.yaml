@@ -1,9 +1,9 @@
 order: 11
-claim: “Full self-driving will never work”
+claim: “Full self-driving is a scam”
 checked: 2026-12-13
 steps:
   - title: In January 2026, a Tesla drove from Los Angeles to New York by itself.
-    text: It went 3,081 miles. The person in the driver’s seat never had to take over. Tesla didn’t run the drive. An independent team did.
+    text: It went 3,081 miles, and the person in the driver’s seat never had to take over. It was a 2024 Model S, a car anyone can buy. Tesla didn’t run the drive. An independent team did.
     doubt: Call me when the seat’s empty.
     sources: [the-drive]
   - title: In eight cities, you can now ride in one with no driver.
@@ -12,11 +12,7 @@ steps:
     sources: [wikipedia-2]
   - title: He did. He calls himself “the boy who cried FSD.”
     text: FSD is Full Self-Driving, Tesla’s name for it. In 2016 he said a Tesla would cross the country “without the need for a single touch.” Nine years later, one did.
-    doubt: In some special test car, I bet.
-    sources: [business-insider, business-insider-2]
-  - title: In a car anyone can buy.
-    text: It was a 2024 Tesla Model S.
-    sources: [the-drive]
+    sources: [business-insider, business-insider-2, the-drive]
 sources:
   business-insider:
     name: "Business Insider: the 2016 promise"

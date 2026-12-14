@@ -2,8 +2,8 @@ order: 14
 claim: “Gwynne Shotwell is the one who really runs SpaceX”
 checked: 2026-12-13
 steps:
-  - title: "He created the job and talked her into it."
-    text: "In 2002 she stopped by SpaceX and told Musk he needed someone to sell his rockets. He offered her the job. She became employee number seven. Now she’s president and runs it day to day."
+  - title: "He created her job. She took weeks to say yes."
+    text: "In 2002 she stopped by SpaceX and told Musk he needed someone to sell his rockets. He agreed, and offered it to her. She became employee number seven. Now she’s president and runs it day to day."
     doubt: "So she does the work and he takes the bow."
     sources: [wikipedia, fortune]
   - title: "Ask her who does what."
@@ -20,8 +20,8 @@ steps:
     text: "That’s Shotwell in 2026, almost 24 years in. “He gives me the freedom and flexibility to do my job,” she said."
     doubt: "She has to say that."
     sources: [time]
-  - title: "She could quit tomorrow. She has about $2 billion."
-    text: "That’s what her shares were worth when SpaceX went public in June 2026."
+  - title: "She doesn’t need the job."
+    text: "Her shares were worth about $2 billion when SpaceX went public in June 2026."
     doubt: "So why does she stay?"
     sources: [fortune]
   - title: "“I don’t think I’m dumb enough to do something for 16 years that I don’t like doing.”"

@@ -1,15 +1,15 @@
 order: 29
-claim: “His AI data center isn’t even finished”
+claim: “His giant AI data center is all talk”
 checked: 2026-12-13
 steps:
-  - title: It’s already the biggest one known on Earth.
-    text: "It’s called Colossus 2, and it’s in Memphis. Epoch AI, an independent research group, tracks 101 of these. The top three, by how much power the computers use:"
+  - title: It has the biggest AI data center known on Earth.
+    text: "It’s called Colossus 2, it’s in Memphis, and it can use as much electricity as a million homes. Epoch AI, an independent research group, tracks 101 of these. The top three, by how much power the computers use:"
     bars:
       - { label: Colossus 2, value: "1,246 megawatts", width: 100 }
       - { label: "Amazon, for Anthropic", value: "1,037 megawatts", width: 83 }
       - { label: "Oracle, for OpenAI", value: 824 megawatts, width: 66 }
     doubt: Part of it doesn’t even have a roof.
-    sources: [epoch-ai-3]
+    sources: [epoch-ai-3, eia]
   - title: They don’t wait for the roof.
     text: In June 2026 one building had half a roof. The others were already switched on. Epoch checks by counting the cooling fans in satellite photos.
     bars:
@@ -20,13 +20,13 @@ steps:
     note: Epoch’s estimates.
     doubt: Anyone with enough money could do that.
     sources: [epoch-ai-2]
-  - title: The first one took 122 days.
+  - title: The first Colossus took 122 days to build.
     text: Nvidia, which supplied the chips, says a system that size can take “many months to years.”
     doubt: Built fast. Is anybody using it?
     sources: [nvidia]
   - title: A competitor rents it.
     text: In May 2026 Anthropic, which makes the rival AI Claude, agreed to rent nearly all of that first data center.
-    doubt: OK. How did they build it that fast?
+    doubt: Anyone can rent out computers.
     sources: [wikipedia]
   - title: “As far as I know, there’s only one person in the world who could do that.”
     text: That’s Jensen Huang, who runs Nvidia. He sells chips to Musk, and to nearly everyone Musk is racing.
@@ -38,6 +38,9 @@ sources:
   epoch-ai-3:
     name: "Epoch AI: the largest AI data centers"
     url: https://epoch.ai/data/ai-data-centers
+  eia:
+    name: "US Energy Information Administration: what a home uses"
+    url: https://www.eia.gov/tools/faqs/faq.php?id=97&t=3
   nvidia:
     name: "Nvidia: 122 days"
     url: https://nvidianews.nvidia.com/news/spectrum-x-ethernet-networking-xai-colossus
