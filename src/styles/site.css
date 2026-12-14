@@ -87,8 +87,34 @@ blockquote { margin: 0 0 26px; font-size: clamp(22px, 4vw, 30px); line-height: 1
 .dots.few { grid-template-columns: repeat(auto-fill, minmax(34px, 1fr)); gap: 10px; max-width: 480px; }
 .dots i { aspect-ratio: 1; border-radius: 50%; background: var(--f); }
 .rockets { display: flex; flex-wrap: wrap; gap: 8px 12px; }
-.rockets svg { width: 26px; height: 70px; fill: var(--f); }
+.rockets svg { width: 26px; height: 70px; color: var(--f); }
+.tower { display: block; width: 100%; max-width: 340px; color: var(--f); }
 .five { margin: 0; padding-left: 1.2em; font-size: clamp(22px, 4vw, 30px); font-weight: 700; line-height: 1.5; }
+
+/* Sharing */
+.share-fact { min-height: 44px; padding: 0; font-size: 16px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+html:not(.js) :is(.share, .share-fact) { display: none; }
+.share-box { width: min(440px, 100vw - 24px); max-height: calc(100dvh - 24px); padding: 16px; border: 0; border-radius: 12px; background: var(--bg); color: var(--ink); }
+.share-box::backdrop { background: #000a; }
+.share-box img { display: block; width: auto; max-width: 100%; height: auto; max-height: calc(100dvh - 330px); margin: 14px auto; border-radius: 6px; outline: 1px solid #8886; }
+.kinds, .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.kinds button, .actions > * {
+  flex: 1 1 auto; min-height: 48px; padding: 10px 14px; border: 2px solid currentColor; border-radius: 8px;
+  color: inherit; font-weight: 700; font-size: 16px; line-height: 1.5; text-align: center; text-decoration: none;
+}
+.kinds button[aria-pressed='true'], .actions .send { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.actions .send { flex-basis: 100%; }
+.share-box .close { display: block; min-height: 44px; margin: 8px auto -8px; padding: 0 16px; font-size: 16px; text-decoration: underline; }
+
+/* Email signup and donations */
+.signup { margin: 28px 0 24px; }
+.signup label { display: block; font-weight: 700; margin-bottom: 8px; }
+.signup div { display: flex; flex-wrap: wrap; gap: 8px; max-width: 480px; }
+.signup input { flex: 1 1 200px; min-width: 0; min-height: 48px; padding: 10px 14px; border: 2px solid currentColor; border-radius: 8px; background: transparent; color: inherit; font: inherit; }
+.signup input::placeholder { color: inherit; opacity: .75; }
+.signup button { min-height: 48px; padding: 10px 18px; border-radius: 8px; background: var(--ink); color: var(--bg); font-weight: 700; }
+.signup small { display: block; margin-top: 8px; font-size: 16px; }
+.donate a { display: inline-flex; align-items: center; min-height: 44px; color: var(--link); font-weight: 700; }
 
 /* End of a story */
 .after { padding-block: 28px 48px; }

@@ -1,4 +1,5 @@
 ---
+import Support from '../components/Support.astro';
 import Page from '../layouts/Page.astro';
 import { REPO, SITE, TAGLINE, getStories, panel } from '../lib/stories';
 const stories = await getStories();
@@ -21,6 +22,7 @@ const date = checked.toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 
         </li>
       ))}
     </ul>
+    <div class="in"><Support /></div>
     <p class="in foot">Every step links to its source. Facts checked {date}. <a href={`${REPO}/issues`}>Found a mistake?</a></p>
   </main>
 </Page>

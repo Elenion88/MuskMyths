@@ -4,6 +4,11 @@ export const SITE = 'MuskMyths';
 export const TAGLINE = 'Where they come to die.';
 export const REPO = 'https://github.com/Elenion88/muskmyths';
 
+/** Donation page, such as https://ko-fi.com/name. The link stays hidden while this is empty. */
+export const DONATE: string = '';
+/** Where the email form posts, and what the service calls its email field. Hidden while undefined. */
+export const NEWSLETTER: { action: string; field: string } | undefined = undefined;
+
 export const getStories = async () =>
   (await getCollection('stories')).sort((a, b) => a.data.order - b.data.order);
 

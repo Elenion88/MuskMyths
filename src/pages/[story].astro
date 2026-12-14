@@ -1,6 +1,7 @@
 ---
 import type { GetStaticPaths } from 'astro';
 import Page from '../layouts/Page.astro';
+import Support from '../components/Support.astro';
 import Picture from '../components/Picture.astro';
 import { REPO, getStories, stepColor } from '../lib/stories';
 
@@ -33,6 +34,7 @@ const shortName = (id: string) => sources[id].name.split(':')[0];
             <p class="from">
               Source: {step.sources.map((id, n) => <>{n > 0 && ', '}<a href={sources[id].url} title={sources[id].name}>{shortName(id)}</a></>)}
             </p>
+            <button class="share-fact" type="button" data-step={i + 1}>Share this fact</button>
             {step.doubt && (
               <button class="doubt" type="button">
                 “{step.doubt}”
@@ -45,8 +47,9 @@ const shortName = (id: string) => sources[id].name.split(':')[0];
     })}
     <div class="after">
       <div class="in">
-        <button class="share" type="button" hidden>Send this to someone</button>
+        <button class="share" type="button">Send this to someone</button>
         <a class="next" href={`/${next.id}/`}><small>Next</small><span>{next.data.claim}</span></a>
+        <Support />
         <h3>All sources</h3>
         <ul>{Object.values(sources).map((s) => <li><a href={s.url}>{s.name}</a></li>)}</ul>
         <a class="plain" href="/">All stories</a>
@@ -54,6 +57,19 @@ const shortName = (id: string) => sources[id].name.split(':')[0];
       </div>
     </div>
   </main>
+  <dialog class="share-box" aria-label="Share">
+    <div class="kinds">
+      <button class="kind" type="button" data-kind="fact">This fact</button>
+      <button class="kind" type="button" data-kind="story">Story GIF</button>
+    </div>
+    <img width="1080" height="1350" alt="" />
+    <div class="actions">
+      <button class="send" type="button">Send</button>
+      <a class="save" href="/">Save picture</a>
+      <button class="copy" type="button">Copy link</button>
+    </div>
+    <form method="dialog"><button class="close">Close</button></form>
+  </dialog>
 </Page>
 
 <script>
@@ -71,19 +87,57 @@ const shortName = (id: string) => sources[id].name.split(':')[0];
     });
   });
 
-  const share = story.querySelector<HTMLButtonElement>('.share')!;
-  share.hidden = false;
-  share.addEventListener('click', async () => {
-    const url = location.origin + location.pathname;
+  // Sharing: one window, showing either a single fact (PNG) or the whole story (GIF).
+  const dialog = document.querySelector<HTMLDialogElement>('.share-box')!;
+  const $ = <T extends HTMLElement>(selector: string) => dialog.querySelector<T>(selector)!;
+  const image = $<HTMLImageElement>('img');
+  const send = $<HTMLButtonElement>('.send');
+  const save = $<HTMLAnchorElement>('.save');
+  const copy = $<HTMLButtonElement>('.copy');
+  const tabs = [...dialog.querySelectorAll<HTMLButtonElement>('.kind')];
+  const url = location.origin + location.pathname;
+  const slug = location.pathname.split('/')[1];
+  let step = '1';
+  let file: File | undefined;
+
+  async function show(kind: 'fact' | 'story') {
+    const path = kind === 'fact' ? `/share/${slug}/${step}.png` : `/share/${slug}.gif`;
+    const name = kind === 'fact' ? `muskmyths-${slug}-${step}.png` : `muskmyths-${slug}.gif`;
+    tabs.forEach((tab) => tab.setAttribute('aria-pressed', String(tab.dataset.kind === kind)));
+    image.src = path;
+    image.alt = kind === 'fact' ? steps[Number(step) - 1].querySelector('h2')!.textContent! : 'The whole story, one fact at a time';
+    save.href = path;
+    save.download = name;
+    save.textContent = kind === 'fact' ? 'Save picture' : 'Save GIF';
+    // Phones only open the share sheet right after a tap, so have the file ready before the tap.
+    file = undefined;
+    const blob = await fetch(path).then((res) => (res.ok ? res.blob() : undefined)).catch(() => undefined);
+    if (blob && save.download === name) file = new File([blob], name, { type: blob.type });
+  }
+  function open(kind: 'fact' | 'story', from: string) {
+    step = from;
+    copy.textContent = 'Copy link';
+    send.hidden = !navigator.share;
+    show(kind);
+    dialog.showModal();
+  }
+
+  story.querySelectorAll<HTMLButtonElement>('.share-fact').forEach((b) => b.addEventListener('click', () => open('fact', b.dataset.step!)));
+  story.querySelector('.share')!.addEventListener('click', () => open('story', String(steps.length)));
+  tabs.forEach((tab) => tab.addEventListener('click', () => show(tab.dataset.kind as 'fact' | 'story')));
+  dialog.addEventListener('click', (e) => e.target === dialog && dialog.close());
+
+  send.addEventListener('click', async () => {
+    const withFile = file && { files: [file], text: url };
     try {
-      if (navigator.share) await navigator.share({ title: document.title, url });
-      else {
-        await navigator.clipboard.writeText(url);
-        share.textContent = 'Link copied';
-      }
-    } catch (err) {
-      // Closing the share sheet isn't a failure. Anything else: show the link to copy by hand.
-      if ((err as Error).name !== 'AbortError') share.textContent = url;
+      await navigator.share(withFile && navigator.canShare?.(withFile) ? withFile : { title: document.title, url });
+      dialog.close();
+    } catch {
+      // They closed the share sheet, or the phone refused. The other buttons still work.
     }
+  });
+  copy.addEventListener('click', async () => {
+    // If the browser won't copy, show the link to copy by hand.
+    copy.textContent = await navigator.clipboard.writeText(url).then(() => 'Link copied', () => url);
   });
 </script>

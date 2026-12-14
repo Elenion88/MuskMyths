@@ -1,0 +1,14 @@
+---
+import { DONATE, NEWSLETTER } from '../lib/stories';
+---
+{NEWSLETTER && (
+  <form class="signup" action={NEWSLETTER.action} method="post">
+    <label for="email">Get new myths by email</label>
+    <div>
+      <input id="email" type="email" name={NEWSLETTER.field} required autocomplete="email" placeholder="you@example.com" />
+      <button>Sign up</button>
+    </div>
+    <small>Only when there’s a new one. Unsubscribe any time.</small>
+  </form>
+)}
+{DONATE && <p class="donate"><a href={DONATE}>Chip in to keep this going</a></p>}

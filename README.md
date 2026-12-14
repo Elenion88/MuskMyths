@@ -42,6 +42,12 @@ The build stops if a step has no source, cites one that isn't listed, or leaves 
 - Every fact has to be true and sourced. If a claim can't be answered honestly, don't write that story.
 - Use the exact words in quotes.
 
+## Sharing
+
+The build also makes pictures to share: one PNG for every fact at `/share/<story>/<step>.png`, and an animated GIF of each story at `/share/<story>.gif`. They come from the story files, so there's nothing extra to write.
+
+Donations and the email signup are off until you fill in `DONATE` and `NEWSLETTER` in `src/lib/stories.ts`.
+
 ## Found a mistake?
 
 Open an issue with a source, or fix the story file and send a pull request.

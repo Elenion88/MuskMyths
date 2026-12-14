@@ -7,7 +7,7 @@ import { extname, join, resolve, sep } from 'node:path';
 const root = resolve(process.env.PUBLIC_DIR ?? './public');
 const types = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
-  '.png': 'image/png', '.svg': 'image/svg+xml', '.woff': 'font/woff', '.woff2': 'font/woff2',
+  '.png': 'image/png', '.gif': 'image/gif', '.svg': 'image/svg+xml', '.woff': 'font/woff', '.woff2': 'font/woff2',
 };
 
 // Old addresses forward here. Unset when running locally.
