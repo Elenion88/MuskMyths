@@ -46,7 +46,7 @@ The build stops if a step has no source, cites one that isn't listed, or leaves 
 
 The build also makes pictures to share: one PNG for every fact at `/share/<story>/<step>.png`, and an animated GIF of each story at `/share/<story>.gif`. They come from the story files, so there's nothing extra to write.
 
-The donation link and email signup are set by `DONATE` and `NEWSLETTER` in `src/lib/stories.ts`. Each one is hidden while its setting is empty. If you run your own copy, change `NEWSLETTER` so signups go to your list.
+The donation link and email signup are set by `DONATE` and `NEWSLETTER` in `src/lib/stories.ts`. Each one is hidden while its setting is empty. If you run your own copy, change both so donations and signups go to you.
 
 ## Found a mistake?
 
