@@ -1,6 +1,6 @@
 order: 13
 claim: “Elon just takes credit for other people’s work”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
   - title: Catching a rocket out of the air was his idea.
     text: "In late 2020, SpaceX was planning landing legs for its giant Starship booster. Musk’s view of legs: “Legs would certainly work, but the best part is no part.” Walter Isaacson’s biography quotes him asking:"
@@ -21,15 +21,18 @@ steps:
     sources:
       - space-com
   - title: It worked on the first try.
-    text: On October 13, 2024, two arms on the launch tower caught a 232-foot booster out of the air.
+    text: "On October 13, 2024, two arms on the launch tower caught a 232-foot booster out of the air. SpaceX’s post that day: “Thanks to the tireless work of SpaceX engineers, we succeeded with catch on our first attempt.”"
     picture: tower-catch
     doubt: OK. That’s half the rocket.
     sources:
       - nbc-news
-  - title: Then they caught the other half.
-    text: On November 14, 2026, the tower caught the Starship itself, back from almost a day in orbit.
+      - vice
+  - title: Then they caught the other half. Musk gave the credit to the team.
+    text: "On November 14, 2026, the tower caught the Starship itself, back from more than 20 hours in orbit. Musk’s post:"
+    quote: “Congratulations to an incredible team at SpaceX!!!”
     sources:
       - the-space-road
+      - tribune
 sources:
   space-com:
     name: "Space.com: excerpt from Isaacson’s biography"
@@ -43,3 +46,9 @@ sources:
   the-space-road:
     name: "The Space Road: every catch so far"
     url: https://thespaceroad.com/articles/how-many-times-has-starship-been-caught/
+  vice:
+    name: "Vice: SpaceX’s post after the first catch"
+    url: https://www.vice.com/en/article/spacexs-mechazilla-arms-make-history-as-they-catch-super-heavy-rocket-booster/
+  tribune:
+    name: "The Tribune: Musk’s post after the Starship catch"
+    url: https://www.tribuneindia.com/news/usa-news/starship-has-landed-spacex-catches-returning-spacecraft-from-orbit-in-launch-tower-arms-musk-hails-feat/

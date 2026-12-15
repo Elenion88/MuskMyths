@@ -1,57 +1,56 @@
 order: 16
 claim: “Elon just got lucky”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
-  - title: He expected SpaceX to fail. He put in $100 million anyway.
-    text: "He said so on 60 Minutes:"
-    quote: “I would have to be insane if I thought the odds are in my favor.”
-    doubt: Easy to say when you’re rich.
+  - title: His first rocket failed because of one corroded nut.
+    text: It was March 2006. Saltwater spray had corroded a nut on a fuel line. Fuel leaked and caught fire, and the flight was over in less than a minute. A review traced the fire to that nut. SpaceX swapped its aluminum parts for stainless steel.
+    doubt: The next one failed too.
     sources:
-      - cbs-news
-  - title: The Russians laughed at him.
-    text: He first tried to buy a used rocket in Moscow. As one account has it, they told him, “Oh, little boy, you don’t have the money?” On the flight home he said, “I think we can build a rocket ourselves.”
-    doubt: Big talk. Could he?
-    sources:
-      - inverse
-  - title: No. The first one failed. So did the second. And the third.
-    text: Three launches between 2006 and 2008. None reached orbit.
-    rockets: 3
-    doubt: That’s when a sane person quits.
-    sources:
+      - falcon-1
       - nbc-news
-      - wikipedia
-  - title: Eight weeks later, they reached orbit.
-    text: It was put together in a hurry, partly from spare parts. They had no money for a fifth try. It became the first privately developed liquid-fuel rocket ever to reach orbit.
+  - title: For a different reason. They found that one too.
+    text: In March 2007 the liquid in the second stage’s tank started sloshing, and the engine shut down early. The fix was baffles, which are walls inside the tank that calm the sloshing.
+    doubt: And the third?
+    sources:
+      - falcon-1
+      - nbc-news
+  - title: The third failed on timing. The fix was to wait a little longer.
+    text: In August 2008 a new engine gave one last small push after it shut off. That shoved the first stage into the second as they came apart. The rocket only had to wait longer before letting go.
     doubt: So the fourth one got lucky.
     sources:
-      - cbs-news
-      - wikipedia
-  - title: Then he did get lucky. Twice in three days.
-    text: Just before Christmas, NASA gave SpaceX a $1.6 billion contract. On Christmas Eve, Tesla’s investors saved Tesla, hours before it ran out of money. You have to still be standing to get that kind of luck.
-    doubt: Funny how luck finds some people.
+      - falcon-1
+  - title: The fourth flew with that one change. It reached orbit.
+    text: That was September 28, 2008, eight weeks after the third. It was the first privately developed liquid-fuel rocket ever to reach orbit. The fifth reached orbit too.
+    doubt: Plenty of companies were trying. One was bound to make it.
     sources:
-      - cbs-news-2
-      - business-today
-  - title: “For my part, I will never give up and I mean never.”
-    text: That’s what he told his staff the weekend the third rocket failed. It was eight weeks before anything went right.
+      - falcon-1
+  - title: NASA picked two new rocket companies in 2006. The other one was dropped a year later.
+    text: It was Rocketplane Kistler. It had well-known former NASA engineers, and its rocket had been in the works since 1994. NASA ended the agreement in 2007 because the company kept missing its financial targets. It went bankrupt in 2010.
+    doubt: OK, the rocket wasn’t luck. One company still could be.
     sources:
-      - nbc-news
+      - kistler
+      - k-1
+  - title: “There’s no way you could have Tesla and SpaceX without being a capable leader. It’s impossible.”
+    text: That’s Jeff Bezos, in December 2023. His own rocket company, Blue Origin, competes with SpaceX. Tesla is a different business altogether. In 2023 its Model Y was the best-selling car in the world.
+    sources:
+      - lex-fridman
+      - jato
 sources:
-  cbs-news:
-    name: "CBS News: Musk on 60 Minutes, 2012 (transcript)"
-    url: https://www.cbsnews.com/news/spacex-entrepreneurs-race-to-space
-  inverse:
-    name: "Inverse: the Moscow trip"
-    url: https://www.inverse.com/article/34976-spacex-ceo-elon-musk-tried-to-buy-icbm-rockets-from-russia
+  falcon-1:
+    name: "Wikipedia: every Falcon 1 flight, and what went wrong"
+    url: https://en.wikipedia.org/wiki/Falcon_1
   nbc-news:
-    name: "NBC News: the third failure"
+    name: "NBC News: the corroded nut and the fuel slosh"
     url: https://www.nbcnews.com/id/wbna25990806
-  wikipedia:
-    name: "Wikipedia: the fourth launch"
-    url: https://en.wikipedia.org/wiki/RatSat
-  cbs-news-2:
-    name: "CBS News: Christmas 2008, on 60 Minutes, 2014 (transcript)"
-    url: https://www.cbsnews.com/news/tesla-and-spacex-elon-musks-industrial-empire
-  business-today:
-    name: "Business Today: Tesla’s Christmas Eve, from Isaacson’s biography"
-    url: https://www.businesstoday.in/technology/news/story/elon-musks-christmas-eve-miracle-how-he-saved-tesla-from-bankruptcy-398108-2023-09-12
+  kistler:
+    name: "Wikipedia: Rocketplane Kistler"
+    url: https://en.wikipedia.org/wiki/Rocketplane_Kistler
+  k-1:
+    name: "Wikipedia: Kistler’s K-1 rocket"
+    url: https://en.wikipedia.org/wiki/Kistler_K-1
+  lex-fridman:
+    name: "Lex Fridman Podcast: Bezos on Musk, 2023 (transcript)"
+    url: https://lexfridman.com/jeff-bezos-transcript/
+  jato:
+    name: "JATO: best-selling car of 2023"
+    url: https://www.jato.com/tesla-model-y-to-be-crowned-worlds-best-selling-vehicle-of-2023/

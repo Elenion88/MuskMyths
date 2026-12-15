@@ -1,6 +1,6 @@
 order: 23
 claim: “NASA could do that too, with enough money”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
   - title: NASA has more money than SpaceX.
     text: This is NASA’s budget for 2025, next to every dollar SpaceX took in that year.
@@ -24,7 +24,14 @@ steps:
     sources: [dc-x, x-33]
   - title: It hired SpaceX to land there.
     text: In 2021 NASA chose Starship to take its astronauts down to the surface, for $2.89 billion. That’s less than one flight of NASA’s own rocket.
+    doubt: With that money NASA could build its own.
     sources: [nasa-lander, nasa-oig]
+  - title: NASA checked. Building SpaceX’s rocket the NASA way would have cost $4 billion. SpaceX spent $390 million.
+    text: "That’s in a report NASA wrote in 2011. It ran the Falcon 9 through its own cost model. SpaceX’s number even counts its first rocket, the Falcon 1. The report says: “NASA has verified these costs.”"
+    bars:
+      - { label: The NASA way, value: $4.0 billion, width: 100 }
+      - { label: What SpaceX spent, value: $390 million, width: 10 }
+    sources: [nasa-report]
 sources:
   nasa-budget:
     name: "NASA: its budget"
@@ -44,3 +51,6 @@ sources:
   nasa-lander:
     name: "NASA: SpaceX picked for the moon landing"
     url: https://www.nasa.gov/news-release/as-artemis-moves-forward-nasa-picks-spacex-to-land-next-americans-on-moon/
+  nasa-report:
+    name: "NASA: what the Falcon 9 would have cost it, 2011 (appendix B)"
+    url: https://www.faa.gov/about/office_org/headquarters_offices/ast/media/Commercial%20Market%20Assessment%20Report%20Final.pdf

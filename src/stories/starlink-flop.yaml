@@ -1,6 +1,6 @@
 order: 26
 claim: “Starlink will never make money”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
   - title: It made $4.4 billion in 2025.
     text: Starlink sends internet from space, to a small dish anywhere on Earth. That’s profit before interest and taxes, on $11.4 billion in sales. It’s now SpaceX’s biggest business.
@@ -34,8 +34,14 @@ steps:
       - label: Everyone else
         value: about 25%
         width: 25
+    doubt: "The experts never believed in it."
     sources:
       - wikipedia-2
+  - title: "“… boy, was I wrong on the long-term impact.”"
+    text: "That’s Chris Quilty in 2024. He co-founded Quilty Space, a firm that studies the satellite business, and he doubted Starlink when it was announced in 2015. “A lot of industry veterans kind of scoffed at the idea,” he said. Then his firm ran the numbers on Starlink’s money. His verdict:"
+    quote: “What Starlink achieved in the past three years is nothing short of mind-blowing.”
+    sources:
+      - ars-technica
 sources:
   via-satellite:
     name: "Via Satellite: Musk at the 2020 conference"
@@ -46,6 +52,9 @@ sources:
   wikipedia-2:
     name: "Wikipedia: Starlink customers, sales and satellites"
     url: https://en.wikipedia.org/wiki/Starlink
+  ars-technica:
+    name: "Ars Technica: Quilty on Starlink, 2024"
+    url: https://arstechnica.com/space/2024/05/just-5-years-after-its-first-launch-the-starlink-constellation-is-profitable/
   orbital-intel:
     name: "Orbital Intel: customer growth"
     url: https://orbital-intel.com/starlink-subscriber-growth/

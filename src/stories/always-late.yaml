@@ -1,6 +1,6 @@
 order: 12
 claim: “Elon’s always late. He misses every deadline.”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
   - title: "Nobody does this stuff on time."
     text: "Musk’s own line: “At SpaceX we specialize in converting things from impossible to late.” How late each of these first launched, next to its early target:"
@@ -23,7 +23,18 @@ steps:
     bars:
       - { label: "SpaceX", value: "2.4 years late", width: 38 }
       - { label: "Boeing", value: "6.4 years late", width: 100 }
+    doubt: "Still late. Name one thing he finished early."
     sources: [commercial-crew, crew-dragon, boeing]
+  - title: "He broke ground on a car factory in Shanghai in January 2019. It was building cars by October."
+    text: "The target was November. The land contract gave Tesla 30 months to finish construction. Fortune said the plant was “completed in record time”. Tesla’s battery factory in Nevada took twice as long to start up."
+    doubt: "He set that target himself. He’d never bet on one."
+    sources: [shanghai, fortune]
+  - title: "“Never been more happy to lose a bet.”"
+    text: "That’s Mike Cannon-Brookes, an Australian tech billionaire. In March 2017 he challenged Musk to fix South Australia’s power problems. Musk promised the world’s biggest lithium-ion battery, “100 days from contract signature or it is free.” Tesla finished in about 60."
+    bars:
+      - { label: "The deadline", value: "100 days", width: 100 }
+      - { label: "What it took", value: "about 60 days", width: 60 }
+    sources: [sbs, cbs]
 sources:
   commercial-crew:
     name: "Wikipedia: NASA’s 2017 target"
@@ -49,6 +60,18 @@ sources:
   model-3:
     name: "Wikipedia: Tesla Model 3"
     url: https://en.wikipedia.org/wiki/Tesla_Model_3
+  shanghai:
+    name: "Wikipedia: the Shanghai factory’s dates"
+    url: https://en.wikipedia.org/wiki/Gigafactory_Shanghai
+  fortune:
+    name: "Fortune: the factory built in under a year"
+    url: https://fortune.com/2020/01/07/elon-musk-tesla-gigafactory-shanghai-china-ceremony/
+  sbs:
+    name: "SBS News: the battery bet, and Cannon-Brookes"
+    url: https://www.sbs.com.au/news/article/2017/11/30/elon-musk-wins-his-bet-big-battery-launch
+  cbs:
+    name: "CBS News: the 100-day promise in full"
+    url: https://www.cbsnews.com/news/tesla-wins-bet-to-build-worlds-largest-battery-in-100-days
   musk:
     name: "Musk on X"
     url: https://x.com/elonmusk/status/1834894199231246737

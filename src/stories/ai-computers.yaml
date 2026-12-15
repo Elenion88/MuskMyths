@@ -1,13 +1,13 @@
 order: 29
 claim: “Elon’s giant AI data center is all talk”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
   - title: It has the biggest AI data center known on Earth.
     text: "It’s called Colossus 2, it’s in Memphis, and it can use as much electricity as a million homes. Epoch AI, an independent research group, tracks 101 of these. The top three, by how much power the computers use:"
     bars:
       - { label: Colossus 2, value: "1,246 megawatts", width: 100 }
       - { label: "Amazon, for Anthropic", value: "1,037 megawatts", width: 83 }
-      - { label: "Oracle, for OpenAI", value: 824 megawatts, width: 66 }
+      - { label: Meta, value: 833 megawatts, width: 67 }
     doubt: Part of it doesn’t even have a roof.
     sources: [epoch-ai-3, eia]
   - title: They don’t wait for the roof.

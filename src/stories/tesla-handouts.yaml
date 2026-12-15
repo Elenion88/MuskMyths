@@ -1,6 +1,6 @@
 order: 2
 claim: “Tesla only exists because of government subsidies”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
   - title: The famous one was a loan. Tesla paid it back nine years early.
     text: Tesla borrowed about $465 million from the Energy Department in 2010 and repaid it, with interest, in May 2013.
@@ -8,7 +8,7 @@ steps:
     sources:
       - tesla
   - title: Ford borrowed almost 13 times as much.
-    text: It came from the same program. Ford finished paying in June 2022, nine years after Tesla.
+    text: It came from the same program. Ford finished paying in June 2022, nine years after Tesla. GM needed a rescue instead. The government spent $49.5 billion to save it and lost $10.5 billion.
     bars:
       - label: Ford
         value: $5.9 billion
@@ -19,6 +19,7 @@ steps:
     doubt: Any electric car startup could have done it with that money.
     sources:
       - ford-s-2022
+      - nbc
   - title: One tried. It went bankrupt.
     text: Fisker was another electric car startup in the same program. It drew $192 million and collapsed in 2013. Taxpayers lost $139 million.
     doubt: What about all those pollution credits?
@@ -53,6 +54,9 @@ sources:
   ford-s-2022:
     name: "Ford’s 2022 annual report: the loan and its repayment"
     url: https://www.sec.gov/Archives/edgar/data/37996/000003799623000012/f-20221231.htm
+  nbc:
+    name: "NBC News: taxpayers lose $10.5 billion on GM"
+    url: https://www.nbcnews.com/businessmain/u-s-exits-gm-stake-taxpayers-lose-10-5-billion-2d11716261
   irs:
     name: "IRS: Tesla passes 200,000"
     url: https://www.irs.gov/newsroom/first-plug-in-electric-vehicle-manufacturer-crosses-200000-sold-thresholdtax-credit-for-eligible-consumers-begins-phase-down-on-jan-1

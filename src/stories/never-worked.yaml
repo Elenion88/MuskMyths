@@ -1,6 +1,6 @@
 order: 1
 claim: “Elon got rich off his dad’s emerald mine”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
   - title: His dad’s help with his first company came to about $28,000.
     text: That’s one biographer’s figure. Musk says it was closer to $20,000.
@@ -8,13 +8,8 @@ steps:
     sources:
       - snopes
       - wikipedia
-  - title: At 17 he left home and worked on a farm in Saskatchewan.
-    text: He went to Canada and shovelled out grain bins on his cousin’s farm.
-    doubt: A summer on a farm. Cute.
-    sources:
-      - daily-hive
-  - title: Then he asked for the best-paid job at the unemployment office.
-    text: It was cleaning the boiler room of a lumber mill, for $18 an hour. He wore a hazmat suit, crawled through a tunnel he could barely fit in, and shovelled out steaming residue.
+  - title: At 17 he left home for Canada and asked for the best-paid job at the unemployment office.
+    text: First he shovelled out grain bins on his cousin’s farm in Saskatchewan. Then came a lumber mill, cleaning the boiler room for $18 an hour. He wore a hazmat suit, crawled through a tunnel he could barely fit in, and shovelled out steaming residue.
     quote: “If you stay in there for more than 30 minutes, you get too hot and die.”
     doubt: I bet he didn’t last.
     sources:
@@ -53,8 +48,14 @@ steps:
     doubt: "Fine, he works hard. The money still came from the mine."
     sources:
       - fortune
-  - title: Snopes found no evidence of mine money behind his fortune.
-    text: It went looking for it.
+  - title: His dad’s stake in the mine began and ended in the 1980s. Elon started his first company in 1995.
+    text: "It was a share of a mine in Zambia. Ashlee Vance, writing for Bloomberg, found that Elon’s father “had a couple of good years before the mine went bust and wiped out his investment.”"
+    doubt: Someone must have proof the money reached him.
+    sources:
+      - snopes
+  - title: Snopes went looking for mine money in his fortune. It was “unable to find any evidence.”
+    text: "The fact-checking site dug through reports going back to 2009. It asked a Berkeley professor who had posted the claim as fact for his evidence. It got no reply before publishing. Its verdict was a rumor with “no evidence to support its central claim.” Vance talked to hundreds of people and wrote:"
+    quote: “Regardless of your opinion of him, he is a self-made billionaire.”
     sources:
       - snopes
 sources:
@@ -65,7 +66,7 @@ sources:
     name: "Benzinga: how many people quit"
     url: https://www.benzinga.com/startups/24/10/41416221/elon-musk-spent-his-teen-years-working-odd-jobs-in-canada-for-18-an-hour-hed-clean-the-boiler-room-w
   snopes:
-    name: "Snopes: the emerald mine"
+    name: "Snopes: what it found on the emerald mine, with Vance’s Bloomberg report"
     url: https://www.snopes.com/news/2022/11/17/elon-musk-emerald-mine/
   cbs-news:
     name: "CBS News: Kimbal Musk on 60 Minutes, 2014 (transcript)"

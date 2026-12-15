@@ -1,41 +1,33 @@
 order: 9
 claim: “Elon didn’t even start PayPal”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
   - title: "PayPal started as two companies. He founded one of them."
-    text: "Musk co-founded an online bank called X.com in 1999. In March 2000 it merged with a rival, Confinity, which had built a payment tool called PayPal. The combined company took that name a year later."
+    text: "Musk co-founded an online bank called X.com in 1999. In March 2000 it merged with a rival, Confinity, which had built a payment tool called PayPal."
     doubt: "So the other guys had the good part."
+    sources: [x-com]
+  - title: "His company sent money by email too. On eBay the two were “neck-and-neck.”"
+    text: "X.com customers could pay someone just by typing in an email address. It signed up over 200,000 people in two months. “Neck-and-neck” is how Roelof Botha puts it. He joined the company in the spring of 2000."
+    doubt: "It’s still called PayPal, not X.com."
+    sources: [x-com, sequoia]
+  - title: "After the merger, the company was called X.com."
+    text: "It kept his company’s name and he became its CEO. It only took the name PayPal in 2001."
+    doubt: "A name on the door. Who really owned it?"
     sources: [x-com]
   - title: "He owned more of it than anyone else."
     text: "eBay bought PayPal in 2002 for $1.5 billion. Musk was the biggest shareholder, with 11.7%."
-    doubt: "Right place, right time."
+    doubt: "The other founders would tell it differently."
     sources: [wikipedia]
-  - title: "It was the second company he’d sold in four years."
-    text: "The first was Zip2, which put city guides and maps online. It sold for $307 million in 1999. Musk got $22 million and put about $12 million of it straight into X.com."
-    doubt: "Then he was set for life."
-    sources: [wikipedia, x-com]
-  - title: "He put all of it into rockets, cars and solar panels."
-    text: "After tax, he had about $180 million from PayPal. This is where he says it went:"
-    quote: “I literally had to borrow money for rent.”
-    bars:
-      - { label: "SpaceX", value: "$100 million", width: 100 }
-      - { label: "Tesla", value: "$70 million", width: 70 }
-      - { label: "SolarCity", value: "$10 million", width: 10 }
-    doubt: "That’s just gambling."
-    sources: [sarah-lacy]
-  - title: "“Elon knows something about risk the rest of us don’t.”"
-    text: "That’s Peter Thiel, in 2024. He co-founded the other half of PayPal. If only one of SpaceX and Tesla had worked, he said, you could call it luck. Both did."
-    sources: [thiel]
+  - title: "The other side’s co-founder calls it “a merger of equals.”"
+    text: "That’s Max Levchin, who co-founded Confinity and had a well-known rivalry with Musk inside the company. Jimmy Soni, who wrote the history of PayPal, says Confinity’s side saw that X.com had “far more capital” and “could basically just win by dint of size.”"
+    sources: [sequoia]
 sources:
   x-com:
     name: "Wikipedia: X.com, the bank"
     url: https://en.wikipedia.org/wiki/X.com_(bank)
   wikipedia:
-    name: "Wikipedia: Zip2 and the PayPal sale"
+    name: "Wikipedia: the PayPal sale"
     url: https://en.wikipedia.org/wiki/Elon_Musk
-  sarah-lacy:
-    name: "Musk interviewed by Sarah Lacy (transcript)"
-    url: https://www.launchrock.com/library/expert-advice/elon-musk
-  thiel:
-    name: "Business Insider: Peter Thiel on Musk"
-    url: https://www.aol.com/never-bet-against-elon-peter-120737937.html
+  sequoia:
+    name: "Sequoia: Levchin, Botha and Soni tell the merger story (transcript)"
+    url: https://sequoiacap.com/podcast/crucible-moments-paypal/

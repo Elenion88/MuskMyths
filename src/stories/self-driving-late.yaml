@@ -1,18 +1,34 @@
 order: 11
 claim: “Full self-driving is a scam”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
   - title: In January 2026, a Tesla drove from Los Angeles to New York by itself.
-    text: It went 3,081 miles, and the person in the driver’s seat never had to take over. It was a 2024 Model S, a car anyone can buy. Tesla didn’t run the drive. An independent team did. In 2016 Musk said a Tesla would cross the country “without the need for a single touch.”
-    doubt: Call me when the seat’s empty.
+    text: The car drove all 3,081 miles itself. It was a 2024 Model S, a car anyone can buy. In 2016 Musk said a Tesla would cross the country “without the need for a single touch.”
+    doubt: Says who? Tesla?
     sources: [the-drive, business-insider]
+  - title: “FSD stunned us with its consistent and comfortable behavior.”
+    text: That’s Alex Roy, who led the drive. Tesla didn’t run it. His independent team did. Roy spent four years as an executive at Argo AI, another self-driving company, and The Drive calls him “no Tesla loyalist.” His team crossed in the middle of winter, through snow and ice.
+    doubt: One good trip doesn’t make it safe.
+    sources: [teslarati, nivc, the-drive]
+  - title: An insurance company charges half as much for the miles the car drives itself.
+    text: "Lemonade started doing it in January 2026. An insurer loses money if it gets risk wrong. Its co-founder, Shai Wininger:"
+    quote: “Teslas driven with FSD are involved in far fewer accidents.”
+    doubt: Call me when the seat’s empty.
+    sources: [reuters]
   - title: In eight cities, you can now ride in one with no driver.
-    text: They’re all in Texas and Florida.
+    text: Austin, Dallas, Houston, Fort Worth, San Antonio, Miami, Orlando and Tampa. You order one on your phone. In Austin, Tesla took its safety staff out of the cars in January 2026.
     doubt: "I bet there’s still a steering wheel, just in case."
-    sources: [wikipedia-2]
+    sources: [insideevs, techcrunch]
   - title: Some of the cars don’t have a steering wheel at all.
-    text: No driver, and no wheel for one to hold.
-    sources: [wikipedia-2]
+    text: It’s called the Cybercab. It has two seats, no steering wheel and no pedals. It began carrying riders in Austin in September 2026 and in Dallas that November.
+    doubt: A handful of cars. Waymo is the real robotaxi company.
+    sources: [insideevs]
+  - title: Texas has now authorized more Tesla robotaxis than Waymo’s.
+    text: That’s from the state’s own list of the automated vehicles each company is allowed to run, as of December 1, 2026.
+    bars:
+      - { label: Tesla Robotaxi, value: "1,841", width: 100 }
+      - { label: Waymo, value: "1,458", width: 79 }
+    sources: [texas-dmv]
 sources:
   business-insider:
     name: "Business Insider: the 2016 promise"
@@ -20,6 +36,21 @@ sources:
   the-drive:
     name: "The Drive: Los Angeles to New York"
     url: https://www.thedrive.com/news/a-tesla-actually-drove-itself-from-los-angeles-to-new-york-exclusive
-  wikipedia-2:
-    name: "Wikipedia: Tesla Robotaxi"
-    url: https://en.wikipedia.org/wiki/Tesla_Robotaxi
+  teslarati:
+    name: "Teslarati: Roy’s own account of the drive"
+    url: https://www.teslarati.com/tesla-model-s-completes-first-ever-fsd-cannonball-run-with-zero-interventions/
+  nivc:
+    name: "NIVC: Roy on his four years at Argo AI"
+    url: https://www.nivc.us/blog/we-set-the-first-tesla-fsd-cannonball-run-record
+  reuters:
+    name: "Reuters: Lemonade halves its rate for self-driven miles"
+    url: https://finance.yahoo.com/news/lemonade-halve-tesla-insurance-rates-133146803.html
+  insideevs:
+    name: "InsideEVs: the eight cities and the Cybercab"
+    url: https://insideevs.com/news/816139/tesla-cybercab-robotaxi-expands-to-dallas/
+  techcrunch:
+    name: "TechCrunch: safety monitors removed in Austin"
+    url: https://techcrunch.com/2026/11/09/tesla-expands-robotaxi-service-to-san-antonio/
+  texas-dmv:
+    name: "Texas DMV: automated vehicles authorized, by company"
+    url: https://www.txdmv.gov/sites/default/files/body-files/AV_Program_Report_12012026.pdf

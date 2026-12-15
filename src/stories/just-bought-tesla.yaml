@@ -1,6 +1,6 @@
 order: 8
 claim: “Elon didn’t start Tesla. He bought it.”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
   - title: There was barely anything to buy.
     text: Martin Eberhard and Marc Tarpenning started Tesla in 2003, and the idea was theirs. When Musk invested in early 2004, it was a few people and a business plan. It had no car.
@@ -35,9 +35,14 @@ steps:
       - label: Model Y, 2023 alone
         value: 1.2 million
         width: 100
+    doubt: The real founders would never call him one.
     sources:
       - wikipedia
       - jato
+  - title: “Elon’s contributions to Tesla have been extraordinary.”
+    text: That’s Martin Eberhard, who started Tesla. In 2009 he sued Musk for calling himself a founder. They settled that September, and this was Eberhard’s statement. The two agreed that they and three others are all equal co-founders of Tesla.
+    sources:
+      - automotive-fleet
 sources:
   wikipedia:
     name: "Wikipedia: history of Tesla"
@@ -48,6 +53,9 @@ sources:
   business-today:
     name: "Business Today: Christmas Eve 2008, from Isaacson’s biography"
     url: https://www.businesstoday.in/technology/news/story/elon-musks-christmas-eve-miracle-how-he-saved-tesla-from-bankruptcy-398108-2023-09-12
+  automotive-fleet:
+    name: "Automotive Fleet: the 2009 settlement and Eberhard’s statement"
+    url: https://www.automotive-fleet.com/news/tesla-co-founders-settle-suit
   jato:
     name: "JATO: best-selling car of 2023"
     url: https://www.jato.com/tesla-model-y-to-be-crowned-worlds-best-selling-vehicle-of-2023/

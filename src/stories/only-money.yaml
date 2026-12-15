@@ -1,6 +1,6 @@
 order: 15
 claim: “Elon only cares about money”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
   - title: His first space plan was a greenhouse on Mars.
     text: "In 2001, before SpaceX existed, he wanted to land one there and grow plants in it. There was nothing to sell. At 31 he said: “If we can go to Mars and beyond, that will be far more important in historical context than anything we do today.”"
@@ -21,7 +21,12 @@ steps:
     sources: [edweek]
   - title: He put up $100 million to clean the air.
     text: It was a contest to pull carbon dioxide out of the sky. In 2025 the $50 million top prize went to Mati Carbon, which does it with crushed rock. He’d also pledged $50 million to a children’s cancer hospital.
+    doubt: Giving away spare cash is easy. He’d never give away an edge.
     sources: [xprize, fox-business]
+  - title: In 2014 he opened Tesla’s patents to anyone, rivals included.
+    text: "The patents had lined a wall at Tesla’s headquarters. He took them down and made this promise:"
+    quote: “Tesla will not initiate patent lawsuits against anyone who, in good faith, wants to use our technology.”
+    sources: [fortune-patents, techcrunch]
 sources:
   wikipedia-oasis:
     name: "Wikipedia: the Mars greenhouse"
@@ -32,6 +37,12 @@ sources:
   fortune-ipo:
     name: "Fortune: SpaceX’s new millionaires"
     url: https://fortune.com/2026/06/11/spacex-ipo-wealth-jumps-executives-to-skilled-trade-welders-becoming-millionaires-elon-musk-trillionaire-status/
+  fortune-patents:
+    name: "Fortune: Tesla’s patents, offered to everyone"
+    url: https://fortune.com/2014/06/12/elon-musk-offers-teslas-patents-to-everyone/
+  techcrunch:
+    name: "TechCrunch: the promise not to sue"
+    url: https://techcrunch.com/2014/06/12/tesla-promises-to-not-sue-anyone-using-their-technology/
   edweek:
     name: "Education Week: the Flint schools"
     url: https://www.edweek.org/leadership/billionaire-elon-musk-donates-480k-to-help-flint-schools-deal-with-water-crisis/2018/10

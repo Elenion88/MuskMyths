@@ -1,6 +1,6 @@
 order: 14
 claim: “Gwynne Shotwell is the one who really runs SpaceX”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
   - title: "He created her job. She took weeks to say yes."
     text: "In 2002 she stopped by SpaceX and told Musk he needed someone to sell his rockets. He agreed, and offered it to her. She became employee number seven. Now she’s its president."
@@ -22,11 +22,11 @@ steps:
     sources: [time]
   - title: "She doesn’t need the job."
     text: "Her shares were worth about $2 billion when SpaceX went public in June 2026."
-    doubt: "So why does she stay?"
+    doubt: "Fine, she’s happy. She still makes the big calls."
     sources: [fortune]
-  - title: "“I don’t think I’m dumb enough to do something for 16 years that I don’t like doing.”"
-    text: "She said that in 2018. She’s still there."
-    sources: [cnbc]
+  - title: "“So these are Elon companies. Elon makes these kinds of decisions.”"
+    text: "That’s Shotwell again. In February 2026 SpaceX merged with Musk’s AI company. TIME asked her about it that month. That was how she began her answer."
+    sources: [time]
 sources:
   wikipedia:
     name: "Wikipedia: how she joined"

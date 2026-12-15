@@ -1,6 +1,6 @@
 order: 5
 claim: “SpaceX is funded by taxpayers”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
   - title: About 79% of its money comes from everyone else.
     text: In 2025 the US government was about 21% of SpaceX’s revenue, down from 24% the year before. Its biggest business is Starlink internet.
@@ -27,14 +27,19 @@ steps:
     doubt: The government would manage fine without it.
     sources:
       - air-space-forces
+  - title: In 2025 the government looked for SpaceX contracts it could cut. It found most were critical.
+    text: That June, agencies were told to list every SpaceX contract, what it was worth, and whether a rival could do the same job for less. The Wall Street Journal reported what officials found. Most of the contracts were critical to the Pentagon and NASA.
+    doubt: Needing it doesn’t make it a bargain.
+    sources:
+      - tesla-north
   - title: NASA’s own rocket would have cost up to $1.5 billion more.
     text: "That’s NASA’s figure for launching one probe to Jupiter’s moon Europa. NASA hired SpaceX for $178 million instead."
     doubt: "That’s one launch. Developing a rocket is where taxpayers get soaked."
     sources:
       - spaceflight-now
       - space-com
-  - title: NASA worked out what SpaceX’s rocket would have cost NASA.
-    text: Its first estimate was $4 billion to develop the Falcon 9 the usual way. After visiting SpaceX, it cut that to $1.4 billion. SpaceX says it spent about $300 million.
+  - title: NASA worked out what SpaceX’s rocket would have cost NASA. About ten times as much.
+    text: Its first estimate was $4 billion to develop the Falcon 9 the usual way. After visiting SpaceX, it cut that to $1.4 billion. SpaceX spent about $390 million, and that includes its first, smaller rocket. NASA’s report says it checked. “NASA has verified these costs.”
     bars:
       - label: NASA’s first estimate
         value: $4.0 billion
@@ -42,12 +47,12 @@ steps:
       - label: NASA’s revised estimate
         value: $1.4 billion
         width: 35
-      - label: What SpaceX says it spent
-        value: $0.3 billion
-        width: 7.5
+      - label: What SpaceX spent, verified by NASA
+        value: $0.39 billion
+        width: 10
     sources:
       - nasa
-      - wikipedia
+      - nasa-paper
 sources:
   24-7-wall:
     name: "24/7 Wall St: government share of revenue"
@@ -64,6 +69,9 @@ sources:
   nasa:
     name: "NASA: what the Falcon 9 would have cost (PDF)"
     url: https://www.nasa.gov/wp-content/uploads/2015/01/586023main_8-3-11_NAFCOM.pdf
-  wikipedia:
-    name: "Wikipedia: SpaceX’s own figure"
-    url: https://en.wikipedia.org/wiki/Falcon_9
+  nasa-paper:
+    name: "NASA paper: “NASA has verified these costs” (PDF)"
+    url: https://ntrs.nasa.gov/api/citations/20170008895/downloads/20170008895.pdf
+  tesla-north:
+    name: "Tesla North: the 2025 contract review, from The Wall Street Journal"
+    url: https://teslanorth.com/2025/07/20/trump-wanted-to-cut-spacex-contracts-report

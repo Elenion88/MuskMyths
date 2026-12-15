@@ -1,6 +1,6 @@
 order: 18
 claim: “Elon’s rockets keep blowing up”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
   - title: “With a test like this, success comes from what we learn.”
     text: SpaceX said that the day its first Starship blew up, in April 2023. These are test flights with no crew. You fly it, find out what breaks, fix it and fly again.
@@ -20,10 +20,10 @@ steps:
     text: It was called Vanguard. When it blew up on the launch pad in 1957, the press called it Kaputnik. Less than twelve years later, the same country was walking on the moon.
     doubt: "And how did SpaceX’s last rocket turn out?"
     sources: [vanguard]
-  - title: It has worked 708 times out of 711.
+  - title: It has worked 709 times out of 712.
     text: The Falcon 9 now carries NASA’s astronauts to the space station. Guinness gives it the record for the most launches in a row without a failure.
     bars:
-      - { label: Worked, value: "708", width: 100 }
+      - { label: Worked, value: "709", width: 100 }
       - { label: Didn’t fully work, value: "3", width: 0.4 }
     sources: [falcon-9, guinness]
 sources:

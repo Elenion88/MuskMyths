@@ -1,9 +1,9 @@
 order: 27
 claim: “SpaceX is just another government contractor”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
   - title: Same job. SpaceX bid $1.6 billion less.
-    text: In 2014 NASA hired both to fly crews to the space station. NASA said the requirements were the same, and each company named its own price. SpaceX was already flying the station’s cargo. Boeing had been building spacecraft for decades.
+    text: In 2014 NASA hired both to fly crews to the space station. NASA said the requirements were the same, and each company named its own price. SpaceX was already flying the station’s cargo. Boeing had been building spacecraft for decades. NASA’s own watchdog later worked out the price per seat. It came to about $90 million on Boeing and about $55 million on SpaceX.
     bars:
       - label: Boeing
         value: $4.2 billion
@@ -16,6 +16,7 @@ steps:
     sources:
       - ieee-spectrum
       - spaceflight-now
+      - nasa-oig
   - title: SpaceX flew astronauts four years sooner.
     text: Its first crew launched in May 2020. Boeing’s launched in June 2024.
     bars:
@@ -58,3 +59,6 @@ sources:
   wikipedia-2:
     name: "Wikipedia: Boeing’s crew flight"
     url: https://en.wikipedia.org/wiki/Boeing_Crew_Flight_Test
+  nasa-oig:
+    name: "NASA’s inspector general: the price per seat"
+    url: https://oig.nasa.gov/docs/IG-20-005.pdf

@@ -1,17 +1,17 @@
 order: 19
 claim: “Hyperloop was a scam”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
-  - title: Hyperloop was an idea he gave away.
-    text: In 2013 Musk published a plan for shooting passengers through a tube with most of the air pumped out. He said Tesla and SpaceX were “more than enough” work, so other people should build it.
-    doubt: They did build it. It flopped.
+  - title: A scam takes your money. He gave Hyperloop away.
+    text: In 2013 Musk published a plan for shooting passengers through a tube with most of the air pumped out. He released it as an open design that anyone could use. He said Tesla and SpaceX were “more than enough” work, so other people should build it.
+    doubt: Somebody took the money. It flopped.
     sources: [nbc-news, wikipedia-hyperloop]
   - title: That was somebody else’s company.
     text: Hyperloop One raised more than $450 million and shut down in 2023. Richard Branson’s Virgin was an investor. A company from Dubai owned most of it.
     doubt: The Boring Company is Musk’s, though.
     sources: [fortune-hyperloop]
   - title: That one digs tunnels for cars. It’s given over 4 million rides.
-    text: "They’re all in Las Vegas, so far. Most take between two and eight minutes. It began with a tweet from Musk in December 2016: “Traffic is driving me nuts. Am going to build a tunnel boring machine and just start digging…” The first Vegas tunnels opened in 2021."
+    text: "They’re all in Las Vegas, so far, through 14 stations. Two are at the airport. Most rides take between two and eight minutes. It began with a tweet from Musk in December 2016: “Traffic is driving me nuts. Am going to build a tunnel boring machine and just start digging…” The first Vegas tunnels opened in 2021."
     doubt: Teslas in a tunnel. Build something normal.
     sources: [boring-company, fortune-tweet, wikipedia-loop]
   - title: Something normal would have cost $215 million. He bid $48.7 million.
@@ -21,9 +21,14 @@ steps:
       - { label: The Boring Company, value: $48.7 million, width: 22.7 }
     doubt: One city fell for it.
     sources: [construction-dive]
-  - title: In February 2026, Dubai signed up.
-    text: It starts with four stations and four miles. The full plan is 19 stations.
-    sources: [dubai]
+  - title: Dubai signed in February 2026. Nashville’s airport signed in November.
+    text: Dubai starts with four stations and four miles. In Nashville the company pays to build it and to run it. It also pays the airport $300,000 a year to start, plus $5 for every passenger.
+    doubt: They’ll regret it. Ask Las Vegas.
+    sources: [dubai, aviation-pros]
+  - title: Las Vegas plans to turn its monorail into more of it.
+    text: "The monorail was built in 2004 for $650 million. Its operator went bankrupt in 2020, and the city’s tourism agency bought it. The same agency bought the first tunnel. Las Vegas has now approved 123 tunnel stations. Steve Hill, who runs the agency, on what happens to the monorail:"
+    quote: “It will incorporate the Monorail. We’ll take the track off, put a pre-cast two-lane road on top, incorporate it into the Boring Company system, and use the existing Monorail stations.”
+    sources: [nevada-independent, cdc-gaming, boring-company]
 sources:
   nbc-news:
     name: "NBC News: Musk explains Hyperloop, 2013"
@@ -49,3 +54,12 @@ sources:
   fortune-tweet:
     name: "Fortune: the tweets, December 2016"
     url: https://fortune.com/2016/12/18/elon-musk-traffic-boring/
+  aviation-pros:
+    name: "Aviation Pros: Nashville’s airport signs for 40 years"
+    url: https://www.aviationpros.com/airport-business/airport-infrastructure-operations/news/55420211/nashville-international-airport-finalizes-tunnel-agreement-with-the-boring-company
+  nevada-independent:
+    name: "The Nevada Independent: the monorail joins the Loop, April 2026"
+    url: https://thenevadaindependent.com/article/elon-musk-backed-loop-to-incorporate-troubled-vegas-monorail-lines
+  cdc-gaming:
+    name: "CDC Gaming: 123 stations approved, August 2026"
+    url: https://cdcgaming.com/brief/las-vegas-19-more-boring-co-loop-stations-gain-approval/

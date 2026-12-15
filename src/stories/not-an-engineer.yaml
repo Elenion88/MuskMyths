@@ -1,6 +1,6 @@
 order: 7
 claim: “Elon’s not even an engineer”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
   - title: The Wright brothers didn’t have an engineering degree either.
     text: They never went to college at all. Musk studied physics and business.
@@ -20,8 +20,8 @@ steps:
     doubt: Knowing isn’t designing.
     sources: [evannex, mars-daily]
   - title: “Elon’s more of a hands-on engineer.”
-    text: That’s Bill Gates, in 2020. He’d been asked if Musk was the next Steve Jobs.
-    sources: [cnbc]
+    text: That’s Bill Gates, in 2020. He’d been asked if Musk was the next Steve Jobs. Gates is no cheerleader. He went on to bet against Tesla’s stock.
+    sources: [cnbc, fortune]
 sources:
   sec:
     name: "SpaceX’s stock filing: his degrees"
@@ -44,6 +44,9 @@ sources:
   mars-daily:
     name: "Mars Daily: Zubrin’s criticism, 2025"
     url: https://marsdaily.com/renowned-mars-expert-says-trump-musk-axis-risks-dooming-mission-999/
+  fortune:
+    name: "Fortune: Gates’s bet against Tesla"
+    url: https://fortune.com/2025/11/18/elon-musk-bill-gates-billionaire-beef-tesla-short-position/
   cnbc:
     name: "CNBC: Gates on Musk and Jobs"
     url: https://www.cnbc.com/2020/09/18/bill-gates-difference-between-elon-musk-and-steve-jobs-as-leaders.html
