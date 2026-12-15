@@ -23,6 +23,8 @@ const stories = defineCollection({
       order: z.number(),
       claim: z.string().regex(/^“.+”$/, 'Every title is something people say, in curly quotes'),
       checked: z.coerce.date(),
+      /** YouTube id of the story's short video, if it has one. */
+      video: z.string().regex(/^[\w-]{11}$/).optional(),
       steps: z.array(step).min(3),
       sources: z.record(z.string(), z.strictObject({ name: z.string(), url: z.url({ protocol: /^https$/ }) })),
     })

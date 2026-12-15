@@ -12,6 +12,16 @@ export const NEWSLETTER: { action: string; field: string } | undefined = {
   field: 'email_address',
 };
 
+/** Where to follow along. Shown under the email signup. */
+export const SOCIAL = [
+  { name: 'YouTube', url: 'https://www.youtube.com/@muskmyths' },
+  { name: 'X', url: 'https://x.com/muskmyths' },
+  { name: 'TikTok', url: 'https://www.tiktok.com/@muskmyths' },
+  { name: 'Instagram', url: 'https://www.instagram.com/muskmyths/' },
+];
+/** Where people send myths we haven't covered. */
+export const SUGGEST = 'mailto:hello@muskmyths.org?subject=A%20myth%20you%20missed';
+
 export const getStories = async () =>
   (await getCollection('stories')).sort((a, b) => a.data.order - b.data.order);
 

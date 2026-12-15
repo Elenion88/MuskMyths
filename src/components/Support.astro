@@ -1,5 +1,5 @@
 ---
-import { DONATE, NEWSLETTER } from '../lib/stories';
+import { DONATE, NEWSLETTER, SOCIAL, SUGGEST } from '../lib/stories';
 ---
 {NEWSLETTER && (
   <form class="signup" action={NEWSLETTER.action} method="post">
@@ -11,6 +11,8 @@ import { DONATE, NEWSLETTER } from '../lib/stories';
     <small role="status">Only when there’s a new one. Unsubscribe any time.</small>
   </form>
 )}
+<p class="follow">Follow: {SOCIAL.map((s, i) => <>{i > 0 && ' · '}<a href={s.url}>{s.name}</a></>)}</p>
+<p class="suggest">Heard one we missed? <a href={SUGGEST}>Send us the myth</a></p>
 {DONATE && <p class="donate"><a href={DONATE}>Chip in to keep this going</a></p>}
 
 <script>

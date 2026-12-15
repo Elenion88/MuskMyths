@@ -14,7 +14,7 @@ export const getStaticPaths = (async () => {
 }) satisfies GetStaticPaths;
 
 const { story, next } = Astro.props;
-const { claim, steps, sources } = story.data;
+const { claim, steps, sources, video } = story.data;
 const leads = ['', 'Not only that…', 'But wait…', 'It keeps going.', 'There’s more.', 'And then…', 'Still not done.'];
 const shortName = (id: string) => sources[id].name.split(':')[0];
 ---
@@ -22,6 +22,7 @@ const shortName = (id: string) => sources[id].name.split(':')[0];
   <main class="story">
     <div class="in bar"><a href="/">← All stories</a></div>
     <h1 class="in claim">{claim}</h1>
+    {video && <p class="in"><a class="watch" href={`https://www.youtube.com/shorts/${video}`} data-video={video}>▶ Watch the 1-minute video</a></p>}
     {steps.map((step, i) => {
       const last = i === steps.length - 1;
       return (
@@ -57,6 +58,12 @@ const shortName = (id: string) => sources[id].name.split(':')[0];
       </div>
     </div>
   </main>
+  {video && (
+    <dialog class="video-box" aria-label="Video">
+      <div class="frame"></div>
+      <form method="dialog"><button class="close">Close</button></form>
+    </dialog>
+  )}
   <dialog class="share-box" aria-label="Share">
     <div class="kinds">
       <button class="kind" type="button" data-kind="fact">This fact</button>
@@ -86,6 +93,24 @@ const shortName = (id: string) => sources[id].name.split(':')[0];
       next.scrollIntoView({ block: 'start' });
     });
   });
+
+  // The video opens on this page. Without JavaScript the link goes to YouTube.
+  const watch = document.querySelector<HTMLAnchorElement>('.watch');
+  const player = document.querySelector<HTMLDialogElement>('.video-box');
+  if (watch && player) {
+    const frame = player.querySelector('.frame')!;
+    watch.addEventListener('click', (e) => {
+      e.preventDefault();
+      const iframe = document.createElement('iframe');
+      iframe.src = `https://www.youtube-nocookie.com/embed/${watch.dataset.video}?autoplay=1&rel=0&playsinline=1`;
+      iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      iframe.title = 'Video';
+      frame.replaceChildren(iframe);
+      player.showModal();
+    });
+    player.addEventListener('close', () => frame.replaceChildren());
+    player.addEventListener('click', (e) => e.target === player && player.close());
+  }
 
   // Sharing: one window, showing either a single fact (PNG) or the whole story (GIF).
   const dialog = document.querySelector<HTMLDialogElement>('.share-box')!;
