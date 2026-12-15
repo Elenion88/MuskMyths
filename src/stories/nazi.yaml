@@ -1,23 +1,23 @@
 order: 3
 claim: “Elon’s a Nazi”
-checked: 2026-12-13
+checked: 2026-12-15
 steps:
-  - title: "He put an Israeli hostage’s tag around his neck and promised to wear it every day."
+  - title: "He told the crowd, “My heart goes out to you.”"
+    text: "That was January 2025. He put his hand on his chest and threw it out toward a rally crowd. He says it was “meant in the most positive spirit possible.”"
+    doubt: "It still looked like a Nazi salute."
+    sources: [wikipedia, huffpost]
+  - title: "Over a year earlier, he put an Israeli hostage’s tag around his neck and promised to wear it every day."
     text: "In November 2023 Musk went to Israel and met the father of Omer Shem-Tov, who had been kidnapped by Hamas. The father gave him a metal tag that said “Our hearts are hostage in Gaza.” Musk wrote:"
     quote: “I will wear it every day until your loved ones are released.”
-    doubt: "Then explain the salute."
+    doubt: "That’s just politics."
     sources: [jpost]
-  - title: "“An awkward gesture in a moment of enthusiasm, not a Nazi salute.”"
-    text: "That’s the Anti-Defamation League, a Jewish group whose job is calling out antisemitism. It was talking about the moment in January 2025 when Musk threw his arm out toward a rally crowd."
-    doubt: "So what was he doing?"
-    sources: [wikipedia]
-  - title: "He told the crowd, “My heart goes out to you.”"
-    text: "He had put his hand on his chest and thrown it out toward them. He says it was “meant in the most positive spirit possible.” Israel’s prime minister said he was being “falsely smeared” and called him “a great friend of Israel.”"
-    doubt: "What does he think of actual Nazis?"
-    sources: [wikipedia, huffpost]
   - title: "“It was incredibly moving, and deeply sad and tragic that humans could do this to humans.”"
-    text: "That’s what he said after walking through Auschwitz with a Holocaust survivor. He laid a wreath at its Wall of Death. It was January 2024, a year before the salute story."
+    text: "That’s what he said after walking through Auschwitz with a Holocaust survivor in January 2024. He laid a wreath at its Wall of Death."
+    doubt: "Nice words. Still, that gesture."
     sources: [fortune, nbc]
+  - title: "“An awkward gesture in a moment of enthusiasm, not a Nazi salute.”"
+    text: "That’s the Anti-Defamation League, a Jewish group whose job is calling out antisemitism. It had been clashing with Musk for over a year when it said this."
+    sources: [wikipedia, axios]
 sources:
   jpost:
     name: "The Jerusalem Post: the hostage tag"
@@ -34,3 +34,6 @@ sources:
   huffpost:
     name: "HuffPost: Musk on Joe Rogan"
     url: https://www.yahoo.com/news/elon-musk-defends-nazi-gesture-190319078.html
+  axios:
+    name: "Axios: the clash, September 2023"
+    url: https://www.axios.com/2023/09/04/elon-musk-anti-defamation-league-x-ad-sales-slump

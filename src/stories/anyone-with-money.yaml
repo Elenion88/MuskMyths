@@ -1,0 +1,62 @@
+order: 16.5
+claim: “Anyone with Elon’s money could have built SpaceX”
+checked: 2026-12-15
+steps:
+  - title: He tried to just buy a rocket. Moscow laughed at him.
+    text: "Before he started SpaceX, he went to Moscow to buy a used rocket. As one account has it, they told him, “Oh, little boy, you don’t have the money?” On the flight home he said, “I think we can build a rocket ourselves.”"
+    doubt: Fine. So he paid people to build one.
+    sources:
+      - inverse
+  - title: He put in $100 million. The first three rockets failed.
+    text: He expected SpaceX to fail and put the money in anyway. Three launches between 2006 and 2008. None reached orbit.
+    rockets: 3
+    doubt: Money buys another rocket.
+    sources:
+      - cbs-news
+      - nbc-news
+  - title: Not many. They had money for one more try.
+    text: Eight weeks after the third failure, rocket number four reached orbit. It was the first privately developed liquid-fuel rocket ever to get there.
+    doubt: And then the money did the rest.
+    sources:
+      - cbs-news
+      - wikipedia
+  - title: Then why didn’t it work for another billionaire?
+    text: Texas banker Andy Beal started a rocket company in the late 1990s. He put in about $200 million of his own money, then shut it down in October 2000.
+    doubt: One guy quit. That proves nothing.
+    sources:
+      - spaceflight-now
+      - dallas-observer
+  - title: Jeff Bezos started two years before SpaceX, with far more money.
+    text: Blue Origin was founded in 2000, and Bezos has funded it by selling about $1 billion of Amazon stock a year. Its first rocket reached orbit in January 2025, seventeen years after SpaceX’s.
+    sources:
+      - blue-origin
+      - fortune
+      - new-glenn
+sources:
+  inverse:
+    name: "Inverse: the Moscow trip"
+    url: https://www.inverse.com/article/34976-spacex-ceo-elon-musk-tried-to-buy-icbm-rockets-from-russia
+  cbs-news:
+    name: "CBS News: Musk on 60 Minutes, 2012 (transcript)"
+    url: https://www.cbsnews.com/news/spacex-entrepreneurs-race-to-space
+  nbc-news:
+    name: "NBC News: the third failure"
+    url: https://www.nbcnews.com/id/wbna25990806
+  wikipedia:
+    name: "Wikipedia: the fourth launch"
+    url: https://en.wikipedia.org/wiki/RatSat
+  spaceflight-now:
+    name: "Spaceflight Now: Beal Aerospace closes, October 2000"
+    url: https://spaceflightnow.com/news/n0010/24beal
+  dallas-observer:
+    name: "Dallas Observer: Love & Rockets, 2001"
+    url: https://www.dallasobserver.com/news/love-and-rockets-6392592/
+  blue-origin:
+    name: "Wikipedia: Blue Origin"
+    url: https://en.wikipedia.org/wiki/Blue_Origin
+  fortune:
+    name: "Fortune: Bezos sells $1 billion a year for Blue Origin, 2017"
+    url: https://fortune.com/2017/04/05/jeff-bezos-amazon-stock-sale-blue-origin/
+  new-glenn:
+    name: "Blue Origin: New Glenn reaches orbit, January 2025"
+    url: https://www.blueorigin.com/news/new-glenn-ng-1-mission
