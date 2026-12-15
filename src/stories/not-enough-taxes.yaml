@@ -3,26 +3,9 @@ claim: “Billionaires like Elon don’t pay taxes”
 checked: 2026-12-14
 steps:
   - title: In 2021 he had a tax bill of about $11 billion.
-    text: CNN checked his number against his stock filings and said “he’s probably right.” CNBC said it could be the biggest tax bill in US history.
-    doubt: He’s the richest man alive. That’s nothing to him.
-    sources: [cnn, cnbc]
-  - title: That’s more than every taxpayer in Mississippi paid. Or Idaho. Or 12 other states.
-    text: One person, next to the federal tax bill of everyone in each state that year.
-    bars:
-      - { label: Musk, value: about $11 billion, width: 100 }
-      - { label: Everyone in Idaho, value: $10.6 billion, width: 96 }
-      - { label: Everyone in Mississippi, value: $9.1 billion, width: 83 }
-      - { label: Everyone in Hawaii, value: $7.9 billion, width: 72 }
-      - { label: Everyone in Vermont, value: $3.7 billion, width: 34 }
-    doubt: Regular people still pay a bigger share.
-    sources: [cnn, irs-states]
-  - title: His Tesla pay was taxed at 40.8%. The average American paid 14.9%.
-    text: Tesla paid him in stock options, the right to buy shares at an old price. Cashing those in is taxed like a paycheck, and he was in the top bracket. That’s where most of the bill came from.
-    bars:
-      - { label: Musk’s Tesla pay, value: 40.8%, width: 100 }
-      - { label: Average American, value: 14.9%, width: 36.5 }
-    doubt: Some years he’s paid nothing, though.
-    sources: [cnn, tax-foundation]
+    text: CNN checked his number against his stock filings and said “he’s probably right.”
+    doubt: "One big year. Some years he’s paid nothing."
+    sources: [cnn]
   - title: No paycheck, no tax. That’s the rule for everyone.
     text: He doesn’t take a salary or a bonus, so in a year like 2018 there was no paycheck to tax. What he has is shares, and nobody owes tax on shares until they sell. It’s the same with your house. If it doubles in value, you owe nothing until you sell it.
     doubt: So he just never sells.
@@ -30,11 +13,24 @@ steps:
   - title: He asked Twitter if he should. Over 3.5 million people voted.
     text: "It was November 2021. 57.9% said yes, and he sold billions of dollars’ worth. The poll:"
     quote: “Much is made lately of unrealized gains being a means of tax avoidance, so I propose selling 10% of my Tesla stock. Do you support this?”
-    doubt: A senator still called him a freeloader.
+    doubt: "Regular people still pay a bigger share."
     sources: [cbc, cnbc]
-  - title: “And if you opened your eyes for 2 seconds, you would realize I will pay more taxes than any American in history this year.”
-    text: That was his reply to Senator Elizabeth Warren, who’d said he should “stop freeloading off everyone else.”
-    sources: [reason]
+  - title: His Tesla pay was taxed at 40.8%. The average American paid 14.9%.
+    text: Tesla paid him in stock options, the right to buy shares at an old price. Cashing those in is taxed like a paycheck, and he was in the top bracket. That’s where most of the bill came from.
+    bars:
+      - { label: Musk’s Tesla pay, value: 40.8%, width: 100 }
+      - { label: Average American, value: 14.9%, width: 36.5 }
+    doubt: "He’s the richest man alive. That’s nothing to him."
+    sources: [cnn, tax-foundation]
+  - title: "His bill was more than every taxpayer in Mississippi paid. Or Idaho. Or 12 other states."
+    text: CNBC said it could be the biggest tax bill in US history. This is one person, next to the federal tax bill of everyone in each state that year.
+    bars:
+      - { label: Musk, value: about $11 billion, width: 100 }
+      - { label: Everyone in Idaho, value: $10.6 billion, width: 96 }
+      - { label: Everyone in Mississippi, value: $9.1 billion, width: 83 }
+      - { label: Everyone in Hawaii, value: $7.9 billion, width: 72 }
+      - { label: Everyone in Vermont, value: $3.7 billion, width: 34 }
+    sources: [cnn, irs-states, cnbc]
 sources:
   cnn:
     name: "CNN: why his bill was $11 billion"
@@ -54,6 +50,3 @@ sources:
   cbc:
     name: "CBC: the Twitter poll"
     url: https://www.cbc.ca/news/business/elon-musk-sell-tesla-stock-twitter-1.6240616
-  reason:
-    name: "Reason: the Twitter argument with Warren"
-    url: https://reason.com/2021/12/15/elizabeth-warren-told-elon-musk-to-actually-pay-taxes-and-stop-freeloading-off-everyone-else/

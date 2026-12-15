@@ -2,17 +2,16 @@ order: 26
 claim: “Starlink will never make money”
 checked: 2026-12-13
 steps:
-  - title: Musk was worried about that too. He said so on stage in 2020.
-    text: Starlink sends internet from space, to a small dish anywhere on Earth. “LEO constellations” are big networks of low-flying satellites like that.
+  - title: It made $4.4 billion in 2025.
+    text: Starlink sends internet from space, to a small dish anywhere on Earth. That’s profit before interest and taxes, on $11.4 billion in sales. It’s now SpaceX’s biggest business.
+    doubt: "Satellite internet always goes bankrupt."
+    sources:
+      - wikipedia-2
+  - title: "Every one before it did. Bill Gates backed one."
+    text: "It was called Teledesic. It planned to put hundreds of satellites in orbit and beam internet to the whole world. It stopped work in 2002. Musk knew the record. “LEO constellations” are big networks of low-flying satellites like these. He said this on stage in 2020:"
     quote: “Guess how many LEO constellations didn’t go bankrupt – zero … We are focusing on making it not go bankrupt.”
-    doubt: Maybe the others were run by amateurs.
-    sources:
-      - via-satellite
-  - title: Bill Gates backed one of them.
-    text: It was called Teledesic. It planned to put hundreds of satellites in orbit and beam internet to the whole world. It stopped work in 2002.
     doubt: So who’d pay for another one?
-    sources:
-      - wikipedia
+    sources: [wikipedia, via-satellite]
   - title: 13.6 million customers, so far.
     text: In early 2021 it had about 10,000.
     bars:
@@ -22,15 +21,10 @@ steps:
       - label: September 2026
         value: 13.6 million
         width: 100
-    doubt: Bet it loses money on every one.
+    doubt: "Someone will catch up."
     sources:
       - wikipedia-2
       - orbital-intel
-  - title: It made $4.4 billion in 2025.
-    text: That’s profit before interest and taxes, on $11.4 billion in sales. It’s now SpaceX’s biggest business.
-    doubt: Someone will catch up.
-    sources:
-      - wikipedia-2
   - title: It runs about three quarters of all working satellites that can steer.
     text: One company, against every other company and country on Earth.
     bars:
@@ -40,13 +34,8 @@ steps:
       - label: Everyone else
         value: about 25%
         width: 25
-    doubt: Great. Faster Netflix.
     sources:
       - wikipedia-2
-  - title: “Elon Musk probably didn’t know much about Tonga until January 15, but gave generously.”
-    text: In January 2022 a volcano and tsunami cut Tonga’s only undersea internet cable. Within weeks SpaceX had sent 50 terminals, free, for its worst-hit islands. That’s Tonga’s prime minister talking.
-    sources:
-      - claims-journal
 sources:
   via-satellite:
     name: "Via Satellite: Musk at the 2020 conference"
@@ -60,6 +49,3 @@ sources:
   orbital-intel:
     name: "Orbital Intel: customer growth"
     url: https://orbital-intel.com/starlink-subscriber-growth/
-  claims-journal:
-    name: "Claims Journal: Tonga"
-    url: https://www.claimsjournal.com/news/international/2022/02/23/308837.htm

@@ -3,13 +3,13 @@ claim: “Elon got rich off his dad’s emerald mine”
 checked: 2026-12-13
 steps:
   - title: His dad’s help with his first company came to about $28,000.
-    text: That’s one biographer’s figure. Musk says it was closer to $20,000. Snopes went looking for mine money behind his fortune and found no evidence of it.
+    text: That’s one biographer’s figure. Musk says it was closer to $20,000.
     doubt: Still a rich kid who never worked a day.
     sources:
       - snopes
       - wikipedia
   - title: At 17 he left home and worked on a farm in Saskatchewan.
-    text: His family in South Africa was well off. He went to Canada anyway, and shovelled out grain bins on his cousin’s farm.
+    text: He went to Canada and shovelled out grain bins on his cousin’s farm.
     doubt: A summer on a farm. Cute.
     sources:
       - daily-hive
@@ -43,19 +43,20 @@ steps:
       - cbs-news
       - business-insider
   - title: In 2018 he slept on Tesla’s factory floor.
-    text: Tesla was struggling to build enough Model 3s. He once wore the same clothes for five days. He could have used the hotel across the road.
+    text: "Tesla was struggling to build enough Model 3s. He once wore the same clothes for five days. He could have used the hotel across the road. His reason: “I wanted my circumstances to be worse than anyone else at the company.”"
+    quote: “Whenever they felt pain, I wanted mine to be worse.”
     doubt: OK, but surely not now.
     sources:
       - business-insider-2
   - title: He’s the richest person alive. He says he lives in a trailer.
     text: In September 2026 he said he’d moved into an Airstream to oversee a data center his AI company is building.
-    doubt: Why would anyone do that?
+    doubt: "Fine, he works hard. The money still came from the mine."
     sources:
       - fortune
-  - title: “Whenever they felt pain, I wanted mine to be worse.”
-    text: "That was his reason for the factory floor: “I wanted my circumstances to be worse than anyone else at the company.”"
+  - title: Snopes found no evidence of mine money behind his fortune.
+    text: It went looking for it.
     sources:
-      - business-insider-2
+      - snopes
 sources:
   daily-hive:
     name: "Daily Hive: the farm and the boiler room, from Ashlee Vance’s biography"

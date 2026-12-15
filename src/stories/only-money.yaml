@@ -3,9 +3,9 @@ claim: “Elon only cares about money”
 checked: 2026-12-13
 steps:
   - title: His first space plan was a greenhouse on Mars.
-    text: In 2001, before SpaceX existed, he wanted to land one there and grow plants in it. There was nothing to sell.
+    text: "In 2001, before SpaceX existed, he wanted to land one there and grow plants in it. There was nothing to sell. At 31 he said: “If we can go to Mars and beyond, that will be far more important in historical context than anything we do today.”"
     doubt: A rich guy’s hobby.
-    sources: [wikipedia-oasis]
+    sources: [wikipedia-oasis, wharton]
   - title: In 2008 he put the last of his money into Tesla.
     text: "He described that Christmas Eve years later:"
     quote: “I gave Tesla last of my remaining cash from PayPal. Didn’t even own a house or anything sellable.”
@@ -21,11 +21,7 @@ steps:
     sources: [edweek]
   - title: He put up $100 million to clean the air.
     text: It was a contest to pull carbon dioxide out of the sky. In 2025 the $50 million top prize went to Mati Carbon, which does it with crushed rock. He’d also pledged $50 million to a children’s cancer hospital.
-    doubt: So what is he actually after?
     sources: [xprize, fox-business]
-  - title: “If we can go to Mars and beyond, that will be far more important in historical context than anything we do today.”
-    text: He was 31, and SpaceX had never launched a thing. He’s been saying it ever since.
-    sources: [wharton]
 sources:
   wikipedia-oasis:
     name: "Wikipedia: the Mars greenhouse"

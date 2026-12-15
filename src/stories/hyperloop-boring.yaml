@@ -11,9 +11,9 @@ steps:
     doubt: The Boring Company is Musk’s, though.
     sources: [fortune-hyperloop]
   - title: That one digs tunnels for cars. It’s given over 4 million rides.
-    text: They’re all in Las Vegas, so far. Most take between two and eight minutes.
+    text: "They’re all in Las Vegas, so far. Most take between two and eight minutes. It began with a tweet from Musk in December 2016: “Traffic is driving me nuts. Am going to build a tunnel boring machine and just start digging…” The first Vegas tunnels opened in 2021."
     doubt: Teslas in a tunnel. Build something normal.
-    sources: [boring-company]
+    sources: [boring-company, fortune-tweet, wikipedia-loop]
   - title: Something normal would have cost $215 million. He bid $48.7 million.
     text: Las Vegas wanted a way to move people around its convention center. The runner-up offered a more traditional system, above ground.
     bars:
@@ -23,11 +23,7 @@ steps:
     sources: [construction-dive]
   - title: In February 2026, Dubai signed up.
     text: It starts with four stations and four miles. The full plan is 19 stations.
-    doubt: Who even starts a tunnel company?
     sources: [dubai]
-  - title: “Traffic is driving me nuts. Am going to build a tunnel boring machine and just start digging…”
-    text: "Musk tweeted that one Saturday in December 2016. Then he added: “I am actually going to do this.” The first Vegas tunnels opened in 2021."
-    sources: [fortune-tweet, wikipedia-loop]
 sources:
   nbc-news:
     name: "NBC News: Musk explains Hyperloop, 2013"

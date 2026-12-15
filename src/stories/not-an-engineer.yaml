@@ -19,12 +19,6 @@ steps:
     quote: “… he did not know anything about rockets. Nothing. That was in 2001. By 2007 he knew everything about rockets.”
     doubt: Knowing isn’t designing.
     sources: [evannex, mars-daily]
-  - title: A YouTuber asked one question. He changed the rocket.
-    text: "In 2021 Musk was explaining why Starship’s booster could do without its extra steering thrusters. Tim Dodd asked if that was only for the booster. Musk stopped and thought."
-    quote: “Although, arguably, now you mentioned it, it might be wise to do this for the ship too.”
-    note: Within a year, SpaceX had made the change.
-    doubt: One good catch.
-    sources: [ladbible]
   - title: “Elon’s more of a hands-on engineer.”
     text: That’s Bill Gates, in 2020. He’d been asked if Musk was the next Steve Jobs.
     sources: [cnbc]
@@ -50,9 +44,6 @@ sources:
   mars-daily:
     name: "Mars Daily: Zubrin’s criticism, 2025"
     url: https://marsdaily.com/renowned-mars-expert-says-trump-musk-axis-risks-dooming-mission-999/
-  ladbible:
-    name: "LADbible: the interview, with video"
-    url: https://www.ladbible.com/news/elon-musk-fixes-rocket-after-youtuber-asks-the-right-question-20220516
   cnbc:
     name: "CNBC: Gates on Musk and Jobs"
     url: https://www.cnbc.com/2020/09/18/bill-gates-difference-between-elon-musk-and-steve-jobs-as-leaders.html

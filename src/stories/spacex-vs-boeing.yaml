@@ -43,13 +43,8 @@ steps:
       - label: Actual trip
         value: 286 days
         width: 100
-    doubt: Nobody could have seen that coming.
     sources:
       - wikipedia-2
-  - title: “Every now and again, the little scrappy company wins.”
-    text: "Musk said that in 2012, two years before NASA picked. He had just compared SpaceX to “a little kid fighting a bunch of sumo wrestlers.” Then he added: “And I think this’ll be one of those times.”"
-    sources:
-      - cbs-news
 sources:
   ieee-spectrum:
     name: "IEEE Spectrum: the 2014 contracts"
@@ -63,6 +58,3 @@ sources:
   wikipedia-2:
     name: "Wikipedia: Boeing’s crew flight"
     url: https://en.wikipedia.org/wiki/Boeing_Crew_Flight_Test
-  cbs-news:
-    name: "CBS News: Musk on 60 Minutes, 2012 (transcript)"
-    url: https://www.cbsnews.com/news/spacex-entrepreneurs-race-to-space

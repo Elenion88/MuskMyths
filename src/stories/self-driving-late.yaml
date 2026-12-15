@@ -3,23 +3,20 @@ claim: “Full self-driving is a scam”
 checked: 2026-12-13
 steps:
   - title: In January 2026, a Tesla drove from Los Angeles to New York by itself.
-    text: It went 3,081 miles, and the person in the driver’s seat never had to take over. It was a 2024 Model S, a car anyone can buy. Tesla didn’t run the drive. An independent team did.
+    text: It went 3,081 miles, and the person in the driver’s seat never had to take over. It was a 2024 Model S, a car anyone can buy. Tesla didn’t run the drive. An independent team did. In 2016 Musk said a Tesla would cross the country “without the need for a single touch.”
     doubt: Call me when the seat’s empty.
-    sources: [the-drive]
+    sources: [the-drive, business-insider]
   - title: In eight cities, you can now ride in one with no driver.
-    text: They’re all in Texas and Florida. Some of the cars don’t have a steering wheel at all.
-    doubt: He promised all this years ago.
+    text: They’re all in Texas and Florida.
+    doubt: "I bet there’s still a steering wheel, just in case."
     sources: [wikipedia-2]
-  - title: He did. He calls himself “the boy who cried FSD.”
-    text: FSD is Full Self-Driving, Tesla’s name for it. In 2016 he said a Tesla would cross the country “without the need for a single touch.” Nine years later, one did.
-    sources: [business-insider, business-insider-2, the-drive]
+  - title: Some of the cars don’t have a steering wheel at all.
+    text: No driver, and no wheel for one to hold.
+    sources: [wikipedia-2]
 sources:
   business-insider:
     name: "Business Insider: the 2016 promise"
     url: https://businessinsider.in/elon-musk-fully-autonomous-tesla-will-drive-across-the-country-by-the-end-of-2017/amp_articleshow/54952124.cms
-  business-insider-2:
-    name: "Business Insider: “the boy who cried FSD”"
-    url: https://www.aol.com/toddlers-trains-fairy-tales-mdash-145621361.html
   the-drive:
     name: "The Drive: Los Angeles to New York"
     url: https://www.thedrive.com/news/a-tesla-actually-drove-itself-from-los-angeles-to-new-york-exclusive

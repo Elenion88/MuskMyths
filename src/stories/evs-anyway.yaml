@@ -10,16 +10,9 @@ steps:
   - title: That’s what GM’s experts said too.
     text: "Bob Lutz, then GM’s vice chairman, in 2009:"
     quote: “All the geniuses here at General Motors kept saying lithium-ion technology is 10 years away, and Toyota agreed with us—and boom, along comes Tesla.”
-    doubt: GM would have worked it out.
+    doubt: "One startup. The big carmakers ignored it."
     sources:
       - bob-lutz-s
-  - title: Lutz says Tesla is why GM tried again.
-    text: "He asked his staff one question:"
-    quote: “How come some tiny little California startup, run by guys who know nothing about the car business, can do this, and we can’t?”
-    doubt: One embarrassed executive isn’t a whole industry.
-    sources:
-      - bob-lutz-s
-      - goauto
   - title: Its rivals switched to its plug.
     text: Ford went first, in 2023. GM, Toyota, Volkswagen, Honda, BMW and nearly every other carmaker selling in North America followed.
     doubt: Teslas are still a tiny share of all cars.
@@ -37,8 +30,15 @@ steps:
   - title: He never thought Tesla could win it alone. So in 2014 he opened its patents.
     text: "Anyone could use them “in good faith.” Here’s why, in his words:"
     quote: “Our true competition is not the small trickle of non-Tesla electric cars being produced, but rather the enormous flood of gasoline cars pouring out of the world’s factories every day.”
+    doubt: "GM would have worked it out anyway."
     sources:
       - musk-s-2014
+  - title: Lutz says Tesla is why GM tried again.
+    text: "He asked his staff one question:"
+    quote: “How come some tiny little California startup, run by guys who know nothing about the car business, can do this, and we can’t?”
+    sources:
+      - bob-lutz-s
+      - goauto
 sources:
   wikipedia:
     name: "Wikipedia: GM’s EV1"

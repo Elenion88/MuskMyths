@@ -3,7 +3,7 @@ claim: “Elon just takes credit for other people’s work”
 checked: 2026-12-13
 steps:
   - title: Catching a rocket out of the air was his idea.
-    text: "In late 2020, SpaceX was planning landing legs for its giant Starship booster. Walter Isaacson’s biography quotes Musk asking:"
+    text: "In late 2020, SpaceX was planning landing legs for its giant Starship booster. Musk’s view of legs: “Legs would certainly work, but the best part is no part.” Walter Isaacson’s biography quotes him asking:"
     quote: “Why don’t we try to use the tower to catch it?”
     doubt: Anyone can blurt out a crazy idea.
     sources:
@@ -21,20 +21,15 @@ steps:
     sources:
       - space-com
   - title: It worked on the first try.
-    text: On October 13, 2024, two arms on the launch tower caught a 232-foot booster out of the air. It took a large team to pull that off.
+    text: On October 13, 2024, two arms on the launch tower caught a 232-foot booster out of the air.
     picture: tower-catch
     doubt: OK. That’s half the rocket.
     sources:
       - nbc-news
   - title: Then they caught the other half.
     text: On November 14, 2026, the tower caught the Starship itself, back from almost a day in orbit.
-    doubt: Why not just use landing legs?
     sources:
       - the-space-road
-  - title: “Legs would certainly work, but the best part is no part.”
-    text: Someone asked Musk exactly that, years before the first catch. That was his answer.
-    sources:
-      - space-com
 sources:
   space-com:
     name: "Space.com: excerpt from Isaacson’s biography"

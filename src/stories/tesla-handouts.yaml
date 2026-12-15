@@ -26,7 +26,7 @@ steps:
       - center-for-public
       - cars-com
   - title: That money came from other carmakers, not taxpayers.
-    text: In 2020 Tesla made $1.58 billion selling credits, more than its whole profit that year. The rules made carmakers who sold too few clean cars buy them from someone who sold plenty.
+    text: In 2020 Tesla made $1.58 billion selling credits. The rules made carmakers who sold too few clean cars buy them from someone who sold plenty.
     doubt: And the tax credits for buyers?
     sources:
       - fortune

@@ -15,20 +15,20 @@ steps:
   - title: The expert says Musk was right.
     text: "Mueller, in 2017:"
     quote: “It was the right thing to do. And now we have the lowest-cost, most reliable engines in the world. And it was basically because of that decision.”
-    doubt: Of course he did. He worked for Musk.
+    doubt: "He just works those people to death."
     sources:
       - transcript-of-mueller
-  - title: He quit, and he still defends Musk.
-    text: "Mueller left in 2020 to run his own space company. In 2022 he saw someone online running down Musk’s role:"
-    quote: “I worked for Elon directly for 18½ years, and I can assure you, you are wrong.”
-    doubt: Musk just works people to death.
-    sources:
-      - mueller-s-2022
   - title: “No, we owned it. We loved it.”
     text: That’s Mueller, in 2026, answering people who call SpaceX’s staff suckers. He’d never met anyone, he said, who “energizes the people to want to do it” like that.
+    doubt: "Of course he says that. He’s a Musk guy."
     sources:
       - transcript-of-mueller-2
       - business-insider
+  - title: He quit, and he still defends Musk.
+    text: "Mueller left in 2020 to run his own space company. In 2022 he saw someone online running down Musk’s role:"
+    quote: “I worked for Elon directly for 18½ years, and I can assure you, you are wrong.”
+    sources:
+      - mueller-s-2022
 sources:
   transcript-of-mueller:
     name: Transcript of Mueller’s 2017 call (made by fans from a recording)
