@@ -1,0 +1,51 @@
+order: 37
+claim: “Elon’s cars aren’t American”
+checked: 2026-12-17
+steps:
+  - title: Cars.com ranks the most American-made cars every year. In 2026, number one is the Tesla Model 3.
+    text: Number two is the Tesla Model Y. It is the 21st year Cars.com has published the list.
+    doubt: They’re made in China.
+    sources:
+      - release
+  - title: The Model 3 is built in Fremont, California. The Model Y is built there or in Austin, Texas.
+    text: Those are the assembly plants the list gives for each car. Ford and GM, meanwhile, each import a model from China. Ford’s is the Lincoln Nautilus and GM’s is the Buick Envision.
+    doubt: Who decides that?
+    sources:
+      - carscoops
+      - kogod
+  - title: Cars.com checked 379 vehicles on five things.
+    text: "It looks at where the car is assembled, how much of it is American and Canadian parts, where the engine comes from, where the transmission comes from, and how many American factory workers the carmaker has. 86 vehicles made the list. American University keeps a separate index of its own. Its number one for 2026 is also the Model 3."
+    doubt: Buy American. Buy Ford.
+    sources:
+      - cars-index
+      - kogod
+  - title: Ford’s best on the Cars.com list is twelfth. GM’s best is twenty-fifth.
+    text: Ford’s highest entry is the Lincoln Navigator. The F-150 is 28th. GM’s highest is the GMC Canyon. The Chevy Silverado is 82nd out of 86.
+    bars:
+      - { label: Tesla Model 3, value: "#1", width: 100 }
+      - { label: Ford’s best (Lincoln Navigator), value: "#12", width: 87 }
+      - { label: GM’s best (GMC Canyon), value: "#25", width: 72 }
+      - { label: Ford F-150, value: "#28", width: 68 }
+      - { label: Chevy Silverado, value: "#82 of 86", width: 6 }
+    doubt: One good year.
+    sources:
+      - cars-index
+      - carscoops
+  - title: Number one has been a Tesla six years in a row.
+    text: "Cars.com said so when it published the 2026 list:"
+    quote: “For the sixth year in a row, Tesla claims the most American-made vehicle, with the Model 3 followed by the Model Y for a second consecutive year.”
+    sources:
+      - release
+sources:
+  release:
+    name: "Cars.com: announcement of the 2026 American-Made Index"
+    url: https://businessjournaldaily.com/cars-com-announces-its-2026-most-american-made-vehicles-ahead-of-countrys-250th/
+  cars-index:
+    name: "Cars.com: the 2026 American-Made Index, full list and method"
+    url: https://www.cars.com/american-made-index/
+  carscoops:
+    name: "Carscoops: the full 2026 list with assembly plants"
+    url: https://www.carscoops.com/2026/06/most-american-cars-2026/
+  kogod:
+    name: "American University: 2026 Made in America Auto Index"
+    url: https://kogod.american.edu/autoindex/2026

@@ -1,0 +1,46 @@
+order: 35
+claim: “Elon knows nothing about rockets”
+checked: 2026-12-17
+steps:
+  - title: A supplier wanted $120,000 for one rocket part. Elon set the budget at $5,000.
+    text: "SpaceX needed an actuator to steer the upper stage of its first rocket, Falcon 1. Engineer Steve Davis got a quote back for $120,000. Davis recalled that Elon laughed and told him:"
+    quote: “That part is no more complicated than a garage door opener. Your budget is five thousand dollars. Go make it work.”
+    note: Davis spent nine months building it himself. It ended up costing $3,900 and flew with Falcon 1 into space.
+    bars:
+      - { label: Supplier’s quote, value: "$120,000", width: 100 }
+      - { label: Elon’s budget, value: "$5,000", width: 4 }
+      - { label: What it cost, value: "$3,900", width: 3 }
+    doubt: Cheap parts blow up.
+    sources:
+      - vance
+      - vice
+  - title: “Believe me, I was skeptical at first.”
+    text: "That’s Alan Lindenmoyer of NASA’s Johnson Space Center, who had worked with SpaceX since 2005 as manager of the agency’s Commercial Crew and Cargo program. He went on:"
+    quote: “Do they follow all those standards for quality and safety? Yes, they do. They absolutely do.”
+    doubt: He just signs the checks.
+    sources:
+      - smithsonian
+  - title: In 2010, on the eve of a launch, an inspection found a crack in the engine nozzle.
+    text: "It was the Falcon 9’s second launch and the first test flight of the Dragon spacecraft. The normal thing would be to take the rocket apart and replace the nozzle, which meant launching in a month. The Washington Post reported Elon’s idea:"
+    quote: “What if we just cut the skirt? Like, literally cut around it?”
+    doubt: That’s reckless.
+    sources:
+      - wapo
+  - title: NASA approved the launch. It flew the next day.
+    text: Davis recalled that Elon went person by person and asked, “Would this have any adverse effect on you?” Everyone concurred, and “literally within 30 minutes, the decision was made.” A technician cut around the crack with a pair of shears. NASA’s officials agreed there wasn’t any reason it wouldn’t work and approved the launch. “And we flew the next day successfully,” Davis said. The Dragon capsule on that flight became the first commercial spacecraft to be launched into orbit and recovered.
+    sources:
+      - wapo
+      - smithsonian
+sources:
+  vance:
+    name: "Ashlee Vance, “Elon Musk” (2015), as quoted on the Tesla Motors Club forum"
+    url: https://teslamotorsclub.com/tmc/threads/commercial-crew-transportation-capability-cctcap-spacex-and-boeing-developments.70070/page-60
+  vice:
+    name: "Vice: the $120,000 quote and the $3,900 part"
+    url: https://www.vice.com/en/article/how-elon-musk-willed-spacex-into-making-the-cheapest-rockets-ever-created
+  smithsonian:
+    name: "Smithsonian Air & Space: Is SpaceX Changing the Rocket Equation? (2012)"
+    url: https://www.smithsonianmag.com/air-space-magazine/is-spacex-changing-the-rocket-equation-132285884/
+  wapo:
+    name: "The Washington Post: With a spacecraft in trouble and the White House watching, SpaceX had to deliver (2018)"
+    url: https://www.washingtonpost.com/business/economy/with-a-spacecraft-in-trouble-and-the-white-house-watching-spacex-had-to-deliver/2018/03/15/553d89cc-2701-11e8-874b-d517e912f125_story.html

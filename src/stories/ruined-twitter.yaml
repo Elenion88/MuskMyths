@@ -1,0 +1,78 @@
+order: 30
+claim: “Elon ruined Twitter”
+checked: 2026-12-17
+steps:
+  - title: On X, when a post is misleading, users can attach a correction right under it.
+    text: They’re called Community Notes. A user proposes a note, usually to add context or correct an inaccurate fact. It is only attached to the post if other users with diverse views vote that it is useful.
+    doubt: Notes started before Elon.
+    sources:
+      - uw
+  - title: It was a pilot with ten thousand writers, seen only in the U.S.
+    text: Twitter launched it in January 2021 as a pilot in the US called Birdwatch. At first the notes were only visible on a separate site. In March 2022 Twitter thanked “all 10,000 pilot contributors”. Until December 2022, notes were only visible to users in the U.S.
+    doubt: So what changed?
+    sources:
+      - birdwatch-2021
+      - birdwatch-2022
+      - techcrunch
+  - title: After Elon bought Twitter in 2022, the notes went worldwide. By 2025, a million people were writing them.
+    text: Birdwatch was renamed Community Notes shortly after he took ownership. On December 11, 2022, the notes became visible around the world. The company made Community Notes its main form of fact-checking. In May 2025, X said it had one million contributors worldwide.
+    bars:
+      - { label: Pilot writers in 2022, value: "10,000", width: 1 }
+      - { label: Writers in May 2025, value: "1,000,000", width: 100 }
+    doubt: So random people are the fact-checkers.
+    sources:
+      - techcrunch
+      - uw
+      - million
+  - title: A UC San Diego study in JAMA checked notes on vaccine posts. 97.5% were entirely accurate.
+    text: "The study looked at notes on posts about COVID-19 vaccines from the first year of Community Notes. A team of evaluators working with an infectious disease physician and virologist checked a random sample. The university’s summary:"
+    quote: “In terms of accuracy, 97.5% of notes were entirely accurate; 2%, partially accurate, meaning they addressed scientifically debated conclusions; and 0.5%, inaccurate.”
+    doubt: Nobody reads them.
+    sources:
+      - ucsd
+  - title: The University of Washington tracked posts that got a note. Reposts dropped 46%.
+    text: "The study was published in Proceedings of the National Academy of Sciences in September 2025. Researchers tracked 40,000 posts for which a note was suggested. The university’s summary:"
+    quote: “After getting a Community Note, on average, reposts dropped 46% and likes dropped 44%.”
+    doubt: That’s still just X.
+    sources:
+      - uw
+  - title: Meta owns Facebook and Instagram. In 2025 it ended its own fact-checking program in the U.S. and switched to notes.
+    text: "Meta’s family of apps had 3.35 billion daily active people on average in December 2024. On January 7, 2025, Meta announced the change and gave its reason. On April 7, 2025, it ended the program and notes started to appear on Facebook, Instagram and Threads."
+    quote: “We will end the current third party fact checking program in the United States and instead begin moving to a Community Notes program. We’ve seen this approach work on X”
+    doubt: Meta built its own, though.
+    sources:
+      - meta-results
+      - meta-january
+      - meta-march
+  - title: “We won’t be reinventing the wheel. Initially we will use X’s open source algorithm as the basis of our rating system.”
+    text: That’s Meta, on March 13, 2025, explaining how it was building Community Notes for Facebook, Instagram and Threads. It said this would let it “build on what X has created”.
+    sources:
+      - meta-march
+sources:
+  uw:
+    name: "University of Washington News: Community Notes help reduce the virality of false information on X"
+    url: https://www.washington.edu/news/2025/09/18/community-notes-x-false-information-viral
+  birdwatch-2021:
+    name: "Twitter’s blog, January 2021: Introducing Birdwatch (archived)"
+    url: https://web.archive.org/web/2021/https://blog.twitter.com/en_us/topics/product/2021/introducing-birdwatch-a-community-based-approach-to-misinformation
+  birdwatch-2022:
+    name: "Twitter’s blog, March 2022: Building a better Birdwatch (archived)"
+    url: https://web.archive.org/web/2022/https://blog.twitter.com/en_us/topics/company/2022/building-a-better-birdwatch
+  techcrunch:
+    name: "TechCrunch: Twitter begins rolling out its Community Notes feature globally"
+    url: https://techcrunch.com/2022/12/12/twitter-begins-rolling-out-its-community-notes-feature-globally/
+  million:
+    name: "Social Media Today: X reaches one million Community Notes contributors"
+    url: https://www.socialmediatoday.com/news/x-formerly-twitter-one-million-community-notes-contributors/747863/
+  ucsd:
+    name: "UC San Diego Today: the JAMA study of Community Notes"
+    url: https://today.ucsd.edu/story/study-finds-xs-formerly-twitters-community-notes-provide-accurate-credible-answers-to-vaccine-misinformation
+  meta-results:
+    name: "Meta: results for the fourth quarter of 2024"
+    url: https://investor.atmeta.com/investor-news/press-release-details/2025/Meta-Reports-Fourth-Quarter-and-Full-Year-2024-Results/default.aspx
+  meta-january:
+    name: "Meta, January 7, 2025: More Speech and Fewer Mistakes"
+    url: https://about.fb.com/news/2025/01/meta-more-speech-fewer-mistakes/
+  meta-march:
+    name: "Meta, March 13, 2025: Testing Begins for Community Notes on Facebook, Instagram and Threads"
+    url: https://about.fb.com/news/2025/03/testing-begins-community-notes-facebook-instagram-threads/

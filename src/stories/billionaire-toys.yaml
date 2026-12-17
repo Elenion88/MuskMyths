@@ -1,0 +1,44 @@
+order: 36
+claim: “Elon’s rockets are billionaire toys”
+checked: 2026-12-17
+steps:
+  - title: In 2024, NASA put the largest spacecraft it ever built for another planet on a SpaceX rocket.
+    text: Europa Clipper launched on October 14, 2024, aboard a SpaceX Falcon Heavy. It will travel 1.8 billion miles to Jupiter, to study Europa, a moon with an enormous ocean under its surface.
+    doubt: NASA could do it itself.
+    sources:
+      - europa-clipper
+  - title: A NASA paper found that the cost of reaching orbit fell by a factor of twenty.
+    text: "The 2018 paper is by Harry W. Jones of NASA’s Ames Research Center. It puts the Space Shuttle at about $1.5 billion to launch 27,500 kilograms, or $54,500 a kilogram, and SpaceX’s Falcon 9 at an advertised $62 million for 22,800 kilograms, or $2,720 a kilogram. In its words:"
+    quote: “Commercial launch has reduced the cost to LEO by a factor of 20.”
+    bars:
+      - { label: Space Shuttle, value: "$54,500 a kilogram", width: 100 }
+      - { label: Falcon 9, value: "$2,720 a kilogram", width: 5 }
+    doubt: Rich guys’ joyrides.
+    sources:
+      - nasa-paper
+  - title: In 2021, one private flight raised more than $250 million for the kids of St. Jude.
+    text: The flight was Inspiration4, operated by SpaceX. It launched on September 15, 2021, with four civilian crew members on a three-day trip around the Earth. One of them was Hayley Arceneaux. As a kid, she was treated at St. Jude for osteosarcoma, a type of bone cancer. She grew up to be a St. Jude physician assistant.
+    doubt: It’s space tourism.
+    sources:
+      - st-jude
+      - inspiration4
+  - title: In January 2026, a SpaceX capsule carried out the first medical evacuation in the space station’s history.
+    text: "NASA said one of the astronauts had a serious but stable condition, and decided to bring the crew home about a month early. All four splashed down off San Diego in their SpaceX Dragon capsule on January 15. NPR called it “the first medical evacuation in over a quarter-century of continuous human presence on the space station.” All four had to return, NPR reported, because the capsule was their only ride to and from the station."
+    sources:
+      - npr
+sources:
+  europa-clipper:
+    name: "NASA: Europa Clipper lifts off, October 2024"
+    url: https://www.nasa.gov/news-release/liftoff-nasas-europa-clipper-sails-toward-ocean-moon-of-jupiter/
+  nasa-paper:
+    name: "NASA Ames: “The Recent Large Reduction in Space Launch Cost”, 2018"
+    url: https://ntrs.nasa.gov/citations/20200001093
+  st-jude:
+    name: "St. Jude Children’s Research Hospital: Inspiration4"
+    url: https://www.stjude.org/get-involved/other-ways/inspiration4.html
+  inspiration4:
+    name: "Wikipedia: Inspiration4"
+    url: https://en.wikipedia.org/wiki/Inspiration4
+  npr:
+    name: "NPR: Crew-11 returns after a medical evacuation, January 2026"
+    url: https://www.npr.org/2026/01/15/nx-s1-5677647/nasa-spacex-crew-11-splashdown-return

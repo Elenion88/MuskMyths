@@ -1,0 +1,44 @@
+order: 34
+claim: “Elon never helps anyone”
+checked: 2026-12-17
+steps:
+  - title: In June 2025, a Girl Scout fell into a California canyon with no cell signal. A text to 911 went out by satellite.
+    text: "It happened on June 22 near Big Sur. She lost consciousness. Her troop leaders texted 911 through T-Mobile’s satellite service, which runs on SpaceX’s Starlink satellites. Space.com reports:"
+    quote: “The first helicopter was dispatched in minutes to retrieve the injured girl.”
+    note: The manager of the 911 relay centre said that without the satellite link, “this rescue could have stretched from hours into days.”
+    doubt: Okay. One kid.
+    sources:
+      - space
+      - t-mobile
+  - title: In the Los Angeles fires, over 410,000 people reached loved ones the same way.
+    text: T-Mobile counted more than 250,000 messages and 157 emergency alerts delivered through its Starlink-based satellite service during the fires.
+    doubt: That’s a phone plan. He gets paid.
+    sources:
+      - t-mobile
+  - title: After Hurricane Melissa, Jamaica’s minister announced that 700 Starlink units had been donated.
+    text: "Daryl Vaz, the telecommunications minister, said so on November 11, 2025. The units went to the army, the police, the fire brigade, the disaster office and the health ministry. He said 400 of them “came directly from Starlink’s head office” and its team on the ground. A charity gave 200 more, and other donors gave 100."
+    doubt: It’s PR.
+    sources:
+      - jamaica
+  - title: In 2022, a volcano cut Tonga’s only undersea cable. Tonga’s prime minister said 50 Starlink terminals were “provided free of charge.”
+    text: "Six days after the eruption, Elon asked on Twitter: “Could people from Tonga let us know if it is important for SpaceX to send over Starlink terminals?” Tongans abroad, unable to reach their families, replied that it was. The terminals went to the outlying islands worst hit by the tsunami. Reuters reported that the service would stay free until the islands’ cable was repaired."
+    doubt: That’s SpaceX. Not Elon.
+    sources:
+      - reuters
+  - title: “Elon Musk probably didn’t know much about Tonga until January 15, but gave generously.”
+    text: That’s Siaosi Sovaleni, the prime minister of Tonga, in a speech in the capital on February 23, 2022. January 15 was the day of the eruption.
+    sources:
+      - reuters
+sources:
+  space:
+    name: "Space.com: how satellites got help to an injured Girl Scout in minutes"
+    url: https://www.space.com/space-exploration/satellites/a-girl-scout-was-injured-in-a-remote-california-canyon-heres-how-satellites-got-help-to-her-in-minutes
+  t-mobile:
+    name: "T-Mobile: its Starlink-based satellite service in fires, floods and one rescue"
+    url: https://www.t-mobile.com/news/un-carrier/reaching-for-the-stars-with-t-satellite
+  jamaica:
+    name: "Jamaica Observer: Jamaica receives 700 Starlink units after Melissa"
+    url: https://www.jamaicaobserver.com/2025/11/11/telecoms-network-rebounding-jamaica-receives-700-starlink-units-melissa/
+  reuters:
+    name: "Reuters, via Claims Journal: Starlink connects Tonga villages cut off after the tsunami"
+    url: https://www.claimsjournal.com/news/international/2022/02/23/308837.htm

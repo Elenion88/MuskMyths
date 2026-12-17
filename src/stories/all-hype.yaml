@@ -1,0 +1,61 @@
+order: 32
+claim: “Elon’s all hype”
+checked: 2026-12-17
+steps:
+  - title: In 2017, Elon promised South Australia a giant battery in 100 days, or it would be free.
+    text: "The state had been hit by a string of power outages. In 2016 the entire state lost power. Tesla said batteries could prevent the blackouts, and Australian software billionaire Mike Cannon-Brookes asked on Twitter, “How serious are you about this bet?” Elon replied on March 10, 2017:"
+    quote: “Tesla will get the system installed and working 100 days from contract signature or it is free. That serious enough for you?”
+    doubt: He always overpromises.
+    sources:
+      - scmp
+      - fortune-offer
+      - bbc
+  - title: The deadline was 100 days. Tesla finished in about 60.
+    text: It was the world’s largest lithium-ion battery. Elon said missing the deadline would have cost him “$50 million or more.” The countdown began on 30 September 2017, and the battery was officially switched on on 1 December.
+    bars:
+      - { label: Days allowed, value: "100", width: 100 }
+      - { label: Days used, value: "about 60", width: 60 }
+    doubt: A battery can’t replace a power plant.
+    sources:
+      - bbc
+      - fortune-bet
+  - title: In 2022, Hawaii shut down its last coal plant. Now 158 Tesla batteries match the power it could put on the grid.
+    text: The battery plant at Kapolei, on Oahu, can discharge 185 megawatts, which matches what the old coal plant could inject into the grid, and it reacts far more quickly. It does not generate power. It absorbs power from the grid and delivers it back in the evening.
+    doubt: It’s a PR stunt.
+    sources:
+      - canary
+  - title: Australia’s grid operator compared the Australian battery with a conventional power plant.
+    text: "In April 2018 the Australian Energy Market Operator reported on the battery’s first months. It compared the battery’s frequency control with that of a large conventional steam turbine and wrote that the service:"
+    quote: “is both rapid and precise, compared to the service typically provided by a conventional synchronous generation unit.”
+    doubt: Still a waste of money.
+    sources:
+      - aemo
+  - title: The battery cost 96 million Australian dollars. In 2019 alone, it saved consumers 116 million.
+    text: The figures come from a report by the energy consultancy Aurecon, released in 2020 by Neoen, the battery’s owner. The year before, the saving was 40 million Australian dollars.
+    bars:
+      - { label: Total cost, value: A$96 million, width: 83 }
+      - { label: Saved in 2019, value: A$116 million, width: 100 }
+    sources:
+      - reneweconomy
+sources:
+  scmp:
+    name: "South China Morning Post: the Twitter exchange, March 2017"
+    url: https://www.scmp.com/news/asia/australasia/article/2078067/elon-musk-says-tesla-can-fix-south-australias-blackouts-100
+  fortune-offer:
+    name: "Fortune: Musk’s offer after South Australia’s outages"
+    url: https://fortune.com/2017/03/10/elon-musk-tesla-australia-battery
+  bbc:
+    name: "BBC News: Tesla mega-battery in Australia activated"
+    url: https://www.bbc.com/news/world-australia-42190358
+  fortune-bet:
+    name: "Fortune: what missing the deadline would have cost"
+    url: https://fortune.com/2017/11/23/elon-musk-australia-battery-50-million-bet/
+  canary:
+    name: "Canary Media: the battery at the site of Hawaii’s last coal plant"
+    url: https://www.canarymedia.com/articles/energy-storage/a-huge-battery-has-replaced-hawaiis-last-coal-plant
+  aemo:
+    name: "Australian Energy Market Operator: Initial operation of the Hornsdale Power Reserve, April 2018"
+    url: https://www.aemo.com.au/-/media/Files/Media_Centre/2018/Initial-operation-of-the-Hornsdale-Power-Reserve.pdf
+  reneweconomy:
+    name: "RenewEconomy: the Aurecon report on the battery’s savings, 2020"
+    url: https://reneweconomy.com.au/hornsdale-big-battery-doubles-savings-to-consumers-and-keeps-lights-on-85139/

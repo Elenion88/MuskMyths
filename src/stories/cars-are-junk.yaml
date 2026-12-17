@@ -1,0 +1,52 @@
+order: 31
+claim: “Elon’s cars are junk”
+checked: 2026-12-17
+steps:
+  - title: In 2018, Tesla was building Model 3s in a tent. One expert pitied the customers.
+    text: "The tent stood outside the factory in Fremont, California, and was the size of two football fields. Max Warburton of Bernstein had benchmarked auto-assembly plants around the world before becoming a financial analyst. He said:"
+    quote: “I pity any customer taking delivery of one of these cars. The quality will be shocking.”
+    doubt: So they are junk.
+    sources:
+      - fortune-tent
+  - title: Then Toyota took a Model Y apart. One of its executives called it “a work of art.”
+    text: "Some Toyota executives who took part in the teardown talked to Automotive News. One of them said:"
+    quote: “Taking the skin off the Model Y, it was truly a work of art. It’s unbelievable.”
+    doubt: They fall apart.
+    sources:
+      - electrek-toyota
+  - title: Consumer Reports asked owners what they pay for repairs and upkeep. Tesla cost the least of any brand.
+    text: Its 2026 surveys asked members what they paid out of pocket for maintenance and repairs, and it ranked 29 brands by the ten-year total. Tesla was the lowest. Toyota was fifth, and BMW cost about twice as much as Tesla.
+    bars:
+      - { label: Tesla, value: "$5,655", width: 49 }
+      - { label: Toyota, value: "$6,225", width: 54 }
+      - { label: Ford, value: "$6,575", width: 57 }
+      - { label: BMW, value: "$11,465", width: 100 }
+    doubt: Fanboys.
+    sources:
+      - consumer-reports
+  - title: Nikkei, in Japan, took a Model 3 apart. It found the electronics six years ahead of Toyota and Volkswagen.
+    text: "The teardown was ordered by Nikkei Business Publications in 2020. What stood out most was the car’s central computer. One engineer from a major Japanese automaker examined it and declared:"
+    quote: “We cannot do it.”
+    doubt: Wait till the real carmakers catch up.
+    sources:
+      - electrek-nikkei
+  - title: “I was very humbled when we took apart the first Model 3 Tesla.”
+    text: That’s Jim Farley, the CEO of Ford, in 2025. He said Ford found that its own electric Mustang Mach-E had about 1.6 km, or nearly a mile, more wiring than a Tesla Model 3.
+    sources:
+      - fortune-farley
+sources:
+  fortune-tent:
+    name: "Fortune: Tesla’s tent factory, 2018"
+    url: https://fortune.com/2018/06/25/elon-musk-tesla-tent-factory-model-3
+  electrek-toyota:
+    name: "Electrek: Toyota tears down a Model Y, 2023"
+    url: https://electrek.co/2023/02/28/tesla-model-y-work-of-art-toyota-tearing-down/
+  consumer-reports:
+    name: "Consumer Reports: car brands ranked by maintenance and repair costs"
+    url: https://www.consumerreports.org/cars/car-maintenance/the-cost-of-car-ownership-a1854979198/
+  electrek-nikkei:
+    name: "Electrek: Nikkei’s Model 3 teardown, 2020"
+    url: https://electrek.co/2020/02/17/tesla-teardown-6-years-lead-over-toyota-vw/
+  fortune-farley:
+    name: "Fortune: Ford’s CEO on taking apart a Model 3, 2025"
+    url: https://fortune.com/2025/11/11/ford-ceo-jim-farley-shocking-discovery-chinese-electric-vehicles-model-e-brutal-business-decision/

@@ -1,0 +1,72 @@
+order: 33
+claim: “Elon’s Cybertruck is a deathtrap”
+checked: 2026-12-17
+steps:
+  - title: The U.S. government rates the Cybertruck five stars overall for crash safety.
+    text: That is the federal safety agency’s rating for the 2026 all-wheel-drive Cybertruck. It got five stars for front crashes, five for side crashes and four for rollover. The rear-wheel-drive version has five stars for front and side crashes and no overall rating yet.
+    doubt: It’d kill a pedestrian.
+    sources:
+      - nhtsa
+  - title: The insurance industry’s crash lab tested that. The Cybertruck avoided the collision every time.
+    text: The Insurance Institute for Highway Safety runs a truck at pedestrian dummies. A child crossing in daylight, at 12 and 25 miles an hour. An adult crossing at night, at 12 and 25. An adult walking along the road at night, at 25 and 37. In every one, the Institute’s report says the Cybertruck “avoided a collision.” Its rating for this is “good,” the highest of four. The system is standard on every truck.
+    doubt: Says who?
+    sources:
+      - iihs-cybertruck
+  - title: The Insurance Institute for Highway Safety. Car insurers fund it.
+    text: Three insurance associations founded it in 1959. Today it says it is “wholly supported” by auto insurers and insurance associations. State Farm, GEICO, Progressive and Allstate are on the list. It has run its own crash-test centre in Virginia since 1992.
+    doubt: Every truck passes those tests.
+    sources:
+      - iihs-about
+      - iihs-members
+  - title: In its updated front crash test, the F-150, the Silverado and the Ram 1500 were all rated “poor.” The Cybertruck was rated “good.”
+    text: Those are the Institute’s ratings for the 2026 crew-cab models in its updated “moderate overlap front” test. The test was revised to better measure how well back-seat passengers are protected. The Cybertruck’s “good” applies to trucks built after April 2025, when Tesla changed the structure under the front of the truck.
+    bars:
+      - { label: Ford F-150, value: "Poor", width: 25 }
+      - { label: Chevy Silverado, value: "Poor", width: 25 }
+      - { label: Ram 1500, value: "Poor", width: 25 }
+      - { label: Cybertruck, value: "Good", width: 100 }
+    doubt: That’s one test.
+    sources:
+      - iihs-cybertruck
+      - iihs-f150
+      - iihs-silverado
+      - iihs-ram
+      - aol
+  - title: For 2026, the Institute gave its top award to exactly one pickup truck. The Cybertruck.
+    text: The award is called Top Safety Pick+. It takes a “good” in three crash tests, good pedestrian crash prevention, and acceptable or good headlights and vehicle-to-vehicle crash prevention. As of December 2026 the list has two pickups. The Cybertruck has the top award and the Toyota Tundra has the one below it. The Cybertruck’s front-crash ratings apply to trucks built after April 2025. Two of its crash ratings, small overlap front and side, were assigned by the Institute from tests Tesla ran. Tesla’s Model Y won the same top award in September 2026, with “good ratings across the board.”
+    sources:
+      - iihs-awards
+      - aol
+      - iihs-cybertruck
+      - iihs-model-y
+sources:
+  nhtsa:
+    name: "NHTSA: safety ratings for the 2026 Cybertruck, all-wheel drive (government data)"
+    url: https://api.nhtsa.gov/SafetyRatings/VehicleId/22075
+  iihs-cybertruck:
+    name: "IIHS: 2026 Tesla Cybertruck ratings"
+    url: https://www.iihs.org/ratings/vehicle/tesla/cybertruck-crew-cab-pickup/2026
+  iihs-about:
+    name: "IIHS: about the Institute"
+    url: https://www.iihs.org/about
+  iihs-members:
+    name: "IIHS: the insurers that fund it"
+    url: https://www.iihs.org/about/member-groups
+  iihs-f150:
+    name: "IIHS: 2026 Ford F-150 ratings"
+    url: https://www.iihs.org/ratings/vehicle/ford/f-150-crew-cab-pickup/2026
+  iihs-silverado:
+    name: "IIHS: 2026 Chevrolet Silverado 1500 ratings"
+    url: https://www.iihs.org/ratings/vehicle/chevrolet/silverado-1500-crew-cab-pickup/2026
+  iihs-ram:
+    name: "IIHS: 2026 Ram 1500 ratings"
+    url: https://www.iihs.org/ratings/vehicle/ram/1500-crew-cab-pickup/2026
+  iihs-awards:
+    name: "IIHS: 2026 Top Safety Pick winners"
+    url: https://www.iihs.org/ratings/top-safety-picks/2026
+  aol:
+    name: "AOL: the only pickup to earn the top IIHS award for 2026"
+    url: https://www.aol.com/articles/tesla-cybertruck-only-pickup-truck-152600662.html
+  iihs-model-y:
+    name: "IIHS: Model Y earns Top Safety Pick+, September 2026"
+    url: https://www.iihs.org/news/detail/two-additional-models-garner-top-safety-pick-awards
