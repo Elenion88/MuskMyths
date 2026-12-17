@@ -1,6 +1,6 @@
 order: 13
 claim: “Elon just takes credit for other people’s work”
-checked: 2026-12-15
+checked: 2026-12-16
 steps:
   - title: Catching a rocket out of the air was his idea.
     text: "In late 2020, SpaceX was planning landing legs for its giant Starship booster. Musk’s view of legs: “Legs would certainly work, but the best part is no part.” Walter Isaacson’s biography quotes him asking:"
@@ -30,9 +30,15 @@ steps:
   - title: Then they caught the other half. Musk gave the credit to the team.
     text: "On November 14, 2026, the tower caught the Starship itself, back from more than 20 hours in orbit. Musk’s post:"
     quote: “Congratulations to an incredible team at SpaceX!!!”
+    doubt: Fine. But the real brain is Tom Mueller.
     sources:
       - the-space-road
       - tribune
+  - title: Someone said exactly that to Tom Mueller. He answered, “Not true.”
+    text: "In February 2019 a Twitter user wrote that Musk wasn’t in charge of engine development, Tom Mueller was. Mueller replied himself:"
+    quote: “Not true, I am an advisor now. Elon and the Propulsion department are leading development of the SpaceX engines, particularly Raptor.”
+    sources:
+      - mueller-2019
 sources:
   space-com:
     name: "Space.com: excerpt from Isaacson’s biography"
@@ -52,3 +58,6 @@ sources:
   tribune:
     name: "The Tribune: Musk’s post after the Starship catch"
     url: https://www.tribuneindia.com/news/usa-news/starship-has-landed-spacex-catches-returning-spacecraft-from-orbit-in-launch-tower-arms-musk-hails-feat/
+  mueller-2019:
+    name: Mueller’s 2019 post
+    url: https://x.com/lrocket/status/1099411086711746560

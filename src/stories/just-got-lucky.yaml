@@ -1,53 +1,57 @@
 order: 16
 claim: “Elon just got lucky”
-checked: 2026-12-15
+checked: 2026-12-16
 steps:
-  - title: His first rocket failed because of one corroded nut.
-    text: It was March 2006. Saltwater spray had corroded a nut on a fuel line. Fuel leaked and caught fire, and the flight was over in less than a minute. A review traced the fire to that nut. SpaceX swapped its aluminum parts for stainless steel.
-    doubt: The next one failed too.
+  - title: In 2025, SpaceX launched more rockets than the rest of the world combined.
+    text: It flew 165 of the year’s 325 launches to orbit. Every other company and country on Earth added up to 160.
+    bars:
+      - { label: SpaceX, value: "165", width: 100 }
+      - { label: Everyone else, value: "160", width: 97 }
+    doubt: Right place, right time.
     sources:
-      - falcon-1
-      - nbc-news
-  - title: For a different reason. They found that one too.
-    text: In March 2007 the liquid in the second stage’s tank started sloshing, and the engine shut down early. The fix was baffles, which are walls inside the tank that calm the sloshing.
-    doubt: And the third?
-    sources:
-      - falcon-1
-      - nbc-news
-  - title: The third failed on timing. The fix was to wait a little longer.
-    text: In August 2008 a new engine gave one last small push after it shut off. That shoved the first stage into the second as they came apart. The rocket only had to wait longer before letting go.
-    doubt: So the fourth one got lucky.
-    sources:
-      - falcon-1
-  - title: The fourth flew with that one change. It reached orbit.
-    text: That was September 28, 2008, eight weeks after the third. It was the first privately developed liquid-fuel rocket ever to reach orbit. The fifth reached orbit too.
-    doubt: Plenty of companies were trying. One was bound to make it.
-    sources:
-      - falcon-1
+      - brycetech
   - title: NASA picked two new rocket companies in 2006. The other one was dropped a year later.
     text: It was Rocketplane Kistler. It had well-known former NASA engineers, and its rocket had been in the works since 1994. NASA ended the agreement in 2007 because the company kept missing its financial targets. It went bankrupt in 2010.
-    doubt: OK, the rocket wasn’t luck. One company still could be.
+    doubt: OK, that’s one company.
     sources:
       - kistler
       - k-1
+  - title: Then cars. Tesla was the first American car company to go public since Ford.
+    text: Ford went public in 1956. Tesla did it in 2010, 54 years later.
+    doubt: Electric cars were coming anyway.
+    sources:
+      - techcrunch
+  - title: Apple spent a decade on a car and gave up. Dyson cancelled his too.
+    text: "Apple reportedly dropped its electric car in 2024, after ten years and billions of dollars. James Dyson scrapped his in 2019. He told his staff:"
+    quote: “We simply can no longer see a way to make it commercially viable.”
+    doubt: So he got lucky twice.
+    sources:
+      - apple
+      - dyson
   - title: “There’s no way you could have Tesla and SpaceX without being a capable leader. It’s impossible.”
     text: That’s Jeff Bezos, in December 2023. His own rocket company, Blue Origin, competes with SpaceX. Tesla is a different business altogether. In 2023 its Model Y was the best-selling car in the world.
     sources:
       - lex-fridman
       - jato
 sources:
-  falcon-1:
-    name: "Wikipedia: every Falcon 1 flight, and what went wrong"
-    url: https://en.wikipedia.org/wiki/Falcon_1
-  nbc-news:
-    name: "NBC News: the corroded nut and the fuel slosh"
-    url: https://www.nbcnews.com/id/wbna25990806
+  brycetech:
+    name: "Via Satellite: BryceTech’s count of 2025 launches"
+    url: https://www.satellitetoday.com/launch/2026/04/10/brycetech-report-shows-spacex-accounted-for-50-of-launches-in-2025/
   kistler:
     name: "Wikipedia: Rocketplane Kistler"
     url: https://en.wikipedia.org/wiki/Rocketplane_Kistler
   k-1:
     name: "Wikipedia: Kistler’s K-1 rocket"
     url: https://en.wikipedia.org/wiki/Kistler_K-1
+  techcrunch:
+    name: "TechCrunch: the first American car company to go public since Ford"
+    url: https://techcrunch.com/2014/10/08/a-brief-history-of-tesla
+  apple:
+    name: "Al Jazeera: Apple drops its electric car"
+    url: https://www.aljazeera.com/news/2024/2/28/apple-parks-electric-car-project
+  dyson:
+    name: "Al Jazeera: Dyson scraps his electric car"
+    url: https://www.aljazeera.com/economy/2019/10/10/britains-james-dyson-scraps-electric-car-project
   lex-fridman:
     name: "Lex Fridman Podcast: Bezos on Musk, 2023 (transcript)"
     url: https://lexfridman.com/jeff-bezos-transcript/

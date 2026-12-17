@@ -1,57 +1,71 @@
 order: 10
-claim: “Elon’s a con man. He never delivers.”
-checked: 2026-12-13
+claim: “Elon’s a con man”
+checked: 2026-12-16
 steps:
-  - title: In 2013 a rival said SpaceX was “selling a dream.” Two years later, it landed the rocket.
-    text: "The rival was a sales executive at Europe’s launch company. In December 2015 a SpaceX booster flew toward space and came back down upright."
-    doubt: One landing could be luck.
+  - title: In one week of 2016, 325,000 people paid Tesla $1,000 each for a car it wasn’t building yet.
+    text: The car was the Model 3. A con man takes your money and hands you nothing. So what did they get?
+    doubt: And they’re still waiting.
     sources:
-      - xataka
-      - space-com
-  - title: It has now landed more than 650.
-    text: Each dot is one landing. A single booster has flown 37 times.
-    dots:
-      count: 650
-      label: 650 dots, one for each landing
-    doubt: Its rivals wouldn’t be impressed.
+      - fortune
+      - industryweek
+  - title: Tesla has now built ten million cars.
+    text: It passed that mark in 2026.
+    doubt: Fanboys will buy anything.
     sources:
-      - upi
-  - title: Europe paid SpaceX to launch its GPS.
-    text: The system is called Galileo. Europe’s own new rocket was late, so in 2024 SpaceX launched four of the satellites.
-    doubt: Europe was stuck. Others had a choice.
+      - electrive
+  - title: NASA isn’t a fanboy. It has ordered 17 astronaut flights from SpaceX.
+    text: In September 2026 it added three more missions to the contract. That brought the total to 17.
+    doubt: The government had no choice.
     sources:
-      - european-commission
-  - title: Amazon signed three other rocket companies first.
+      - nasa
+  - title: Amazon had a choice. It signed three other rocket companies first.
     text: Amazon is building a rival to Starlink. In 2022 it booked up to 83 launches, none with SpaceX. One of the three was owned by its founder, Jeff Bezos. Then it booked 13 with SpaceX. Each rocket here is one launch.
     rockets: 13
-    doubt: So anyone could have done it.
+    doubt: Wall Street bet against him.
     sources:
       - cnbc
       - amazon
-  - title: “They’re not supermen, so whatever they can do we can do.”
-    text: The same executive said that too, in 2013. Jeff Bezos’s company landed its first big booster in November 2025, ten years after SpaceX. Europe is still building its version.
+  - title: The man who called Enron bet against Tesla for years.
+    text: "Jim Chanos made his name betting against Enron before it collapsed. In December 2020 he called his Tesla bet “painful.” What he said he’d tell Musk:"
+    quote: “Job well done so far.”
+    doubt: That’s one investor.
     sources:
-      - xataka
-      - wikipedia
+      - chanos
+      - teslarati
+      - moneyweek
+  - title: That year, investors betting against Tesla lost over $40 billion.
+    text: "The count is from S3 Partners, a firm that tracks those bets. Its Ihor Dusaniwsky said Tesla’s short sellers:"
+    quote: “had the largest yearly loss we have seen historically.”
+    sources:
+      - reuters
 sources:
-  xataka:
-    name: "Xataka: the 2013 quote in full, and Europe’s plans"
-    url: https://www.xatakaon.com/space/12-years-after-mocking-spacexs-reusable-rocket-dream-europes-arianegroup-is-developing-a-mini-falcon-9
-  space-com:
-    name: "Space.com: the first landing"
-    url: https://www.space.com/31420-spacex-rocket-landing-success.html
-  upi:
-    name: "UPI: 654 landings, 37 flights"
-    url: https://www.upi.com/Top_News/US/2026/08/25/Falcon-9-booster-sets-reuse-record/7011787681645/
-  european-commission:
-    name: "European Commission: Galileo launch"
-    url: https://defence-industry-space.ec.europa.eu/successful-launch-two-new-galileo-satellites-2024-09-18_en
+  fortune:
+    name: "Fortune: 325,000 reservations at $1,000 each"
+    url: https://fortune.com/2016/04/07/tesla-more-reservations-model-3/
+  industryweek:
+    name: "IndustryWeek: 325,000 in the first week, before production"
+    url: https://www.industryweek.com/leadership/companies-executives/article/21972276/tesla-model-3-preorders-surge-to-325000-in-first-week
+  electrive:
+    name: "electrive: Tesla’s ten-millionth vehicle"
+    url: https://www.electrive.com/2026/07/31/tesla-tops-10-million-electric-vehicles-built/
+  nasa:
+    name: "NASA: three more crew flights, 17 in total"
+    url: https://www.nasa.gov/missions/station/commercial-crew/nasa-awards-spacex-three-crew-flights-to-space-station
   cnbc:
     name: "CNBC: Amazon’s 2022 rocket deals"
     url: https://www.cnbc.com/2022/04/05/amazon-signs-rocket-deal-with-blue-origin-arianespace-ula-for-project-kuiper-internet-satellites.html
   amazon:
     name: "Amazon: its launch plans"
     url: https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates
-  wikipedia:
-    name: "Wikipedia: Blue Origin’s rocket"
-    url: https://en.wikipedia.org/wiki/New_Glenn
+  chanos:
+    name: "Benzinga: Chanos on his Tesla bet, December 2020"
+    url: https://finance.yahoo.com/news/tesla-bear-chanos-trims-painful-105016958.html
+  teslarati:
+    name: "Teslarati: “job well done so far”"
+    url: https://www.teslarati.com/tesla-tsla-short-jim-chanos-admits-defeat-vs-elon-musk
+  moneyweek:
+    name: "MoneyWeek: Chanos and Enron"
+    url: https://moneyweek.com/495688/jim-chanos-the-short-seller-who-called-enron
+  reuters:
+    name: "Reuters: Tesla short sellers’ record loss in 2020"
+    url: https://uk.finance.yahoo.com/news/tesla-bears-suffer-record-short-212641204.html

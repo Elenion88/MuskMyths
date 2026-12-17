@@ -1,13 +1,13 @@
 order: 11
-claim: “Full self-driving is a scam”
-checked: 2026-12-15
+claim: “Elon’s self-driving is a scam”
+checked: 2026-12-16
 steps:
   - title: In January 2026, a Tesla drove from Los Angeles to New York by itself.
     text: The car drove all 3,081 miles itself. It was a 2024 Model S, a car anyone can buy. In 2016 Musk said a Tesla would cross the country “without the need for a single touch.”
     doubt: Says who? Tesla?
     sources: [the-drive, business-insider]
   - title: “FSD stunned us with its consistent and comfortable behavior.”
-    text: That’s Alex Roy, who led the drive. Tesla didn’t run it. His independent team did. Roy spent four years as an executive at Argo AI, another self-driving company, and The Drive calls him “no Tesla loyalist.” His team crossed in the middle of winter, through snow and ice.
+    text: That’s Alex Roy, who led the drive. Tesla didn’t run it. His independent team did, with two cameras recording the whole drive. Roy spent four years as an executive at Argo AI, another self-driving company, and The Drive calls him “no Tesla loyalist.” His team crossed in the middle of winter, through snow and ice.
     doubt: One good trip doesn’t make it safe.
     sources: [teslarati, nivc, the-drive]
   - title: An insurance company charges half as much for the miles the car drives itself.
@@ -17,7 +17,7 @@ steps:
     sources: [reuters]
   - title: In eight cities, you can now ride in one with no driver.
     text: Austin, Dallas, Houston, Fort Worth, San Antonio, Miami, Orlando and Tampa. You order one on your phone. In Austin, Tesla took its safety staff out of the cars in January 2026.
-    doubt: "I bet there’s still a steering wheel, just in case."
+    doubt: Those are regular Teslas with an empty seat.
     sources: [insideevs, techcrunch]
   - title: Some of the cars don’t have a steering wheel at all.
     text: It’s called the Cybercab. It has two seats, no steering wheel and no pedals. It began carrying riders in Austin in September 2026 and in Dallas that November.
@@ -28,7 +28,12 @@ steps:
     bars:
       - { label: Tesla Robotaxi, value: "1,841", width: 100 }
       - { label: Waymo, value: "1,458", width: 79 }
+    doubt: Only fanboys buy this.
     sources: [texas-dmv]
+  - title: “Dammit! Tesla’s Self-Driving Has Gotten Amazing”
+    text: "That’s the headline tech writer David Pogue put on his review in February 2026. He also wrote:"
+    quote: “I just wish it all came from some other company.”
+    sources: [pogue]
 sources:
   business-insider:
     name: "Business Insider: the 2016 promise"
@@ -51,6 +56,9 @@ sources:
   techcrunch:
     name: "TechCrunch: safety monitors removed in Austin"
     url: https://techcrunch.com/2026/11/09/tesla-expands-robotaxi-service-to-san-antonio/
+  pogue:
+    name: "David Pogue: his February 2026 review"
+    url: https://pogueman.substack.com/p/dammit-teslas-self-driving-has-gotten
   texas-dmv:
     name: "Texas DMV: automated vehicles authorized, by company"
     url: https://www.txdmv.gov/sites/default/files/body-files/AV_Program_Report_12012026.pdf

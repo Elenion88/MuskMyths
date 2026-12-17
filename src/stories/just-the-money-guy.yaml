@@ -1,6 +1,6 @@
 order: 21
 claim: “Elon’s just the money guy”
-checked: 2026-12-13
+checked: 2026-12-16
 steps:
   - title: His engine expert said don’t. Musk did it anyway.
     text: Tom Mueller’s team designed SpaceX’s engines. Musk wanted to simplify how fuel gets into the engine, in a way nobody had done on a big one. “I advised him against it,” Mueller said.
@@ -27,8 +27,34 @@ steps:
   - title: He quit, and he still defends Musk.
     text: "Mueller left in 2020 to run his own space company. In 2022 he saw someone online running down Musk’s role:"
     quote: “I worked for Elon directly for 18½ years, and I can assure you, you are wrong.”
+    doubt: That’s rockets. He doesn’t know how cars work.
     sources:
       - mueller-s-2022
+  - title: He took apart a toy Tesla and asked, “Why can’t we do that?”
+    text: It was late 2018. The toy’s whole underbody had been cast as one piece of metal. Musk put it on the conference table. An engineer pointed out that no casting machine could handle something the size of a real car.
+    doubt: So the engineer was right.
+    sources:
+      - isaacson
+  - title: Five of the six big casting companies dismissed it. The sixth agreed to build the machine.
+    text: Musk and his executives made the calls. The sixth was Idra, in Italy. In eighty seconds, the machine turns out one piece that used to be more than a hundred parts.
+    doubt: Says his own biographer.
+    sources:
+      - isaacson
+  - title: Toyota said it would adopt the technology Tesla pioneered.
+    text: That’s how Reuters reported it in June 2023. The method is known as gigacasting.
+    doubt: One good idea doesn’t make him an engineer.
+    sources:
+      - reuters
+  - title: “I’ve never seen a CEO ever that knew more about a product.”
+    text: That’s Sandy Munro, who tears cars apart for a living. In February 2021 he sat in on a two-hour design review with Musk. “I’ve seen dozens of CEOs,” he said.
+    doubt: Real engineers laugh at him.
+    sources:
+      - munro
+  - title: The co-creator of Doom says Musk “was really deeply involved in a lot of the decisions.”
+    text: John Carmack co-created Doom, then founded a rocket company. In 2022 he said it irritates him when people call Musk just a business guy.
+    sources:
+      - carmack
+      - carmack-2
 sources:
   transcript-of-mueller:
     name: Transcript of Mueller’s 2017 call (made by fans from a recording)
@@ -42,3 +68,18 @@ sources:
   transcript-of-mueller-2:
     name: Transcript of Mueller’s 2026 interview
     url: https://singjupost.com/tom-mueller-interview-how-spacex-started-transcript/
+  isaacson:
+    name: "Isegoria: the casting passage from Isaacson’s biography"
+    url: https://www.isegoria.net/?p=51021
+  reuters:
+    name: "Reuters: Toyota adopts gigacasting (in the Cyprus Mail)"
+    url: https://cyprus-mail.com/2023/06/18/why-are-other-automakers-chasing-teslas-gigacasting
+  munro:
+    name: "Torque News: Munro after the design review"
+    url: https://www.torquenews.com/video/sandy-munro-says-elon-musk-invited-stick-around-design-review
+  carmack:
+    name: "Startup Archive: Carmack on Musk, from the Lex Fridman Podcast"
+    url: https://www.startuparchive.org/p/john-carmack-on-what-he-admires-about-elon-musk
+  carmack-2:
+    name: "ML Everything: Carmack’s words in full"
+    url: https://mleverything.substack.com/p/elon-musk-john-carmack-and-gatekeeping

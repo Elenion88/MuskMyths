@@ -23,7 +23,7 @@ To use your own server, copy `.env.example` to `.env`, fill it in, and run `npm 
 
 ## Add or change a story
 
-Each story is one file in `src/stories/`. The file name becomes the link: `neuralink-hype.yaml` is at `/neuralink-hype/`.
+Each story is one file in `src/stories/`. The file name becomes the link: `neuralink-hype.yaml` is at `/neuralink-hype/`. If you rename a file, add the old link to `redirects` in `astro.config.mjs` so it forwards to the new one. A link that no longer exists anywhere goes to the home page.
 
 - `order`: position on the home page, most common first. It’s an estimate from how often each one comes up in Reddit and Hacker News comments.
 - `claim`: what people say, in words they’d actually use
