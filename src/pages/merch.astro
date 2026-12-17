@@ -1,0 +1,27 @@
+---
+import Page from '../layouts/Page.astro';
+import { MERCH, SITE } from '../lib/stories';
+---
+<Page title={`Merch: ${SITE}`} description="Wear the myth, crossed out." image="/og/home.png">
+  <main class="merch">
+    <div class="in bar"><a href="/">← All stories</a></div>
+    <div class="in">
+      <h1>Merch</h1>
+      <p class="intro">Wear the myth, crossed out. When someone asks, send them the story.</p>
+      {MERCH.map((item) => (
+        <section class="item">
+          <div class="shots">
+            {item.pictures.map((src) => <img src={src} width="800" height="800" alt={item.name} loading="lazy" />)}
+          </div>
+          <div>
+            <h2>{item.name}</h2>
+            <p><strong>{item.price}</strong></p>
+            <p>{item.detail}</p>
+            <a class="buy" href={item.url}>Get the shirt</a>
+            <small>Printed and shipped by Printify. Checkout is on their site.</small>
+          </div>
+        </section>
+      ))}
+    </div>
+  </main>
+</Page>

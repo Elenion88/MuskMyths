@@ -12,6 +12,17 @@ export const NEWSLETTER: { action: string; field: string } | undefined = {
   field: 'email_address',
 };
 
+/** What the shop sells. Each item is made and shipped by Printify when someone orders it. Hidden while empty. */
+export const MERCH: { name: string; price: string; detail: string; url: string; pictures: string[] }[] = [
+  {
+    name: '“Elon’s not a genius.” tee',
+    price: '$24.99',
+    detail: 'The myth, crossed out. Black cotton, sizes S to 3XL.',
+    url: 'https://muskmyths.printify.me/product/36314677',
+    pictures: ['/merch/tee-front.png', '/merch/tee-hanging.png'],
+  },
+];
+
 /** Where to follow along. Shown under the email signup. */
 export const SOCIAL = [
   { name: 'YouTube', url: 'https://www.youtube.com/@muskmyths' },
