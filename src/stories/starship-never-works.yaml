@@ -1,0 +1,56 @@
+order: 38
+claim: “Elon’s Starship will never work”
+checked: 2026-12-17
+steps:
+  - title: Starship is the biggest rocket ever built. It is taller than the Saturn V that flew men to the Moon.
+    text: Starship stands 407 feet tall. NASA’s Saturn V was 363 feet tall. Space.com calls Starship “the biggest and most powerful launch vehicle ever built.” Its SpaceX specs page says it can haul more than 110 tons to Earth orbit.
+    bars:
+      - { label: Starship, value: "407 ft", width: 100 }
+      - { label: Saturn V, value: "363 ft", width: 89 }
+    doubt: It’s never even reached orbit.
+    sources:
+      - space-orbit
+      - nasa-saturn
+  - title: On September 28, 2026, it reached orbit.
+    text: It was Starship’s 14th test flight, from Starbase in South Texas. About 25 minutes after liftoff the ship, Starship’s upper stage, fired one engine briefly to enter orbit. Mission control confirmed it with the words “Starship is orbital.”
+    doubt: It can’t carry anything.
+    sources:
+      - space-orbit
+  - title: On that flight it released 26 Starlink satellites. Starlink says they’re already serving customers.
+    text: The ship carried 26 of SpaceX’s Starlink V3 broadband satellites and deployed them over a 30-minute stretch. In November, Starlink’s senior director of constellation engineering said those satellites had reached their final altitude and were serving customers. The next flight released 26 more.
+    doubt: It’s just Elon’s toy.
+    sources:
+      - space-orbit
+      - spaceq
+  - title: NASA picked it to land astronauts on the Moon.
+    text: NASA picked Starship to be the first crewed lander for its Artemis program. The agency has awarded SpaceX $2.9 billion in contracts to supply Starship lunar landers for Artemis crewed missions.
+    doubt: Call me when it lands in one piece.
+    sources:
+      - space-orbit
+      - aiaa
+  - title: On November 13 it launched again. The ship flew around the Earth 14 times, then settled into the arms of its own launch tower.
+    text: The flight lasted 22.5 hours. The ship reached about 17,000 miles an hour before the atmosphere slowed it down. It crossed Mexico, dropped belly first, fired its engines and came to rest in the arms of the launch tower at Starbase, on November 14. Aerospace America called it “the first ever recovery of a ship at the launch site.” SpaceX had never tried to catch a ship before. It got it on the first try.
+    quote: “SpaceX had not even attempted a Ship catch before Flight 15. But the company managed to pull off the maneuver on its first try.”
+    sources:
+      - aiaa
+      - interesting-engineering
+      - space-catch
+sources:
+  space-orbit:
+    name: "Space.com: Starship reaches orbit for the first time, September 28, 2026"
+    url: https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-megarocket-flight-14-orbital-launch-success
+  nasa-saturn:
+    name: "NASA: What was the Saturn V?"
+    url: https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v-grades-5-8/
+  spaceq:
+    name: "SpaceQ: Starship Flight 15 and the Starlink satellites"
+    url: https://spaceq.ca/starship-flight-15-ship-catch-booster-lost/
+  aiaa:
+    name: "Aerospace America (AIAA): SpaceX achieves first Starship tower catch"
+    url: https://aerospaceamerica.aiaa.org/spacex-achieves-first-starship-tower-catch/
+  interesting-engineering:
+    name: "Interesting Engineering: the first catch of the ship"
+    url: https://interestingengineering.com/space/spacex-starship-first-upper-stage-catch
+  space-catch:
+    name: "Space.com: the catch, seen from the tower"
+    url: https://www.space.com/space-exploration/launches-spacecraft/the-view-from-the-tower-watch-starship-come-in-for-chopsticks-catch-in-epic-slo-mo-video
