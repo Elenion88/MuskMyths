@@ -13,7 +13,7 @@ import { DONATE, MERCH, NEWSLETTER, SOCIAL, SUGGEST } from '../lib/stories';
 )}
 <p class="follow">Follow: {SOCIAL.map((s, i) => <>{i > 0 && ' · '}<a href={s.url}>{s.name}</a></>)}</p>
 <p class="suggest">Heard one we missed? <a href={SUGGEST}>Send us the myth</a></p>
-{MERCH.length > 0 && <p class="suggest"><a href="/merch/">Get the shirt</a></p>}
+{!Astro.props.hideMerch && MERCH.length > 0 && <p class="suggest"><a href="/merch/">Get the shirt</a></p>}
 {DONATE && <p class="donate"><a href={DONATE}>Chip in to keep this going</a></p>}
 
 <script>

@@ -1,0 +1,27 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
+interface Props {
+  id: string;
+  thumb?: boolean;
+  priority?: boolean;
+}
+
+const images = import.meta.glob<{ default: ImageMetadata }>('/assets/covers/*.png');
+const { id, thumb = false, priority = false } = Astro.props;
+const load = images[`/assets/covers/${id}.png`];
+if (!load) throw new Error(`Missing illustration for ${id}`);
+const { default: art } = await load();
+---
+<Image
+  src={art}
+  width={thumb ? 640 : 1080}
+  alt=""
+  format="webp"
+  quality={thumb ? 84 : 90}
+  widths={thumb ? [240, 480, 640] : [480, 800, 1080]}
+  sizes={thumb ? '(max-width: 580px) 44vw, (max-width: 1350px) 22vw, 294px' : '(max-width: 600px) 88vw, (max-width: 1200px) 40vw, 480px'}
+  loading={priority ? 'eager' : 'lazy'}
+  fetchpriority={priority ? 'high' : 'auto'}
+/>

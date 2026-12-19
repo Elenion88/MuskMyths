@@ -1,30 +1,35 @@
 import type { APIRoute, GetStaticPaths } from 'astro';
+import sharp from 'sharp';
 import { box, draw, png } from '../../lib/cards';
-import { SITE, TAGLINE, getStories, panel } from '../../lib/stories';
+import { TAGLINE, getStories } from '../../lib/stories';
+import { cover } from '../../lib/shorts';
 
-// The picture that shows up when someone texts a link.
+// Keep the full illustration beside the headline, even for portrait subjects.
 export const getStaticPaths = (async () => [
-  { params: { name: 'home' }, props: { top: '', headline: SITE, color: panel(1) } },
-  ...(await getStories()).map((s, i) => ({
+  { params: { name: 'home' }, props: { id: cover.id, headline: TAGLINE } },
+  ...(await getStories()).map(s => ({
     params: { name: s.id },
-    props: { top: 'Things people say about Elon', headline: s.data.claim, color: panel(i) },
+    props: { id: s.id, headline: s.data.claim },
   })),
 ]) satisfies GetStaticPaths;
 
 export const GET: APIRoute = async ({ props }) => {
-  const { top, headline, color } = props;
-  const size = headline.length > 48 ? 84 : headline.length > 30 ? 104 : 128;
+  const { id, headline } = props;
+  const size = headline.length > 43 ? 56 : headline.length > 30 ? 64 : 78;
   const svg = await draw(
     box({
-      width: 1200, height: 630, boxSizing: 'border-box', padding: '56px 72px', flexDirection: 'column',
-      justifyContent: 'space-between', background: color.bg, color: color.fg, fontFamily: 'Grotesk', fontSize: 38, fontWeight: 500,
+      width: 1200, height: 630, padding: '46px 0 46px 48px', flexDirection: 'column',
+      justifyContent: 'space-between', background: '#f6f0e3', color: '#151411',
+      fontFamily: 'Grotesk', fontSize: 40, fontWeight: 900,
     }, [
-      box({}, top),
-      box({ fontSize: size, fontWeight: 900, lineHeight: 1, letterSpacing: -size * 0.03, width: 1020 }, headline),
-      box({ flexShrink: 0 }, headline === SITE ? TAGLINE : SITE),
+      box({ height: 72, flexShrink: 0 }, ''),
+      box({ width: 494, fontSize: size, lineHeight: 1.03, letterSpacing: -size * 0.045 }, headline),
+      box({ width: 128, height: 11, background: '#f53d13' }, ''),
     ]),
-    1200,
-    630,
+    1200, 630,
   );
-  return new Response(png(svg), { headers: { 'Content-Type': 'image/png' } });
+  const art = await sharp(`assets/covers/${id}.png`).resize(630, 630, { fit: 'contain' }).png().toBuffer();
+  const brand = await sharp('public/brand/musk-myths.webp').resize(337).png().toBuffer();
+  const card = await sharp(png(svg)).composite([{ input: brand, left: 45, top: 46 }, { input: art, left: 570, top: 0 }]).png().toBuffer();
+  return new Response(new Uint8Array(card), { headers: { 'Content-Type': 'image/png' } });
 };

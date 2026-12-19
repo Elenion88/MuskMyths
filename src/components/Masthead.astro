@@ -1,0 +1,14 @@
+---
+import { MERCH } from '../lib/stories';
+const { count } = Astro.props;
+---
+<header class="mast">
+  <a class="brand" href="/">
+    <img src="/brand/musk-myths.webp" width="870" height="186" alt="MuskMyths home" />
+  </a>
+  <nav aria-label="Main">
+    <a href="/#watch">Watch</a>
+    <a href="/#read">All {count} myths</a>
+    {MERCH.length > 0 && <a class="shop-link" href="/merch/">Shop ↗</a>}
+  </nav>
+</header>

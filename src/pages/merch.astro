@@ -1,12 +1,13 @@
 ---
 import Page from '../layouts/Page.astro';
-import { MERCH, SITE } from '../lib/stories';
+import Masthead from '../components/Masthead.astro';
+import { MERCH, SITE, getStories } from '../lib/stories';
 ---
 <Page title={`Merch: ${SITE}`} description="Wear the myth, crossed out." image="/og/home.png">
   <main class="merch">
-    <div class="in bar"><a href="/">← All stories</a></div>
+    <Masthead count={(await getStories()).length} />
     <div class="in">
-      <h1>Merch</h1>
+      <h1>Start an argument.</h1>
       <p class="intro">Wear the myth, crossed out. When someone asks, send them the story.</p>
       {MERCH.map((item) => (
         <section class="item">

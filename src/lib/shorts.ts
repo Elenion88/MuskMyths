@@ -1,0 +1,47 @@
+export const cover = { id: 'not-a-genius', duration: '1:04' };
+export const shorts = [
+  { id: 'starships-explode', title: 'Rockets keep exploding', duration: '1:04' },
+  { id: 'just-bought-tesla', title: 'He just bought Tesla', duration: '0:56' },
+  { id: 'cybertruck-deathtrap', title: 'Cybertruck’s a deathtrap', duration: '0:43' },
+  { id: 'ruined-twitter', title: 'Elon ruined Twitter', duration: '1:15' },
+  { id: 'anyone-with-money', title: 'All it took was money?', duration: '1:01' },
+  { id: 'cars-are-junk', title: 'His cars are junk', duration: '1:01' },
+  { id: 'takes-credit', title: 'He takes credit', duration: '1:02' },
+  { id: 'never-worked', title: 'Emerald mine heir?', duration: '1:04' },
+  { id: 'just-got-lucky', title: 'He got lucky', duration: '0:51' },
+  { id: 'self-driving-late', title: 'Self-driving scam?', duration: '0:38' },
+  { id: 'teslas-catch-fire', title: 'Teslas catch fire', duration: '0:44' },
+  { id: 'selling-a-dream', title: 'He’s a con man', duration: '0:57' },
+  { id: 'always-late', title: 'Always late', duration: '0:53' },
+  { id: 'only-money', title: 'Only in it for money', duration: '1:04' },
+  { id: 'not-an-engineer', title: 'Not an engineer?', duration: '1:03' },
+  { id: 'not-enough-taxes', title: 'No taxes?', duration: '1:04' },
+  { id: 'tesla-handouts', title: 'Tesla handouts', duration: '1:02' },
+  { id: 'lives-off-taxpayers', title: 'Taxpayers fund SpaceX?', duration: '1:04' },
+  { id: 'hyperloop-boring', title: 'Hyperloop scam?', duration: '1:03' },
+  { id: 'shotwell', title: 'Who runs SpaceX?', duration: '1:03' },
+  { id: 'paypal', title: 'Who started PayPal?', duration: '1:04' },
+  { id: 'just-the-money-guy', title: 'Money guy? Rockets', duration: '1:04' },
+  { id: 'no-secret-sauce', title: 'Nothing special?', duration: '1:05' },
+  { id: 'neuralink-hype', title: 'Neuralink hype', duration: '1:04' },
+  { id: 'starlink-flop', title: 'Starlink flop?', duration: '1:03' },
+  { id: 'nasa-money', title: 'NASA could do it', duration: '1:04' },
+  { id: 'evs-anyway', title: 'EVs without Elon', duration: '1:04' },
+  { id: 'evs-just-as-dirty', title: 'Dirty EVs?', duration: '1:04' },
+  { id: 'reusing-rockets', title: 'Reuse saves nothing?', duration: '0:58' },
+  { id: 'spacex-vs-boeing', title: 'SpaceX vs. Boeing', duration: '0:54' },
+  { id: 'ai-computers', title: 'AI bluff?', duration: '1:05' },
+  { id: 'money-guy-2', title: 'Money guy? Tesla', duration: '1:03' },
+  { id: 'billionaire-toys', title: 'Billionaire toys?', duration: '1:00' },
+  { id: 'all-hype', title: 'All hype?', duration: '1:01' },
+  { id: 'knows-nothing-rockets', title: 'Rocket novice?', duration: '1:03' },
+  { id: 'not-american', title: 'Made in America?', duration: '0:56' },
+  { id: 'never-helps', title: 'Never helps?', duration: '1:01' },
+  { id: 'nazi', title: 'Is Elon a Nazi?', duration: '0:54' },
+  { id: 'starship-never-works', title: 'Starship fails?', duration: '0:43' },
+];
+
+export function evidencePath(id: string) {
+  // Episode 31 starts with the gigacasting section of episode 21's claim.
+  return id === 'money-guy-2' ? '/just-the-money-guy/#fact-6' : `/${id}/`;
+}

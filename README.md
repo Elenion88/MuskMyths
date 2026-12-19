@@ -21,11 +21,17 @@ The build is plain files in `dist/`, so any static host works. Set `SITE_URL` to
 
 To use your own server, copy `.env.example` to `.env`, fill it in, and run `npm run deploy`. A small web server and an example systemd service are in `deploy/`.
 
+The deploy script only syncs static files. When upgrading an existing installation of the bundled server, also replace `server.mjs` and restart the service so it serves JPEG, MP4 and WebVTT with the correct types and handles video range requests.
+
+## Homepage and Shorts
+
+The cover and the four featured claims are selected in `src/pages/index.astro`. To add a Short, use its story slug in `src/lib/shorts.ts` and put the matching MP4 and English WebVTT captions in `public/press/`. Save the square illustration as `assets/covers/<slug>.png`. Astro generates responsive WebP images and the story’s social preview from the original. For an additional episode on the same claim, map the clip to its starting fact in `evidencePath`. Videos load only on request. The MP4s are kept out of Git because of their size, so a fresh clone plays no video until you add your own.
+
 ## Add or change a story
 
 Each story is one file in `src/stories/`. The file name becomes the link: `neuralink-hype.yaml` is at `/neuralink-hype/`. If you rename a file, add the old link to `redirects` in `astro.config.mjs` so it forwards to the new one. A link that no longer exists anywhere goes to the home page.
 
-- `order`: position on the home page, most common first. It’s an estimate from how often each one comes up in Reddit and Hacker News comments.
+- `order`: position after featured stories, most common first. It’s an estimate from how often each one comes up in Reddit and Hacker News comments.
 - `claim`: what people say, in words they’d actually use
 - `checked`: when the facts were last checked
 - `steps`: three or more. Each has a `title`, `text`, `sources`, and a `doubt` that leads to the next step. The last step has no doubt.

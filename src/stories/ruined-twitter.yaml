@@ -1,7 +1,42 @@
 order: 30
 claim: “Elon ruined Twitter”
-checked: 2026-12-17
+checked: 2026-12-19
 steps:
+  - title: X rebuilt its website. On a slow connection, the first post now appears in 2.7 seconds. On the old site it took 23.9.
+    text: "X’s engineers recorded both sites on November 3, 2026, signed in to the same account, on a simulated slow 4G connection. The old site took almost nine times as long. X calls it a lab recording, and says real devices and networks will vary."
+    quote: “On the old web app, you’d stare at the X logo for more than 22 seconds before the first post appeared. On the new one, it shows up in 2.7.”
+    bars:
+      - { label: New site, value: "2.7 seconds", width: 11.3 }
+      - { label: Old site, value: "23.9 seconds", width: 100 }
+    doubt: Didn’t he fire almost everybody?
+    sources:
+      - x-rebuild
+  - title: Staff fell from just under 8,000 to about 1,500. Five engineers built the first version of the new site.
+    text: "The staff figures are Elon’s own, from a BBC interview in April 2023. X says the five took under six months, and that more than 20 people have worked on the site since."
+    quote: “Five engineers, working with AI coding agents, built the first version of its new web app in under six months.”
+    doubt: Everybody left anyway.
+    sources:
+      - reuters-staff
+      - x-rebuild
+  - title: The day after the 2024 election, more than 115,000 Americans deactivated their accounts. The same day was X’s busiest on the U.S. web in a year.
+    text: "Both numbers are Similarweb’s estimates for the website on November 6, 2024. It counted 46.5 million visits from within the U.S., “more than any day within the past year”."
+    doubt: It was election week.
+    sources:
+      - similarweb
+  - title: Americans who use X still spend about 34 minutes a day there.
+    text: "That’s EMARKETER’s estimate for active U.S. users, published in June 2026."
+    quote: “Active US X users spend an average of 34 minutes per day on the platform, a figure that has held steady since 2022”
+    doubt: And they’re all Republicans.
+    sources:
+      - emarketer
+  - title: Pew asked both sides. 20% of Republicans use X. So do 19% of Democrats.
+    text: "Pew Research Center surveyed U.S. adults from January 30 to June 18, 2026. The figures count people who say they ever use X, and include those who lean toward each party."
+    bars:
+      - { label: Republicans, value: "20%", width: 100 }
+      - { label: Democrats, value: "19%", width: 95 }
+    doubt: What about fact-checking?
+    sources:
+      - pew
   - title: On X, when a post is misleading, users can attach a correction right under it.
     text: They’re called Community Notes. A user proposes a note, usually to add context or correct an inaccurate fact. It is only attached to the post if other users with diverse views vote that it is useful.
     doubt: Notes started before Elon.
@@ -49,6 +84,21 @@ steps:
     sources:
       - meta-march
 sources:
+  x-rebuild:
+    name: "X Engineering, November 4, 2026: Rebuilding the global town square from scratch"
+    url: https://blog.x.com/en/engineering/rebuilding-the-global-town-square-from-scratch
+  reuters-staff:
+    name: "Reuters, April 12, 2023: Elon Musk says Twitter is roughly breaking even"
+    url: https://www.investing.com/news/economy/elon-musk-says-twitter-is-roughly-breaking-even-3053176
+  similarweb:
+    name: "Similarweb, November 2024: X traffic peak and deactivations"
+    url: https://www.similarweb.com/blog/insights/social-media-news/x-traffic-peak-deactivations/
+  emarketer:
+    name: "EMARKETER, June 5, 2026: X is outlasting its would-be replacements"
+    url: https://www.emarketer.com/content/x-outlasting-its-would-be-replacements/
+  pew:
+    name: "Pew Research Center: Social Media Fact Sheet, 2026 survey"
+    url: https://www.pewresearch.org/internet/fact-sheet/social-media/
   uw:
     name: "University of Washington News: Community Notes help reduce the virality of false information on X"
     url: https://www.washington.edu/news/2025/09/18/community-notes-x-false-information-viral

@@ -1,7 +1,13 @@
 ---
+import { createHash } from 'node:crypto';
+import { readFile } from 'node:fs/promises';
 import type { GetStaticPaths } from 'astro';
+import Cover from '../components/Cover.astro';
 import Page from '../layouts/Page.astro';
 import Support from '../components/Support.astro';
+import Masthead from '../components/Masthead.astro';
+import Player from '../components/Player.astro';
+import { cover, shorts, evidencePath } from '../lib/shorts';
 import Picture from '../components/Picture.astro';
 import { REPO, getStories, stepColor } from '../lib/stories';
 
@@ -9,25 +15,44 @@ export const getStaticPaths = (async () => {
   const stories = await getStories();
   return stories.map((story, i) => ({
     params: { story: story.id },
-    props: { story, next: stories[(i + 1) % stories.length] },
+    props: { story, count: stories.length, next: stories[(i + 1) % stories.length] },
   }));
 }) satisfies GetStaticPaths;
 
-const { story, next } = Astro.props;
+const { story, next, count } = Astro.props;
+// Invalidate cached social previews whenever the illustration changes.
+const original = await readFile(`assets/covers/${story.id}.png`);
+const revision = createHash('sha256').update(original).digest('hex').slice(0, 12);
 const { claim, steps, sources, video } = story.data;
+const clips = [cover,...shorts].filter(c => evidencePath(c.id).startsWith(`/${story.id}/`));
 const leads = ['', 'Not only that…', 'But wait…', 'It keeps going.', 'There’s more.', 'And then…', 'Still not done.'];
 const shortName = (id: string) => sources[id].name.split(':')[0];
 ---
-<Page title={claim} description={steps[0].title} image={`/og/${story.id}.png`}>
+<Page title={claim} description={steps[0].title} image={`/og/${story.id}.png?v=${revision}`}>
   <main class="story">
-    <div class="in bar"><a href="/">← All stories</a></div>
-    <h1 class="in claim">{claim}</h1>
-    {video && <p class="in"><a class="watch" href={`https://www.youtube.com/shorts/${video}`} data-video={video}>▶ Watch the 1-minute video</a></p>}
+    <Masthead count={count} />
+    <header class="feature">
+      <div class="feature-copy">
+        <p class="progress">The claim &nbsp; / &nbsp; {steps.length} facts</p>
+        <h1 class="claim">{claim}</h1>
+        {clips.length ? clips.map((clip, i) => (
+          <a class="watch" data-short={clip.id} href={`/press/${clip.id}.mp4`}>▶ Watch {clips.length > 1 ? i + 1 : ''} · {clip.duration}</a>
+        )) : video && <a class="watch" href={`https://www.youtube.com/shorts/${video}`}>▶ Watch the video</a>}
+      </div>
+      <div class="feature-art"><Cover id={story.id} priority /></div>
+    </header>
     {steps.map((step, i) => {
       const last = i === steps.length - 1;
       return (
-        <section class:list={['step', `i${i}`, stepColor(i, steps.length), { on: i === 0 }]}>
+        <section id={`fact-${i+1}`} class:list={['step', `i${i}`, stepColor(i, steps.length), { on: i === 0 }]}>
           <div class="in">
+            {clips.slice(1).filter(clip => evidencePath(clip.id).endsWith(`#fact-${i + 1}`)).map(clip => (
+              <a class="second-film" data-short={clip.id} href={`/press/${clip.id}.mp4`}>
+                <Cover id={clip.id} thumb />
+                <span>▶ Watch part 2 · {clip.duration}</span>
+              </a>
+            ))}
+            <p class="progress">Fact {i + 1} / {steps.length}</p>
             {i > 0 && !last && <p class="lead">{leads[i] ?? 'Still not done.'}</p>}
             <h2 tabindex="-1">{step.title}</h2>
             <p class="text">{step.text}</p>
@@ -58,12 +83,7 @@ const shortName = (id: string) => sources[id].name.split(':')[0];
       </div>
     </div>
   </main>
-  {video && (
-    <dialog class="video-box" aria-label="Video">
-      <div class="frame"></div>
-      <form method="dialog"><button class="close">Close</button></form>
-    </dialog>
-  )}
+  {clips.length > 0 && <Player />}
   <dialog class="share-box" aria-label="Share">
     <div class="kinds">
       <button class="kind" type="button" data-kind="fact">This fact</button>
@@ -94,23 +114,18 @@ const shortName = (id: string) => sources[id].name.split(':')[0];
     });
   });
 
-  // The video opens on this page. Without JavaScript the link goes to YouTube.
-  const watch = document.querySelector<HTMLAnchorElement>('.watch');
-  const player = document.querySelector<HTMLDialogElement>('.video-box');
-  if (watch && player) {
-    const frame = player.querySelector('.frame')!;
-    watch.addEventListener('click', (e) => {
-      e.preventDefault();
-      const iframe = document.createElement('iframe');
-      iframe.src = `https://www.youtube-nocookie.com/embed/${watch.dataset.video}?autoplay=1&rel=0&playsinline=1`;
-      iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-      iframe.title = 'Video';
-      frame.replaceChildren(iframe);
-      player.showModal();
+  function revealFact() {
+    const index = steps.findIndex(s => '#' + s.id === location.hash);
+    if (index < 0) return;
+    steps.slice(0,index+1).forEach((section,i) => {
+      section.classList.add('on');
+      if (i < index) section.querySelector('button.doubt')?.setAttribute('disabled','');
     });
-    player.addEventListener('close', () => frame.replaceChildren());
-    player.addEventListener('click', (e) => e.target === player && player.close());
+    if (index === steps.length - 1) story.classList.add('done');
+    steps[index].scrollIntoView();
   }
+  revealFact();
+  window.addEventListener('hashchange', revealFact);
 
   // Sharing: one window, showing either a single fact (PNG) or the whole story (GIF).
   const dialog = document.querySelector<HTMLDialogElement>('.share-box')!;
@@ -120,12 +135,15 @@ const shortName = (id: string) => sources[id].name.split(':')[0];
   const save = $<HTMLAnchorElement>('.save');
   const copy = $<HTMLButtonElement>('.copy');
   const tabs = [...dialog.querySelectorAll<HTMLButtonElement>('.kind')];
-  const url = location.origin + location.pathname;
+  const base = location.origin + location.pathname;
+  let url = base;
   const slug = location.pathname.split('/')[1];
   let step = '1';
   let file: File | undefined;
 
   async function show(kind: 'fact' | 'story') {
+    url = kind === 'fact' ? base + '#fact-' + step : base;
+    copy.textContent = 'Copy link';
     const path = kind === 'fact' ? `/share/${slug}/${step}.png` : `/share/${slug}.gif`;
     const name = kind === 'fact' ? `muskmyths-${slug}-${step}.png` : `muskmyths-${slug}.gif`;
     tabs.forEach((tab) => tab.setAttribute('aria-pressed', String(tab.dataset.kind === kind)));
@@ -163,6 +181,6 @@ const shortName = (id: string) => sources[id].name.split(':')[0];
   });
   copy.addEventListener('click', async () => {
     // If the browser won't copy, show the link to copy by hand.
-    copy.textContent = await navigator.clipboard.writeText(url).then(() => 'Link copied', () => url);
+    try { await navigator.clipboard.writeText(url); copy.textContent = 'Link copied'; } catch { copy.textContent = url; }
   });
 </script>

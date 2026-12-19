@@ -16,7 +16,8 @@ const picture = new URL(image, Astro.site);
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={url} />
-    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icon.svg?v=mm" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/brand/touch.png" />
     <meta property="og:site_name" content={SITE} />
     <meta property="og:type" content="article" />
     <meta property="og:title" content={title} />

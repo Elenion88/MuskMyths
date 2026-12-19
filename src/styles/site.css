@@ -1,8 +1,7 @@
 :root {
-  color-scheme: light dark;
-  --bg: light-dark(#fff, #131313);
-  --ink: light-dark(#151515, #f3f3f0);
-  --link: light-dark(#2343d6, #93a6ff);
+  --bg: #f6f0e3;
+  --ink: #151411;
+  --link: #922d11;
 }
 * { box-sizing: border-box; min-width: 0; }
 [hidden] { display: none !important; }
@@ -30,30 +29,17 @@ h1:focus, h2:focus { outline: 0; }
 .c-last { background: #c4330e; }
 .c3, .c4, .c5, .c6, .c-last { color: #fff; --t: #ffffff40; --f: #fff; }
 
-/* Home */
+/* Error page and next story */
 .home h1 { font-size: clamp(44px, 10vw, 88px); line-height: .95; font-weight: 900; letter-spacing: -.035em; margin: 0 0 14px; }
 .home header { padding-block: clamp(32px, 7vw, 72px) 28px; }
 .home header p { margin: 0; max-width: 46ch; font-size: 20px; }
-.picks { list-style: none; margin: 0; padding: 0; }
-.pick { display: block; padding-block: 26px; text-decoration: none; }
-.pick small, .next small { display: block; font-size: 16px; font-weight: 500; line-height: 1.4; letter-spacing: 0; margin-bottom: 6px; }
-.pick span, .next span { font-weight: 800; font-size: clamp(25px, 5vw, 40px); line-height: 1.08; letter-spacing: -.02em; display: block; }
-.pick:hover span, .next:hover span { text-decoration: underline; text-decoration-thickness: 3px; }
-.foot { font-size: 15px; padding-block: 24px; margin: 0 auto; }
-.foot a { color: var(--link); }
-
+.next small { display: block; font-size: 16px; font-weight: 500; line-height: 1.4; letter-spacing: 0; margin-bottom: 6px; }
+.next span { font-weight: 800; font-size: clamp(25px, 5vw, 40px); line-height: 1.08; letter-spacing: -.02em; display: block; }
+.next:hover span { text-decoration: underline; text-decoration-thickness: 3px; }
 /* Story */
-.bar { display: flex; justify-content: space-between; align-items: center; min-height: 56px; font-size: 16px; font-weight: 700; }
-.bar a { color: inherit; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
-.bar a:hover { text-decoration: underline; }
-.claim { font-size: 20px; line-height: 1.45; font-weight: 700; margin: 20px 0 0; }
-.step { padding-block: clamp(36px, 7vw, 72px); }
-.lead { font-weight: 700; font-size: 20px; margin: 0 0 10px; }
-.step h2 { font-weight: 900; letter-spacing: -.03em; line-height: 1; margin: 0 0 18px; max-width: 17ch; font-size: clamp(42px, 8.8vw, 78px); overflow-wrap: break-word; }
-.step.i0 h2 { font-size: clamp(34px, 6.6vw, 56px); }
-.step.i1 h2 { font-size: clamp(38px, 7.6vw, 66px); }
-.step.c-last { min-height: min(88svh, 900px); display: grid; align-content: center; }
-.step.c-last h2 { font-size: clamp(45px, 10vw, 92px); }
+.step { padding-block: clamp(32px, 5vw, 60px); }
+.step h2 { font-weight: 900; letter-spacing: -.03em; line-height: 1.07; margin: 0 0 18px; max-width: 23ch; font-size: clamp(30px, 4.4vw, 52px); overflow-wrap: break-word; }
+.step.c-last { display: grid; align-content: center; }
 .step .text { font-size: 20px; max-width: 52ch; margin: 0 0 26px; }
 .step.c-last .text { font-size: 22px; }
 blockquote { margin: 0 0 26px; font-size: clamp(22px, 4vw, 30px); line-height: 1.25; font-weight: 700; max-width: 30ch; }
@@ -126,7 +112,7 @@ html:not(.js) :is(.share, .share-fact) { display: none; }
 .video-box { width: min(420px, 100vw - 24px); padding: 12px; border: 0; border-radius: 12px; background: var(--bg); color: var(--ink); }
 .video-box::backdrop { background: #000c; }
 .video-box .frame { aspect-ratio: 9 / 16; max-height: calc(100dvh - 110px); margin: auto; background: #000; border-radius: 8px; overflow: hidden; }
-.video-box iframe { width: 100%; height: 100%; border: 0; display: block; }
+
 .video-box .close { display: block; min-height: 44px; margin: 8px auto -4px; padding: 0 16px; font-size: 16px; text-decoration: underline; }
 
 /* End of a story */
@@ -141,7 +127,6 @@ html:not(.js) :is(.share, .share-fact) { display: none; }
 .after a.mistake { margin-left: 24px; }
 
 /* Merch */
-.merch h1 { font-size: clamp(44px, 10vw, 88px); line-height: .95; font-weight: 900; letter-spacing: -.035em; margin: 8px 0 14px; }
 .merch .intro { font-size: 20px; max-width: 46ch; margin: 0 0 28px; }
 .item { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px 40px; align-items: center; padding-block: 8px 48px; }
 .item .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
@@ -151,3 +136,196 @@ html:not(.js) :is(.share, .share-fact) { display: none; }
 .item .buy { display: inline-flex; align-items: center; min-height: 52px; margin-top: 14px; padding: 0 24px; border-radius: 8px; background: #c4330e; color: #fff; font-weight: 800; text-decoration: none; }
 .item .buy:hover { text-decoration: underline; }
 .item small { display: block; margin-top: 12px; font-size: 15px; }
+
+
+@font-face {
+  font-family: Anton;
+  src: url('/press/anton.woff2') format('woff2');
+  font-display: swap;
+}
+.mast,
+.mast nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.mast a {
+  color: inherit;
+  text-decoration: none;
+}
+.mast a:hover {
+  text-decoration: underline;
+}
+.mast {
+  --r: #f53d13;
+  line-height: 1.25;
+}
+.mast {
+  position: relative;
+  z-index: 2;
+  border-bottom: 2px solid;
+  padding: 2.2cqw 0;
+}
+.mast nav {
+  gap: 3cqw;
+  font-size: clamp(12px, 1.55cqw, 19px);
+  font-weight: 750;
+}
+.mast .brand {
+  width: clamp(184px, 29cqw, 348px);
+  flex-shrink: 1;
+}
+.brand img { display: block; width: 100%; height: auto; }
+.mast nav { flex: none; white-space: nowrap; }
+.mast { gap: 3cqw; }
+.mast .shop-link {
+  border: 1.5px solid;
+  padding: 0.65cqw 1.4cqw;
+  border-radius: 30px;
+}
+.story,
+.merch {
+  container-type: inline-size;
+}
+.story .mast,
+.merch .mast {
+  max-width: 1100px;
+  width: 91.4%;
+  margin: auto;
+}
+.mast {
+  padding-block: clamp(12px, 1.35cqw, 19px);
+}
+@container (max-width:580px) {
+  .mast nav {
+    gap: 3cqw;
+  }
+  .mast .shop-link {
+    padding: 5px 9px;
+  }
+}
+.claim,
+.merch h1 {
+  font:
+    clamp(38px, 6.5vw, 76px)/1.08 Anton,
+    sans-serif;
+  text-transform: uppercase;
+  letter-spacing: -0.015em;
+  margin: 30px auto 20px;
+  overflow-wrap: anywhere;
+}
+
+.step .lead,
+.progress {
+  font: 700 14px monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 0 0 16px;
+}
+.step .lead {
+  margin: 0 0 8px;
+}
+.story .watch,
+.doubt:enabled {
+  background: var(--ink);
+  color: var(--bg);
+  border: 0;
+  border-radius: 4px;
+}
+.doubt:enabled:hover,
+.story .watch:hover {
+  background: #932d10;
+  color: white;
+}
+.story .c1,
+.story .c3,
+.story .c5 {
+  background: #191917;
+  color: #f6f0e3;
+  --f: #ff633c;
+  --t: #ffffff35;
+}
+.story .c2,
+.story .c4,
+.story .c6 {
+  background: var(--bg);
+  color: var(--ink);
+  --f: #bd3614;
+  --t: #0002;
+}
+.story .c0 {
+  --f: #bd3614;
+}
+.story .c-last {
+  background: #b72d0d;
+}
+.story :is(.c1, .c3, .c5) .doubt:enabled {
+  background: var(--bg);
+  color: var(--ink);
+}
+.video-box video {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.player-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 8px;
+}
+.player-links a {
+  color: inherit;
+  font-size: 16px;
+  font-weight: 700;
+}
+.merch .shots {
+  background: white;
+  border-bottom: 6px solid #f53d13;
+}
+.watch + .watch { margin-left: 8px; }
+
+/* Each illustration keeps its full square frame at every breakpoint. */
+.feature {
+  width: 91.4%;
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 4%;
+  align-items: center;
+  padding-block: clamp(18px, 3vw, 38px);
+  border-bottom: 2px solid;
+}
+.feature .claim {
+  font-size: clamp(38px, 5.65cqw, 74px);
+  text-wrap: balance;
+  margin: 14px 0;
+}
+.feature .progress { color: #9c2912; }
+.feature-art img, .second-film img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+}
+.second-film {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 28px;
+  color: inherit;
+  font-weight: 750;
+}
+.second-film img { width: min(35%, 180px); }
+@container (max-width: 600px) {
+  .feature { grid-template-columns: 1fr; gap: 22px; }
+  .feature .claim { font-size: clamp(34px, 9.4cqw, 56px); margin: 0; }
+  .feature-art { width: min(100%, 380px); margin: auto; }
+  .feature .watch { font-size: 15px; padding-inline: 10px; }
+}
+@container (max-width: 370px) {
+
+  .mast nav { gap: 2.5cqw; white-space: nowrap; font-size: 11px; }
+  .mast .shop-link { padding: 5px 7px; }
+}

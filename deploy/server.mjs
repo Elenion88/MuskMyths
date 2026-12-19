@@ -7,6 +7,7 @@ import { extname, join, resolve, sep } from 'node:path';
 const root = resolve(process.env.PUBLIC_DIR ?? './public');
 const types = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
+  '.webp': 'image/webp', '.jpg': 'image/jpeg', '.mp4': 'video/mp4', '.vtt': 'text/vtt; charset=utf-8',
   '.png': 'image/png', '.gif': 'image/gif', '.svg': 'image/svg+xml', '.woff': 'font/woff', '.woff2': 'font/woff2',
 };
 
@@ -17,10 +18,10 @@ const oldHosts = (process.env.OLD_HOSTS ?? '').split(',').filter(Boolean);
 const info = (path) => stat(path).catch(() => null);
 
 createServer(async (req, res) => {
-  const send = (status, headers, path) => {
+  const send = (status, headers, path, range) => {
     res.writeHead(status, { 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'strict-origin-when-cross-origin', ...headers });
     if (!path || req.method === 'HEAD') return res.end();
-    createReadStream(path).on('error', () => res.destroy()).pipe(res);
+    createReadStream(path, range).on('error', () => res.destroy()).pipe(res);
   };
   if (req.method !== 'GET' && req.method !== 'HEAD') return send(405, { Allow: 'GET, HEAD' });
 
@@ -46,6 +47,19 @@ createServer(async (req, res) => {
   if (!found?.isFile()) {
     const page = join(root, '404.html');
     return send(404, { 'Content-Type': types['.html'] }, (await info(page)) ? page : undefined);
+  }
+  if (extname(file) === '.mp4') {
+    const headers = { 'Accept-Ranges': 'bytes', 'Content-Type': types['.mp4'], 'Cache-Control': 'public, max-age=300' };
+    const match = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range ?? '');
+    if (match && (match[1] || match[2])) {
+      const start = match[1] ? Number(match[1]) : Math.max(0, found.size - Number(match[2]));
+      const end = match[1] && match[2] ? Math.min(Number(match[2]), found.size - 1) : found.size - 1;
+      if (start > end) return send(416, { 'Content-Range': `bytes */${found.size}` });
+      return send(206, {
+        ...headers, 'Content-Range': `bytes ${start}-${end}/${found.size}`, 'Content-Length': end - start + 1,
+      }, file, { start, end });
+    }
+    return send(200, { ...headers, 'Content-Length': found.size }, file);
   }
   send(200, {
     'Content-Type': types[extname(file)] ?? 'application/octet-stream',

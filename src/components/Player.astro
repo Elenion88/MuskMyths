@@ -1,0 +1,38 @@
+<dialog class="video-box" aria-label="Short video">
+  <div class="frame"></div>
+  <div class="player-links">
+    <a href="/">Read the evidence →</a>
+    <form method="dialog"><button class="close">Close</button></form>
+  </div>
+</dialog>
+
+<script>
+  import { evidencePath } from '../lib/shorts';
+  const player = document.querySelector<HTMLDialogElement>('.video-box')!;
+  const frame = player.querySelector('.frame')!;
+  const evidence = player.querySelector('a')!;
+  document.querySelectorAll<HTMLAnchorElement>('a[data-short]').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const slug = link.dataset.short!;
+      evidence.href = evidencePath(slug);
+      const video = document.createElement('video');
+      video.controls = video.playsInline = video.autoplay = true;
+      video.src = link.href;
+      const track = document.createElement('track');
+      track.kind = 'captions';
+      track.label = 'English';
+      track.srclang = 'en';
+      track.src = '/press/' + slug + '.vtt';
+      video.append(track);
+      frame.replaceChildren(video);
+      player.showModal();
+    });
+  });
+  evidence.addEventListener('click', () => player.close());
+  player.addEventListener('close', () => {
+    if (!player.open) frame.replaceChildren();
+  });
+  player.addEventListener('click', event => event.target === player && player.close());
+</script>
