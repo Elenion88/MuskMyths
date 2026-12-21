@@ -3,7 +3,7 @@ export const shorts = [
   { id: 'starships-explode', title: 'Rockets keep exploding', duration: '1:04' },
   { id: 'just-bought-tesla', title: 'He just bought Tesla', duration: '0:56' },
   { id: 'cybertruck-deathtrap', title: 'Cybertruck’s a deathtrap', duration: '0:43' },
-  { id: 'ruined-twitter', title: 'Elon ruined Twitter', duration: '1:15' },
+  { id: 'ruined-twitter', title: 'Elon ruined Twitter', duration: '1:00' },
   { id: 'anyone-with-money', title: 'All it took was money?', duration: '1:01' },
   { id: 'cars-are-junk', title: 'His cars are junk', duration: '0:57' },
   { id: 'takes-credit', title: 'He takes credit', duration: '1:02' },

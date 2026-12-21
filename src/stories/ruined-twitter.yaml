@@ -1,42 +1,63 @@
 order: 30
 claim: “Elon ruined Twitter”
-checked: 2026-12-19
+checked: 2026-12-21
 steps:
+  - title: Banks lent Elon $13 billion to buy Twitter. Two weeks after the sale, some funds offered 60 cents on the dollar for the loans.
+    text: "The banks had been asking hedge funds and other investors whether they would buy the debt. Bloomberg reported the offers on November 10, 2022, and said the banks “have so far deemed those bids unattractive”."
+    quote: “Some funds have offered to take a piece of the loan package at a discount as low as 60 cents on the dollar”
+    doubt: Because it was dying.
+    sources:
+      - loans-2022
+  - title: In 2025, investors bought $4.7 billion of those loans. At full price.
+    text: "The sale closed on February 13, 2025. Lenders pay full price when they expect to be paid back."
+    quote: “The loans paid a fixed rate yield of 9.5% and priced at par or at 100 cents to the dollar, said the source.”
+    bars:
+      - { label: Offered in 2022, value: "60¢", width: 60 }
+      - { label: Paid in 2025, value: "100¢", width: 100 }
+    doubt: Everyone moved to Bluesky.
+    sources:
+      - loans-2025
+  - title: Bluesky lost about 40% of its daily users in a year. X has about forty times as many.
+    text: "Bluesky’s drop is for the year to October 2025. In July 2026, about 3 million people a day used Bluesky’s mobile app, and 123.7 million used X’s. These are Similarweb’s estimates for phones, worldwide."
+    bars:
+      - { label: X, value: "123.7 million", width: 100 }
+      - { label: Bluesky, value: "about 3 million", width: 2.4 }
+    doubt: Nobody trusts X anymore.
+    sources:
+      - bluesky-2025
+      - bluesky-2026
+  - title: The share of Americans who use X for news jumped 8 points in a year. It was the biggest rise of any country studied.
+    text: "It reached 23% in the 2025 Digital News Report from the Reuters Institute at Oxford. The same report found X use for news “stable or increasing across many markets”."
+    bars:
+      - { label: "2024", value: "15%", width: 65 }
+      - { label: "2025", value: "23%", width: 100 }
+    doubt: And they’re all Republicans.
+    sources:
+      - reuters-institute
+  - title: Pew asked both sides. 20% of Republicans use X. So do 19% of Democrats.
+    text: "Pew Research Center surveyed U.S. adults from January 30 to June 18, 2026. The figures count people who say they ever use X, and include those who lean toward each party."
+    bars:
+      - { label: Republicans, value: "20%", width: 100 }
+      - { label: Democrats, value: "19%", width: 95 }
+    doubt: Didn’t he fire almost everybody?
+    sources:
+      - pew
+  - title: Staff fell from just under 8,000 to about 1,500. Five engineers built the first version of the new site.
+    text: "The staff figures are Elon’s own, from a BBC interview in April 2023. X says the five took under six months, and that more than 20 people have worked on the site since."
+    quote: “Five engineers, working with AI coding agents, built the first version of its new web app in under six months.”
+    doubt: So the site got worse.
+    sources:
+      - reuters-staff
+      - x-rebuild
   - title: X rebuilt its website. On a slow connection, the first post now appears in 2.7 seconds. On the old site it took 23.9.
     text: "X’s engineers recorded both sites on November 3, 2026, signed in to the same account, on a simulated slow 4G connection. The old site took almost nine times as long. X calls it a lab recording, and says real devices and networks will vary."
     quote: “On the old web app, you’d stare at the X logo for more than 22 seconds before the first post appeared. On the new one, it shows up in 2.7.”
     bars:
       - { label: New site, value: "2.7 seconds", width: 11.3 }
       - { label: Old site, value: "23.9 seconds", width: 100 }
-    doubt: Didn’t he fire almost everybody?
-    sources:
-      - x-rebuild
-  - title: Staff fell from just under 8,000 to about 1,500. Five engineers built the first version of the new site.
-    text: "The staff figures are Elon’s own, from a BBC interview in April 2023. X says the five took under six months, and that more than 20 people have worked on the site since."
-    quote: “Five engineers, working with AI coding agents, built the first version of its new web app in under six months.”
-    doubt: Everybody left anyway.
-    sources:
-      - reuters-staff
-      - x-rebuild
-  - title: The day after the 2024 election, more than 115,000 Americans deactivated their accounts. The same day was X’s busiest on the U.S. web in a year.
-    text: "Both numbers are Similarweb’s estimates for the website on November 6, 2024. It counted 46.5 million visits from within the U.S., “more than any day within the past year”."
-    doubt: It was election week.
-    sources:
-      - similarweb
-  - title: Americans who use X still spend about 34 minutes a day there.
-    text: "That’s EMARKETER’s estimate for active U.S. users, published in June 2026."
-    quote: “Active US X users spend an average of 34 minutes per day on the platform, a figure that has held steady since 2022”
-    doubt: And they’re all Republicans.
-    sources:
-      - emarketer
-  - title: Pew asked both sides. 20% of Republicans use X. So do 19% of Democrats.
-    text: "Pew Research Center surveyed U.S. adults from January 30 to June 18, 2026. The figures count people who say they ever use X, and include those who lean toward each party."
-    bars:
-      - { label: Republicans, value: "20%", width: 100 }
-      - { label: Democrats, value: "19%", width: 95 }
     doubt: What about fact-checking?
     sources:
-      - pew
+      - x-rebuild
   - title: On X, when a post is misleading, users can attach a correction right under it.
     text: They’re called Community Notes. A user proposes a note, usually to add context or correct an inaccurate fact. It is only attached to the post if other users with diverse views vote that it is useful.
     doubt: Notes started before Elon.
@@ -81,21 +102,44 @@ steps:
       - meta-march
   - title: “We won’t be reinventing the wheel. Initially we will use X’s open source algorithm as the basis of our rating system.”
     text: That’s Meta, on March 13, 2025, explaining how it was building Community Notes for Facebook, Instagram and Threads. It said this would let it “build on what X has created”.
+    doubt: Bluesky’s the real Twitter now.
     sources:
       - meta-march
+  - title: Twitter’s founder Jack Dorsey started Bluesky. Then he deleted his account there and left its board.
+    text: "Dorsey announced Bluesky in 2019, while he ran Twitter. TechCrunch reported in May 2024 that he had deleted his Bluesky account the year before. Asked whether he was still on its board, he answered “no”."
+    doubt: So where did he go?
+    sources:
+      - dorsey
+  - title: On X, Twitter’s founder told people to defend their rights with “freedom technology”. “You’re on one.”
+    text: "Dorsey posted it on X on May 4, 2024, the same weekend he said he was off Bluesky’s board."
+    quote: “don’t depend on corporations to grant you rights. defend them yourself using freedom technology. (you’re on one)”
+    sources:
+      - dorsey
 sources:
+  loans-2022:
+    name: "Bloomberg via American Banker, November 10, 2022: Twitter buyout loans get bid at 60 cents"
+    url: https://www.americanbanker.com/articles/twitter-buyout-loans-get-bid-at-60-cents-as-banks-sound-out-investors
+  loans-2025:
+    name: "Reuters, February 14, 2025: Banks sell down more X debt"
+    url: https://finance.yahoo.com/news/banks-sell-down-more-x-162411311.html
+  bluesky-2025:
+    name: "Forbes, November 7, 2025: Similarweb’s figures for Bluesky and X"
+    url: https://www.forbes.com/sites/conormurray/2025/11/07/bluesky-and-x-users-plummet-year-after-trumps-election-win-truth-social-makes-small-gains/
+  bluesky-2026:
+    name: "TechCrunch, August 11, 2026: Bluesky’s active user base is shrinking"
+    url: https://techcrunch.com/2026/08/11/blueskys-active-user-base-is-shrinking-as-its-focus-expands-beyond-the-app/
+  reuters-institute:
+    name: "Reuters Institute, University of Oxford: Digital News Report 2025"
+    url: https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary
+  dorsey:
+    name: "TechCrunch, May 5, 2024: Jack Dorsey says he’s no longer on the Bluesky board"
+    url: https://techcrunch.com/2024/05/05/jack-dorsey-says-hes-no-longer-on-the-bluesky-board/
   x-rebuild:
     name: "X Engineering, November 4, 2026: Rebuilding the global town square from scratch"
     url: https://blog.x.com/en/engineering/rebuilding-the-global-town-square-from-scratch
   reuters-staff:
     name: "Reuters, April 12, 2023: Elon Musk says Twitter is roughly breaking even"
     url: https://www.investing.com/news/economy/elon-musk-says-twitter-is-roughly-breaking-even-3053176
-  similarweb:
-    name: "Similarweb, November 2024: X traffic peak and deactivations"
-    url: https://www.similarweb.com/blog/insights/social-media-news/x-traffic-peak-deactivations/
-  emarketer:
-    name: "EMARKETER, June 5, 2026: X is outlasting its would-be replacements"
-    url: https://www.emarketer.com/content/x-outlasting-its-would-be-replacements/
   pew:
     name: "Pew Research Center: Social Media Fact Sheet, 2026 survey"
     url: https://www.pewresearch.org/internet/fact-sheet/social-media/
