@@ -1,6 +1,6 @@
 order: 31
 claim: “Elon’s cars are junk”
-checked: 2026-12-17
+checked: 2026-12-22
 steps:
   - title: In 2018, Tesla was building Model 3s in a tent. One expert pitied the customers.
     text: "The tent stood outside the factory in Fremont, California, and was the size of two football fields. Max Warburton of Bernstein had benchmarked auto-assembly plants around the world before becoming a financial analyst. He said:"
@@ -11,9 +11,19 @@ steps:
   - title: Then Toyota took a Model Y apart. One of its executives called it “a work of art.”
     text: "Some Toyota executives who took part in the teardown talked to Automotive News. One of them said:"
     quote: “Taking the skin off the Model Y, it was truly a work of art. It’s unbelievable.”
-    doubt: They fall apart.
+    doubt: One nice car. Look up the reliability charts.
     sources:
       - electrek-toyota
+  - title: Consumer Reports ranks Tesla tenth for new-car reliability. Mercedes is twenty-fourth.
+    text: Its 2027 rankings score 26 brands out of 100. Hyundai came twenty-first and Rivian twenty-third.
+    bars:
+      - { label: Tesla, value: "56", width: 56 }
+      - { label: Hyundai, value: "37", width: 37 }
+      - { label: Rivian, value: "33", width: 33 }
+      - { label: Mercedes-Benz, value: "32", width: 32 }
+    doubt: Wait for the repair bills.
+    sources:
+      - visual-capitalist
   - title: Consumer Reports asked owners what they pay for repairs and upkeep. Tesla cost the least of any brand.
     text: Its 2026 surveys asked members what they paid out of pocket for maintenance and repairs, and it ranked 29 brands by the ten-year total. Tesla was the lowest. Toyota was fifth, and BMW cost about twice as much as Tesla.
     bars:
@@ -21,9 +31,20 @@ steps:
       - { label: Toyota, value: "$6,225", width: 54 }
       - { label: Ford, value: "$6,575", width: 57 }
       - { label: BMW, value: "$11,465", width: 100 }
-    doubt: Fanboys.
+    doubt: I bet the owners regret it.
     sources:
       - consumer-reports
+  - title: Eighty-six percent of Tesla owners would buy the same car again. No brand scored higher.
+    text: That’s from Consumer Reports’ 2027 rankings. Rivian came second with 76%, then Porsche with 74%.
+    doubt: Happy fanboys. Still overrated.
+    sources:
+      - drive-tesla
+  - title: Add up road tests, reliability, owner satisfaction and safety. Tesla ranks fifth. Toyota ranks eleventh.
+    text: That’s Consumer Reports’ overall list of 30 car brands for 2027. Tesla climbed five places in a year.
+    doubt: That’s a magazine. Ask people who build cars.
+    sources:
+      - drive-tesla
+      - evshift
   - title: Nikkei, in Japan, took a Model 3 apart. It found the electronics six years ahead of Toyota and Volkswagen.
     text: "The teardown was ordered by Nikkei Business Publications in 2020. What stood out most was the car’s central computer. One engineer from a major Japanese automaker examined it and declared:"
     quote: “We cannot do it.”
@@ -50,3 +71,12 @@ sources:
   fortune-farley:
     name: "Fortune: Ford’s CEO on taking apart a Model 3, 2025"
     url: https://fortune.com/2025/11/11/ford-ceo-jim-farley-shocking-discovery-chinese-electric-vehicles-model-e-brutal-business-decision/
+  visual-capitalist:
+    name: "Visual Capitalist: Consumer Reports’ 2027 reliability scores, all 26 brands"
+    url: https://www.visualcapitalist.com/ranked-most-reliable-car-brands-2027/
+  drive-tesla:
+    name: "Drive Tesla: Consumer Reports’ 2027 owner satisfaction and overall rankings"
+    url: https://driveteslacanada.ca/news/tesla-consumer-reports-owner-satisfaction-2027/
+  evshift:
+    name: "EVShift: Toyota is 11th in Consumer Reports’ 2027 brand rankings"
+    url: https://www.evshift.com/552249/toyota-is-no-2-for-reliability-but-11th-in-consumer-reports-2027-brand-rankings/

@@ -1,6 +1,6 @@
 order: 19
 claim: “Hyperloop was a scam”
-checked: 2026-12-15
+checked: 2026-12-22
 steps:
   - title: A scam takes your money. He gave Hyperloop away.
     text: In 2013 Musk published a plan for shooting passengers through a tube with most of the air pumped out. He released it as an open design that anyone could use. He said Tesla and SpaceX were “more than enough” work, so other people should build it.
@@ -22,11 +22,11 @@ steps:
     doubt: One city fell for it.
     sources: [construction-dive]
   - title: Dubai signed in February 2026. Nashville’s airport signed in November.
-    text: Dubai starts with four stations and four miles. In Nashville the company pays to build it and to run it. It also pays the airport $300,000 a year to start, plus $5 for every passenger.
+    text: Dubai starts with four stations and four miles. Nashville’s deal runs for 40 years, and the company pays to build it and to run it. It also pays the airport $300,000 a year to start, plus $5 for every passenger.
     doubt: They’ll regret it. Ask Las Vegas.
     sources: [dubai, aviation-pros]
   - title: Las Vegas plans to turn its monorail into more of it.
-    text: "The monorail was built in 2004 for $650 million. Its operator went bankrupt in 2020, and the city’s tourism agency bought it. The same agency bought the first tunnel. Las Vegas has now approved 123 tunnel stations. Steve Hill, who runs the agency, on what happens to the monorail:"
+    text: "The monorail was built in 2004 for $650 million. Its operator went bankrupt in 2020, and the city’s tourism agency bought it for $24 million. The same agency bought the first tunnel. Las Vegas has now approved 123 tunnel stations. Steve Hill, who runs the agency, on what happens to the monorail:"
     quote: “It will incorporate the Monorail. We’ll take the track off, put a pre-cast two-lane road on top, incorporate it into the Boring Company system, and use the existing Monorail stations.”
     sources: [nevada-independent, cdc-gaming, boring-company]
 sources:

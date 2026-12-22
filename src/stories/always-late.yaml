@@ -1,6 +1,6 @@
 order: 12
 claim: “Elon’s always late. He misses every deadline.”
-checked: 2026-12-15
+checked: 2026-12-22
 steps:
   - title: "Nobody does this stuff on time."
     text: "Musk’s own line: “At SpaceX we specialize in converting things from impossible to late.” How late each of these first launched, next to its early target:"
@@ -23,10 +23,21 @@ steps:
     bars:
       - { label: "SpaceX", value: "2.4 years late", width: 38 }
       - { label: "Boeing", value: "6.4 years late", width: 100 }
-    doubt: "Still late. Name one thing he finished early."
+    doubt: "Boeing’s just one company."
     sources: [commercial-crew, crew-dragon, boeing]
+  - title: "Amazon had until July 2026 to put 1,616 internet satellites in orbit. When it asked for more time, it had launched 180."
+    text: "The deadline came with its 2020 permission to build the network. Amazon blamed launch delays and a shortage of available rockets. In 2023 it had bought three launches from SpaceX."
+    bars:
+      - { label: "The deadline", value: "1,616", width: 100 }
+      - { label: "Launched when it asked", value: "180", width: 11 }
+    doubt: "So who’s actually up there?"
+    sources: [fcc, amazon]
+  - title: "“Only one operator, SpaceX, is providing broadband to American consumers from low-Earth orbit.”"
+    text: "That’s the FCC, the U.S. agency that licenses these satellites, in its June 2026 answer to Amazon."
+    doubt: "Fine. Name one thing he finished early."
+    sources: [fcc]
   - title: "He broke ground on a car factory in Shanghai in January 2019. It was building cars by October."
-    text: "The target was November. The land contract gave Tesla 30 months to finish construction. Fortune said the plant was “completed in record time”. Tesla’s battery factory in Nevada took twice as long to start up."
+    text: "That’s ten months. The target was November. The land contract gave Tesla 30 months to finish construction. Fortune said the plant was “completed in record time”. Tesla’s battery factory in Nevada took twice as long to start up."
     doubt: "He set that target himself. He’d never bet on one."
     sources: [shanghai, fortune]
   - title: "“Never been more happy to lose a bet.”"
@@ -75,3 +86,9 @@ sources:
   musk:
     name: "Musk on X"
     url: https://x.com/elonmusk/status/1834894199231246737
+  fcc:
+    name: "FCC: its June 2026 decision on Amazon’s satellites"
+    url: https://docs.fcc.gov/public/attachments/DA-26-553A1.txt
+  amazon:
+    name: "Amazon: three launches with SpaceX, December 2023"
+    url: https://www.aboutamazon.com/news/innovation-at-amazon/amazon-project-kuiper-spacex-launch

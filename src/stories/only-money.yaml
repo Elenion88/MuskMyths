@@ -1,16 +1,34 @@
 order: 15
 claim: “Elon only cares about money”
-checked: 2026-12-15
+checked: 2026-12-22
 steps:
   - title: His first space plan was a greenhouse on Mars.
     text: "In 2001, before SpaceX existed, he wanted to land one there and grow plants in it. There was nothing to sell. At 31 he said: “If we can go to Mars and beyond, that will be far more important in historical context than anything we do today.”"
     doubt: A rich guy’s hobby.
     sources: [wikipedia-oasis, wharton]
+  - title: In 2006, before Tesla had delivered a car, he posted its secret plan.
+    text: "He wrote that Tesla’s overarching purpose, “and the reason I am funding the company,” was to help the world move away from “a mine-and-burn hydrocarbon economy.”"
+    doubt: He knew it would pay off.
+    sources: [secret-plan]
+  - title: He gave SpaceX and Tesla less than a 10% chance each.
+    text: "At first he wouldn’t let his friends invest in SpaceX:"
+    quote: “I didn’t want to lose their money.”
+    doubt: Easy to say. He never risked his own.
+    sources: [cnbc-odds, christian-post]
   - title: In 2008 he put the last of his money into Tesla.
-    text: "He described that Christmas Eve years later:"
+    text: "Steve Jurvetson, an early Tesla investor, said: “Elon literally went personally into debt to save Tesla.” Musk described that Christmas Eve years later:"
     quote: “I gave Tesla last of my remaining cash from PayPal. Didn’t even own a house or anything sellable.”
     doubt: And it made him the richest man alive.
-    sources: [cleantechnica]
+    sources: [cleantechnica, venturebeat]
+  - title: His biggest SpaceX stock award can’t pay out until a million people live on Mars.
+    text: "SpaceX’s 2026 filing requires “a permanent human colony on Mars with at least one million inhabitants.” The company also has to be worth $7.5 trillion. In 2020 he called Starship “the key to making life multiplanetary & protecting the light of consciousness.”"
+    doubt: Nobody believes that.
+    sources: [fortune-mars, inverse]
+  - title: Google’s co-founder did. He said he’d rather leave his money to Elon than to charity.
+    text: "That was Larry Page, in 2014. His reason:"
+    quote: “He wants to go to Mars, to back up humanity. That’s a worthy goal…”
+    doubt: And his workers get nothing.
+    sources: [fortune-page]
   - title: A welder hired at $28 an hour got about $880,000 in stock.
     text: Juan Hernandez joined SpaceX in 2015. That’s what his shares were worth at the price the company went public for in June 2026. More than 4,400 workers and ex-workers were expected to become millionaires.
     doubt: What about people who don’t work for him?
@@ -55,3 +73,24 @@ sources:
   xprize:
     name: "XPRIZE: the carbon removal winners"
     url: https://go.xprize.org/news/xprize-makes-history-awards-100m-prize-for-groundbreaking-carbon-removal-solutions
+  secret-plan:
+    name: "Tesla: the secret master plan, 2006 (archived)"
+    url: https://web.archive.org/web/2020/https://www.tesla.com/blog/secret-tesla-motors-master-plan-just-between-you-and-me
+  cnbc-odds:
+    name: "CNBC: less than a 10 percent chance, 2018 (archived)"
+    url: https://gwern.net/docs/www/www.cnbc.com/6a2e70af2ca0c2f7c1232d2c53dd1fd69a097cd0.html
+  christian-post:
+    name: "The Christian Post: why he wouldn’t let friends invest"
+    url: https://www.christianpost.com/trends/elon-musk-admits-tesla-and-spacex-alive-by-the-skin-of-their-teeth.html
+  venturebeat:
+    name: "VentureBeat: Steve Jurvetson on Musk, 2014 (archived)"
+    url: https://web.archive.org/web/2020/https://venturebeat.com/2014/04/24/vc-steve-jurvetson-elon-musk-is-more-capable-than-steve-jobs-was/
+  fortune-mars:
+    name: "Fortune: the Mars condition in SpaceX’s filing"
+    url: https://fortune.com/2026/05/20/space-x-filing-elon-musk-pay-colonize-mars/
+  inverse:
+    name: "Inverse: Musk on what Starship is for, 2020"
+    url: https://inverse.com/innovation/spacex-starship-protect-light-of-consciousness
+  fortune-page:
+    name: "Fortune: Larry Page on leaving his money to Musk"
+    url: https://fortune.com/2023/09/12/elon-musk-larry-page-friendship-over-ai/

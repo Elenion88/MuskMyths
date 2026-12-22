@@ -1,6 +1,6 @@
 order: 2
 claim: “Tesla only exists because of government subsidies”
-checked: 2026-12-15
+checked: 2026-12-22
 steps:
   - title: The famous one was a loan. Tesla paid it back nine years early.
     text: Tesla borrowed about $465 million from the Energy Department in 2010 and repaid it, with interest, in May 2013.
@@ -27,15 +27,33 @@ steps:
       - center-for-public
       - cars-com
   - title: That money came from other carmakers, not taxpayers.
-    text: In 2020 Tesla made $1.58 billion selling credits. The rules made carmakers who sold too few clean cars buy them from someone who sold plenty.
-    doubt: And the tax credits for buyers?
+    text: Tesla made $1.58 billion selling credits in 2020, and $2.76 billion in 2024. The rules made carmakers who sold too few clean cars buy them from someone who sold plenty.
+    doubt: Without them, Tesla loses money.
     sources:
       - fortune
+      - carbon-credits
+  - title: From July to September 2026, credits brought in $113 million. Tesla’s operating profit was $718 million.
+    text: Take the credits away and it still made money on its operations.
+    bars:
+      - label: Operating profit
+        value: $718 million
+        width: 100
+      - label: Credits
+        value: $113 million
+        width: 16
+    doubt: And the tax credits for buyers?
+    sources:
+      - drive-tesla
   - title: Tesla sold so many cars that its buyers lost the tax credit.
     text: Americans could get up to $7,500 off an electric car, until its maker had sold 200,000. Tesla was the first to hit the limit. In 2020 its buyers got nothing, while most rivals’ buyers still got the money.
     doubt: So sales dried up?
     sources:
       - irs
+  - title: Tesla’s sales grew 36% that year.
+    text: It delivered 499,550 cars worldwide in 2020.
+    doubt: Still a niche car.
+    sources:
+      - techcrunch
   - title: It made the best-selling car on Earth.
     text: In 2023 the Model Y outsold every other car in the world, gas or electric. No electric car had ever done that.
     bars:
@@ -72,3 +90,12 @@ sources:
   jato:
     name: "JATO: best-selling car of 2023"
     url: https://www.jato.com/tesla-model-y-to-be-crowned-worlds-best-selling-vehicle-of-2023/
+  carbon-credits:
+    name: "Carbon Credits: Tesla’s record year for credits"
+    url: https://carboncredits.com/tesla-reports-first-ever-annual-revenue-drop-in-2025-carbon-credit-sales-also-dip-28
+  drive-tesla:
+    name: "Drive Tesla: Tesla’s results for July to September 2026"
+    url: https://driveteslacanada.ca/news/tesla-q3-2026-earnings-results/
+  techcrunch:
+    name: "TechCrunch: Tesla’s 2020 deliveries"
+    url: https://techcrunch.com/2021/01/02/tesla-delivers-nearly-500000-vehicles-in-2020/

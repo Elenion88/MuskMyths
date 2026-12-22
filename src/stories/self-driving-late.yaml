@@ -1,6 +1,6 @@
 order: 11
 claim: “Elon’s self-driving is a scam”
-checked: 2026-12-16
+checked: 2026-12-22
 steps:
   - title: In January 2026, a Tesla drove from Los Angeles to New York by itself.
     text: The car drove all 3,081 miles itself. It was a 2024 Model S, a car anyone can buy. In 2016 Musk said a Tesla would cross the country “without the need for a single touch.”
@@ -24,12 +24,20 @@ steps:
     doubt: A handful of cars. Waymo is the real robotaxi company.
     sources: [insideevs]
   - title: Texas has now authorized more Tesla robotaxis than Waymo’s.
-    text: That’s from the state’s own list of the automated vehicles each company is allowed to run, as of December 1, 2026.
+    text: That’s from the state’s own list of the automated vehicles each company is allowed to run, as of December 14, 2026.
     bars:
-      - { label: Tesla Robotaxi, value: "1,841", width: 100 }
-      - { label: Waymo, value: "1,458", width: 79 }
-    doubt: Only fanboys buy this.
+      - { label: Tesla Robotaxi, value: "2,295", width: 100 }
+      - { label: Waymo, value: "1,535", width: 67 }
+    doubt: The one you buy still needs a driver.
     sources: [texas-dmv]
+  - title: You do watch the road. The Dutch vehicle authority put that version through more than 1,000 test runs of its own.
+    text: It tested the system for more than 18 months before approving it in April 2026. By June, nearly 40,000 Dutch Teslas had driven about 24 million kilometers with it. That’s about 15 million miles. The authority reported no relevant incidents.
+    doubt: One small country.
+    sources: [rdw, electrek-eu]
+  - title: On December 15, 2026, 22 EU countries voted to approve it across the bloc.
+    text: None voted against. One abstained, and four weren’t there. Tesla says the rollout starts once the European Commission publishes the approval.
+    doubt: Only fanboys buy this.
+    sources: [teslant, electrek-eu]
   - title: “Dammit! Tesla’s Self-Driving Has Gotten Amazing”
     text: "That’s the headline tech writer David Pogue put on his review in February 2026. He also wrote:"
     quote: “I just wish it all came from some other company.”
@@ -61,4 +69,13 @@ sources:
     url: https://pogueman.substack.com/p/dammit-teslas-self-driving-has-gotten
   texas-dmv:
     name: "Texas DMV: automated vehicles authorized, by company"
-    url: https://www.txdmv.gov/sites/default/files/body-files/AV_Program_Report_12012026.pdf
+    url: https://www.txdmv.gov/sites/default/files/body-files/AV_Program_Report_12142026.pdf
+  rdw:
+    name: "RDW, the Dutch vehicle authority: how it approved the system"
+    url: https://www.rdw.nl/en/news/2026/explanation-of-the-type-approval-of-fsd-supervised
+  teslant:
+    name: "TeslAnt: how the EU countries voted"
+    url: https://teslant.com/en/news/eu-member-states-approve-tesla-assisted-driving-tcmv-2026-12
+  electrek-eu:
+    name: "Electrek: the EU vote, December 2026"
+    url: https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/

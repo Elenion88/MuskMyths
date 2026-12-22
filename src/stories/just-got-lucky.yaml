@@ -1,7 +1,12 @@
 order: 16
 claim: “Elon just got lucky”
-checked: 2026-12-16
+checked: 2026-12-22
 steps:
+  - title: Elon’s first three rockets failed. He had money for one more try.
+    text: Eight weeks after the third failure, in September 2008, rocket number four reached orbit. It was the first privately developed liquid-fuel rocket ever to get there.
+    doubt: That’s one lucky rocket.
+    sources:
+      - falcon-1
   - title: In 2025, SpaceX launched more rockets than the rest of the world combined.
     text: It flew 165 of the year’s 325 launches to orbit. Every other company and country on Earth added up to 160.
     bars:
@@ -58,3 +63,6 @@ sources:
   jato:
     name: "JATO: best-selling car of 2023"
     url: https://www.jato.com/tesla-model-y-to-be-crowned-worlds-best-selling-vehicle-of-2023/
+  falcon-1:
+    name: "Wikipedia: Falcon 1’s five launches"
+    url: https://en.wikipedia.org/wiki/Falcon_1

@@ -1,13 +1,13 @@
 export const cover = { id: 'not-a-genius', duration: '1:04' };
 export const shorts = [
-  { id: 'starships-explode', title: 'Rockets keep exploding', duration: '1:04' },
+  { id: 'starships-explode', title: 'Rockets keep exploding', duration: '1:03' },
   { id: 'just-bought-tesla', title: 'He just bought Tesla', duration: '0:56' },
   { id: 'cybertruck-deathtrap', title: 'Cybertruck’s a deathtrap', duration: '0:43' },
   { id: 'ruined-twitter', title: 'Elon ruined Twitter', duration: '1:00' },
   { id: 'anyone-with-money', title: 'All it took was money?', duration: '1:01' },
-  { id: 'cars-are-junk', title: 'His cars are junk', duration: '0:57' },
+  { id: 'cars-are-junk', title: 'His cars are junk', duration: '0:43' },
   { id: 'takes-credit', title: 'He takes credit', duration: '1:02' },
-  { id: 'never-worked', title: 'Emerald mine heir?', duration: '1:04' },
+  { id: 'never-worked', title: 'Emerald mine heir?', duration: '0:58' },
   { id: 'just-got-lucky', title: 'He got lucky', duration: '0:51' },
   { id: 'self-driving-late', title: 'Self-driving scam?', duration: '0:38' },
   { id: 'teslas-catch-fire', title: 'Teslas catch fire', duration: '0:53' },
