@@ -1,18 +1,10 @@
 order: 19
-claim: “Hyperloop was a scam”
+claim: “Elon’s tunnels are useless”
 checked: 2026-12-22
 steps:
-  - title: A scam takes your money. He gave Hyperloop away.
-    text: In 2013 Musk published a plan for shooting passengers through a tube with most of the air pumped out. He released it as an open design that anyone could use. He said Tesla and SpaceX were “more than enough” work, so other people should build it.
-    doubt: Somebody took the money. It flopped.
-    sources: [nbc-news, wikipedia-hyperloop]
-  - title: That was somebody else’s company.
-    text: Hyperloop One raised more than $450 million and shut down in 2023. Richard Branson’s Virgin was an investor. A company from Dubai owned most of it.
-    doubt: The Boring Company is Musk’s, though.
-    sources: [fortune-hyperloop]
-  - title: That one digs tunnels for cars. It’s given over 4 million rides.
-    text: "They’re all in Las Vegas, so far, through 14 stations. Two are at the airport. Most rides take between two and eight minutes. It began with a tweet from Musk in December 2016: “Traffic is driving me nuts. Am going to build a tunnel boring machine and just start digging…” The first Vegas tunnels opened in 2021."
-    doubt: Teslas in a tunnel. Build something normal.
+  - title: Elon’s Las Vegas tunnels have given over 4 million rides.
+    text: "That’s the Boring Company’s own count, through 14 stations. Two are at the airport. Most rides take between two and eight minutes. It began with a tweet from Musk in December 2016: “Traffic is driving me nuts. Am going to build a tunnel boring machine and just start digging…” The first Vegas tunnels opened in 2021."
+    doubt: It’s just Teslas in a tunnel. Build something normal.
     sources: [boring-company, fortune-tweet, wikipedia-loop]
   - title: Something normal would have cost $215 million. He bid $48.7 million.
     text: Las Vegas wanted a way to move people around its convention center. The runner-up offered a more traditional system, above ground.
@@ -30,15 +22,6 @@ steps:
     quote: “It will incorporate the Monorail. We’ll take the track off, put a pre-cast two-lane road on top, incorporate it into the Boring Company system, and use the existing Monorail stations.”
     sources: [nevada-independent, cdc-gaming, boring-company]
 sources:
-  nbc-news:
-    name: "NBC News: Musk explains Hyperloop, 2013"
-    url: https://www.nbcnews.com/tech/innovation/what-hyperloop-billionaire-elon-musk-finally-telling-us-f6C10871656
-  wikipedia-hyperloop:
-    name: "Wikipedia: Hyperloop"
-    url: https://en.wikipedia.org/wiki/Hyperloop
-  fortune-hyperloop:
-    name: "Fortune: Hyperloop One shuts down"
-    url: https://fortune.com/2023/12/21/hyperloop-one-shut-down-richard-branson-dp-world-transportation/
   boring-company:
     name: "The Boring Company: Vegas Loop"
     url: https://www.boringcompany.com/vegas-loop
