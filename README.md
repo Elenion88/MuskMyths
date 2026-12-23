@@ -19,7 +19,9 @@ npm run build   # finished site in dist/
 
 The build is plain files in `dist/`, so any static host works. Set `SITE_URL` to your address when you build, or link previews will point to localhost.
 
-To use your own server, copy `.env.example` to `.env`, fill it in, and run `npm run deploy`. A small web server and an example systemd service are in `deploy/`.
+muskmyths.org is served by a Cloudflare Worker (`deploy/worker.js`, `deploy/wrangler.jsonc`). `npm run deploy` builds the site, copies it to the server as a fallback and publishes it to Cloudflare. It needs a one-time `npx wrangler login`. To go back to the server alone, run `npx wrangler delete` in `deploy/`; DNS already points there.
+
+To use only your own server, remove the Cloudflare lines from `deploy/deploy.sh`, copy `.env.example` to `.env`, fill it in, and run `npm run deploy`. A small web server and an example systemd service are in `deploy/`.
 
 The deploy script only syncs static files. When upgrading an existing installation of the bundled server, also replace `server.mjs` and restart the service so it serves JPEG, MP4 and WebVTT with the correct types and handles video range requests.
 

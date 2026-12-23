@@ -1,0 +1,21 @@
+{
+  "name": "muskmyths",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "muskmyths.org/*", "zone_name": "muskmyths.org" },
+    { "pattern": "www.muskmyths.org/*", "zone_name": "muskmyths.org" }
+  ],
+  "version_metadata": { "binding": "VERSION" },
+  "assets": {
+    "directory": "../dist",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    // Pages and videos go through the Worker. Any other file is served directly, so a page
+    // view costs one request; the Worker then only sees addresses with no matching file.
+    "run_worker_first": ["/", "/*/", "/*.html", "/*.mp4"]
+  }
+}
